@@ -19,3 +19,5 @@ import ConstitutionEC.ReformProcedure
 import ConstitutionEC.Preventive
 import ConstitutionEC.Normative
 import ConstitutionEC.NormativeImpact
+import ConstitutionEC.Dependencies
+import ConstitutionEC.Complement
