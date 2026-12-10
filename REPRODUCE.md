@@ -83,3 +83,7 @@ Requiere el PDF CNC local con el hash del manifiesto. Regenera texto local ignor
 ```
 
 Requiere extracciones locales regeneradas con corpus.py y column_audit.py. El cotejo visual de tres artículos del original es un registro separado, no una extracción certificada.
+
+## Identidad de disposiciones y referéndum de 2018
+
+Tras corpus y column_audit, ejecutar python scripts/provisions.py --check desde la raíz con el entorno del proyecto. Se usan solo los perfiles de edición fijados. El manifiesto ro180.json documenta el archivo local adicional. Repetir suite y scripts/verify.py.

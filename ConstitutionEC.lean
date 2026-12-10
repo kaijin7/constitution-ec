@@ -25,3 +25,4 @@ import ConstitutionEC.Priority
 import ConstitutionEC.Precedent
 import ConstitutionEC.ReferenceImpact
 import ConstitutionEC.Subdivision
+import ConstitutionEC.Provision

@@ -1,0 +1,21 @@
+{
+  "id": "ro180",
+  "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOGMwNTA4ZmMtYTQ0NS00MWRlLTk3OWEtZmZiMjY5NGMyNWQ0LnBkZiJ9",
+  "custodio": "Corte Constitucional ESACC",
+  "emisor": "CNE",
+  "registro": "Suplemento RO 180",
+  "publicacion": "2018-02-14",
+  "recuperacion": "2026-12-10",
+  "paginas": 16,
+  "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0",
+  "uso": "Consulta local sin redistribución",
+  "firmas": "no verificadas",
+  "resolucion": "PLE-CNE-1-8-2-2018-R",
+  "evidencia": "Portada y p. 5, pregunta 2. No sustituye al anexo del RO 181.",
+  "pregunta_2": {
+    "si": 6115590,
+    "no": 3410298,
+    "porcentaje_si": "64.20"
+  },
+  "vigencia_al_corte": "desconocida"
+}
