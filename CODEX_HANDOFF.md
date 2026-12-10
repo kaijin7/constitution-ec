@@ -1,4 +1,28 @@
 # CONSTITUTION.EC — relevo consolidado GPT/RDC → Codex
+
+## Retorno a GPT con RDC · 10 de diciembre de 2026
+
+**Leer primero [CHECKPOINT.md](CHECKPOINT.md)**, desde su cabecera hasta las cuatro entradas más recientes. El anexo contiene el mandato íntegro. La base local verificada es `6b15192`. Los recuentos y las prioridades de la entrega inicial que sigue son históricos.
+
+- Continuar en la carpeta local existente, rama main. El remoto carece de los avances locales. No hacer pull, push, despliegue ni redistribución de PDF. No sobrescribir cambios del usuario.
+- Se verificaron 22 PDF, 57 pruebas y 180 teoremas. Se mantienen siete casos y cero errores constitucionales certificados. Se revisaron ventanas concretas en 19 páginas con alertas y cinco de control. Se registraron 42 numerales por copia en el piloto.
+- El suplemento RO 180 ya está en el inventario. La primera tarea pendiente es obtener y cotejar el anexo 2 del suplemento RO 181 de 2018. Registrar por separado el resultado de la votación, el texto y la fecha de efectos. No deducir vigencia a partir de una compilación.
+
+En PowerShell, desde la raíz local, comprobar el estado antes de modificarlo.
+
+```powershell
+git status -sb
+git log -2 --oneline
+$env:Path = "$HOME\.elan\bin;$env:Path"
+$env:TEMP = (Resolve-Path tmp).Path
+$env:TMP = $env:TEMP
+$py = '.\.venv\Scripts\python.exe'
+& $py -X utf8 scripts/check_sources.py
+& $py -X utf8 -m unittest discover -s tests
+& $py -X utf8 scripts/verify.py
+```
+
+## Entrega histórica de GPT/RDC a Codex
 Fecha de corte y traspaso: 2026-12-10, America/Guayaquil.
 El usuario solicita explícitamente retomar en Codex la conversación «Desarrollar CONSTITUTION.EC» (ID 01a260b7-c6e1-79f2-97a5-b70273fa021b). Esta instrucción supersede la restricción temporal anterior de no usar Codex; NO supersede las restricciones de privacidad, despliegue, remoto o alcance científico.
 
