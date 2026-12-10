@@ -21,3 +21,6 @@ import ConstitutionEC.Normative
 import ConstitutionEC.NormativeImpact
 import ConstitutionEC.Dependencies
 import ConstitutionEC.Complement
+import ConstitutionEC.Priority
+import ConstitutionEC.Precedent
+import ConstitutionEC.ReferenceImpact

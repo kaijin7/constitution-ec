@@ -1,0 +1,159 @@
+[
+  {
+    "source": "cnc",
+    "page": 17,
+    "line": 7,
+    "actual_uid": "EC.CRE.2008.ART.57.NUM.11",
+    "classification": "REJECTED",
+    "reason": "El facsímil original muestra el numeral 11; la extracción CNC muestra dos letras I separadas.",
+    "witness": {
+      "source": "ro449",
+      "page": 18,
+      "printed_page": 17,
+      "review": "visual"
+    },
+    "consolidated_comparison": [
+      {
+        "source": "presidencia",
+        "page": 21,
+        "line": 23
+      },
+      {
+        "source": "defensoria",
+        "page": 20,
+        "line": 28
+      }
+    ],
+    "legal_error": false,
+    "scope_warning": null
+  },
+  {
+    "source": "cnc",
+    "page": 22,
+    "line": 95,
+    "actual_uid": "EC.CRE.2008.ART.77.NUM.11",
+    "classification": "REJECTED",
+    "reason": "El facsímil original muestra el numeral 11; la extracción CNC muestra dos letras I separadas.",
+    "witness": {
+      "source": "ro449",
+      "page": 23,
+      "printed_page": 22,
+      "review": "visual"
+    },
+    "consolidated_comparison": null,
+    "legal_error": false,
+    "scope_warning": "Rótulo próximo 82 incorrecto por orden de lectura de dos columnas; las consolidaciones contienen redacción reformada en 2011."
+  },
+  {
+    "source": "cnc",
+    "page": 23,
+    "line": 30,
+    "actual_uid": "EC.CRE.2008.ART.83.NUM.11",
+    "classification": "REJECTED",
+    "reason": "El facsímil original muestra el numeral 11; la extracción CNC muestra dos letras I separadas.",
+    "witness": {
+      "source": "ro449",
+      "page": 24,
+      "printed_page": 23,
+      "review": "visual"
+    },
+    "consolidated_comparison": [
+      {
+        "source": "presidencia",
+        "page": 35,
+        "line": 23
+      },
+      {
+        "source": "defensoria",
+        "page": 34,
+        "line": 21
+      }
+    ],
+    "legal_error": false,
+    "scope_warning": null
+  },
+  {
+    "source": "cnc",
+    "page": 33,
+    "line": 57,
+    "actual_uid": "EC.CRE.2008.ART.147.NUM.11",
+    "classification": "REJECTED",
+    "reason": "El facsímil original muestra el numeral 11; la extracción CNC muestra dos letras I separadas.",
+    "witness": {
+      "source": "ro449",
+      "page": 34,
+      "printed_page": 33,
+      "review": "visual"
+    },
+    "consolidated_comparison": [
+      {
+        "source": "presidencia",
+        "page": 59,
+        "line": 30
+      },
+      {
+        "source": "defensoria",
+        "page": 57,
+        "line": 27
+      }
+    ],
+    "legal_error": false,
+    "scope_warning": null
+  },
+  {
+    "source": "cnc",
+    "page": 42,
+    "line": 22,
+    "actual_uid": "EC.CRE.2008.ART.208.NUM.11",
+    "classification": "REJECTED",
+    "reason": "El facsímil original muestra el numeral 11; la extracción CNC muestra dos letras I separadas.",
+    "witness": {
+      "source": "ro449",
+      "page": 43,
+      "printed_page": 42,
+      "review": "visual"
+    },
+    "consolidated_comparison": [
+      {
+        "source": "presidencia",
+        "page": 80,
+        "line": 14
+      },
+      {
+        "source": "defensoria",
+        "page": 76,
+        "line": 18
+      }
+    ],
+    "legal_error": false,
+    "scope_warning": null
+  },
+  {
+    "source": "cnc",
+    "page": 52,
+    "line": 12,
+    "actual_uid": "EC.CRE.2008.ART.281.NUM.11",
+    "classification": "REJECTED",
+    "reason": "El facsímil original muestra el numeral 11; la extracción CNC muestra dos letras I separadas.",
+    "witness": {
+      "source": "ro449",
+      "page": 53,
+      "printed_page": 52,
+      "review": "visual"
+    },
+    "consolidated_comparison": [
+      {
+        "source": "presidencia",
+        "page": 103,
+        "line": 11
+      },
+      {
+        "source": "defensoria",
+        "page": 98,
+        "line": 13
+      }
+    ],
+    "legal_error": false,
+    "scope_warning": null
+  }
+]

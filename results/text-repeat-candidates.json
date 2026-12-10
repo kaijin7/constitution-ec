@@ -1,0 +1,80 @@
+[
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 17,
+    "first_line": 7,
+    "column": 1,
+    "last_line": 7,
+    "end_column": 3,
+    "nearest_label": "EC.CRE.2008.ART.57",
+    "context": "unclassified",
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 22,
+    "first_line": 95,
+    "column": 1,
+    "last_line": 95,
+    "end_column": 3,
+    "nearest_label": "EC.CRE.2008.ART.82",
+    "context": "unclassified",
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 23,
+    "first_line": 30,
+    "column": 1,
+    "last_line": 30,
+    "end_column": 3,
+    "nearest_label": "EC.CRE.2008.ART.83",
+    "context": "unclassified",
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 33,
+    "first_line": 57,
+    "column": 1,
+    "last_line": 57,
+    "end_column": 3,
+    "nearest_label": "EC.CRE.2008.ART.147",
+    "context": "unclassified",
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 42,
+    "first_line": 22,
+    "column": 1,
+    "last_line": 22,
+    "end_column": 3,
+    "nearest_label": "EC.CRE.2008.ART.208",
+    "context": "unclassified",
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 52,
+    "first_line": 12,
+    "column": 1,
+    "last_line": 12,
+    "end_column": 3,
+    "nearest_label": "EC.CRE.2008.ART.281",
+    "context": "unclassified",
+    "reviewed": false,
+    "legal_status": "unresolved"
+  }
+]

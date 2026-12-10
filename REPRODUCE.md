@@ -58,3 +58,12 @@ El registro results/case-register.json mantiene observaciones, candidatos y caso
 ```
 
 El ejemplo compara umbrales bajo capacidad común hipotética; no acredita comparabilidad jurídica ni ejecuta Lean desde Python. Ver research/reform-preventive.md. La suite comprueba casos sintéticos, guardas y el vínculo con el registro.
+
+## Revisión textual (F07) e impacto de referencias (F15)
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts/text_audit.py --check
+.\.venv\Scripts\python.exe -X utf8 scripts/reference_impact.py
+```
+
+El primer control requiere los PDF locales verificados. El segundo usa solo la arista piloto y el evento acotado de 2011. No se acredita cobertura exhaustiva. Ver research/text-priority-impact.md.
