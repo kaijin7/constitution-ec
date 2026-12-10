@@ -138,3 +138,9 @@ Las consultas conservan observaciones documentales directas e indirectas, pero e
     python scripts/verify.py
 
 La consulta compara fechas documentales; no promueve automáticamente una frontera a revisión jurídica. Ver research/temporal-boundaries.md.
+
+## Mandato judicial y voto individual
+
+    python -m scripts.mandate_audit --check
+
+Compara el registro de evidencia del mandato, la respuesta LOFL73 y los escenarios condicionales. No sustituye la revisión jurídica del plazo. Ver research/mandate-2018.md.

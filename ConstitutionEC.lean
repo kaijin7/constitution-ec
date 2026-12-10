@@ -31,3 +31,4 @@ import ConstitutionEC.Reform2011
 import ConstitutionEC.PathImpact
 import ConstitutionEC.VersionSelection
 import ConstitutionEC.BoundaryGate
+import ConstitutionEC.Mandate2018

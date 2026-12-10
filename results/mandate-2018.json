@@ -1,0 +1,137 @@
+{
+  "id": "EC-CRE-MANDATE-OBS-0001",
+  "mandate": "018-18-SIN-CC:4",
+  "interim_rule": "018-18-SIN-CC:5",
+  "authority": "Asamblea Nacional",
+  "notification_reported": "2018-08-02",
+  "notification_reviewed": null,
+  "term_years": 1,
+  "deadline_scenario": "2019-08-02",
+  "deadline_reviewed": null,
+  "reasoning_anchor": "decision_date",
+  "operative_anchor": "notification",
+  "commission_referral": {
+    "date": "2018-09-25",
+    "resolution": "CAL-2017-2019-490",
+    "source": "https://archivo.asambleanacional.gob.ec/index.php/decisiones-de-la-sentencia-no-018-18-sin-cc-de-la-corte-constitucional",
+    "evidence": "archive_catalogue_only"
+  },
+  "response": "RO326 art.62 -> LOFL art.73",
+  "instrument_found": true,
+  "individual_vote_required": true,
+  "section_or_block_prohibited": true,
+  "milestones": {
+    "signed_text": "2020-10-05",
+    "published": "2020-11-10",
+    "general_commencement": "2021-05-14"
+  },
+  "days_after_hypothetical_deadline": {
+    "signed_text": 430,
+    "published": 466,
+    "general_commencement": 651
+  },
+  "first_adequate_instrument_confirmed": false,
+  "coverage_complete": false,
+  "timing": "unknown",
+  "material_status": "instrument_found",
+  "legal_status": "UNRESOLVED",
+  "controls": [
+    {
+      "id": "2015-court-benchmark",
+      "sizes": [
+        15
+      ],
+      "yes": 100,
+      "no": 8,
+      "abstention": 1,
+      "registered": 109,
+      "grouping": "failed",
+      "basis": "retrospective court-described block; not retroactive LOFL"
+    },
+    {
+      "id": "2024-art138-motion",
+      "sizes": [
+        1
+      ],
+      "grouping": "passed",
+      "basis": "recorded single constitutional article motion; does not certify entire procedure"
+    }
+  ],
+  "certified_legal_error": false,
+  "sources": [
+    {
+      "id": "sent018",
+      "pages": [
+        49,
+        53,
+        54
+      ],
+      "role": "judgment_text",
+      "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+    },
+    {
+      "id": "sent21_20_is",
+      "pages": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "role": "judicial_confirmation_of_mandate",
+      "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265"
+    },
+    {
+      "id": "mdt21_20_is",
+      "pages": [
+        2
+      ],
+      "role": "party_reported_notification",
+      "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22"
+    },
+    {
+      "id": "ro326",
+      "pages": [
+        51,
+        52,
+        101,
+        102,
+        103,
+        104
+      ],
+      "role": "official_reform_web_text",
+      "sha256": "7037bf4e15c5c37ff612408a89063c66e2a129ec42f0be29bf8f83ed955450d5"
+    },
+    {
+      "id": "lofl2025",
+      "pages": [
+        1,
+        52,
+        53,
+        54
+      ],
+      "role": "consolidation_text",
+      "sha256": "81e03ae6fa63c08e009cb0b82d54d9db6fbbf7fe7bbb2f9a88e4f7a2d2152829"
+    },
+    {
+      "id": "acta930",
+      "pages": [
+        88,
+        89,
+        90
+      ],
+      "role": "single_article_motion",
+      "sha256": "a49c3d5de679a3877d47988c1fb1e32c8474b2f0960f8bcd71dd0f0f2dab4710"
+    }
+  ],
+  "external_sources": [
+    "https://www.asambleanacional.gob.ec/es/noticia/71881-con-nuevas-autoridades-asamblea-nacional-inicia-su",
+    "https://www.asambleanacional.gob.ec/es/noticia/71330-asamblea-trabaja-en-transicion-ordenada-hacia-el-nuevo-periodo-legislativo",
+    "https://www.asambleanacional.gob.ec/es/system/files/sro326_20201110.pdf#page=51"
+  ],
+  "missing": [
+    "original notification",
+    "complete chain of earlier regulations and scope",
+    "review of time computation and possible suspension",
+    "legal or judicial assessment of timeliness"
+  ]
+}
