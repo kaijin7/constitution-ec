@@ -67,3 +67,11 @@ El ejemplo compara umbrales bajo capacidad común hipotética; no acredita compa
 ```
 
 El primer control requiere los PDF locales verificados. El segundo usa solo la arista piloto y el evento acotado de 2011. No se acredita cobertura exhaustiva. Ver research/text-priority-impact.md.
+
+## Perfil geométrico CNC (experimental)
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts/column_audit.py --check
+```
+
+Requiere el PDF CNC local con el hash del manifiesto. Regenera texto local ignorado por Git y contrasta los perfiles y controles. No sustituye las extracciones anteriores ni certifica el orden de lectura completo.

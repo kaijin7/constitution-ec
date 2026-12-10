@@ -1,0 +1,98 @@
+[
+  {
+    "old_page": 17,
+    "old_line": 7,
+    "old_parent": "EC.CRE.2008.ART.57",
+    "expected_parent": "EC.CRE.2008.ART.57",
+    "new_parent_matches": true,
+    "page": 17,
+    "geometric_line": 5,
+    "column": 1,
+    "y": 699.44,
+    "chunk_ids": [
+      6
+    ],
+    "parent_candidate": "EC.CRE.2008.ART.57",
+    "page_ambiguous": false
+  },
+  {
+    "old_page": 22,
+    "old_line": 95,
+    "old_parent": "EC.CRE.2008.ART.82",
+    "expected_parent": "EC.CRE.2008.ART.77",
+    "new_parent_matches": true,
+    "page": 22,
+    "geometric_line": 38,
+    "column": 1,
+    "y": 296.6,
+    "chunk_ids": [
+      102
+    ],
+    "parent_candidate": "EC.CRE.2008.ART.77",
+    "page_ambiguous": false
+  },
+  {
+    "old_page": 23,
+    "old_line": 30,
+    "old_parent": "EC.CRE.2008.ART.83",
+    "expected_parent": "EC.CRE.2008.ART.83",
+    "new_parent_matches": true,
+    "page": 23,
+    "geometric_line": 28,
+    "column": 1,
+    "y": 375.92,
+    "chunk_ids": [
+      30
+    ],
+    "parent_candidate": "EC.CRE.2008.ART.83",
+    "page_ambiguous": false
+  },
+  {
+    "old_page": 33,
+    "old_line": 57,
+    "old_parent": "EC.CRE.2008.ART.147",
+    "expected_parent": "EC.CRE.2008.ART.147",
+    "new_parent_matches": true,
+    "page": 33,
+    "geometric_line": 55,
+    "column": 2,
+    "y": 747.68,
+    "chunk_ids": [
+      57
+    ],
+    "parent_candidate": "EC.CRE.2008.ART.147",
+    "page_ambiguous": false
+  },
+  {
+    "old_page": 42,
+    "old_line": 22,
+    "old_parent": "EC.CRE.2008.ART.208",
+    "expected_parent": "EC.CRE.2008.ART.208",
+    "new_parent_matches": true,
+    "page": 42,
+    "geometric_line": 20,
+    "column": 1,
+    "y": 533.24,
+    "chunk_ids": [
+      21
+    ],
+    "parent_candidate": "EC.CRE.2008.ART.208",
+    "page_ambiguous": true
+  },
+  {
+    "old_page": 52,
+    "old_line": 12,
+    "old_parent": "EC.CRE.2008.ART.281",
+    "expected_parent": "EC.CRE.2008.ART.281",
+    "new_parent_matches": true,
+    "page": 52,
+    "geometric_line": 10,
+    "column": 1,
+    "y": 645.2,
+    "chunk_ids": [
+      11
+    ],
+    "parent_candidate": "EC.CRE.2008.ART.281",
+    "page_ambiguous": true
+  }
+]
