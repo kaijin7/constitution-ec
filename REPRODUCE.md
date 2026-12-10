@@ -95,3 +95,7 @@ Tras column_audit.py --check ejecutar python scripts/geometry_review.py --check.
 ## Subdivisiones del original y separación de ediciones
 
 Ejecutar python scripts/subdivision_audit.py --check tras generar la extracción local. Esperar 42 registros por fuente y seis destinos en notas. Consultar research/subdivision-original-review.json. El piloto anterior de 25 numerales es histórico.
+
+## Traspaso de Codex a GPT y RDC · cierre local
+
+python scripts/check_sources.py desde raíz con los PDF locales. Exige correspondencia entre IDs de manifiestos y archivos PDF, cabecera y SHA-256. Excluye descargas parciales .part. No valida firmas ni vigencia. En CI solo se prueba el control con archivos sintéticos.

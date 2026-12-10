@@ -1,5 +1,11 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · Traspaso de Codex a GPT y RDC · cierre local
+
+Desde el relevo 0d868e6 se completaron e90e6c0 (disposiciones y RO180), 8dda3cb (19 páginas señaladas y cinco controles) y 245498f (42 numerales por copia). Este último bloque añade verificación completa de 22 PDF, 57 pruebas Python, 180 teoremas Lean. Para el HEAD actual usar git log -1. Sin push, CI remota no ejecutada. Se mantienen siete casos y cero errores constitucionales certificados. Reserva semanal próxima al umbral. Leer las tres entradas siguientes junto con CODEX_HANDOFF.md y el anexo original. Estas entradas prevalecen sobre recuentos anteriores. No reiniciar ni repetir DVNS.
+
+Para GPT con RDC, abrir la raíz existente y usar .venv. Ejecutar scripts/check_sources.py, suite y scripts/verify.py. Próximo bloque: buscar anexo 2 del suplemento RO181 del 15-02-2018 en fuente primaria, distinguir proclamación RO180 ya recuperada de cláusulas y efectos. Contrastar transitorias 2015/2024, 179–181 y RT20 con RO490. Pendientes transcripción de zonas CNC 19-12 y 35-102, incisos y literales, cadena LOFL y casos F01–F17 según CODEX_HANDOFF.md. No asumir vigencia. No push, publicación, redistribución ni cambios fuera del repositorio.
+
 ## 2026-12-10 · Subdivisiones del original y separación de ediciones
 
 Base 8dda3cb. Cotejo RO449 PDF 10–11 y 38–39. Se agregan art. 11 numerales 1 a 9, art. 180 numerales 1 a 3 y art. 181 numerales 1 a 5. Art. 179 original sin numerales de primer nivel. El inventario suma 42 rótulos comprobados en el facsímil y 126 observaciones en las otras tres copias. version_key identifica la observación por hash y ruta, no la versión jurídica. Los arts. 179–181 están afectados por E2011-Q4-Q5. No inferir igualdad normativa de la coincidencia de ordinales. original_council comprueba que la ausencia del numeral 1 en el 179 original no se extiende a incisos y que RO449 no confirma un numeral de RO490. 56 pruebas y 180 teoremas. Sin nuevos hallazgos. Siguiente prioridad, trazabilidad de instrumentos y versiones.
