@@ -17,3 +17,5 @@ import ConstitutionEC.CaseAudit
 import ConstitutionEC.Suspension
 import ConstitutionEC.ReformProcedure
 import ConstitutionEC.Preventive
+import ConstitutionEC.Normative
+import ConstitutionEC.NormativeImpact

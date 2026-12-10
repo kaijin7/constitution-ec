@@ -1,0 +1,92 @@
+[
+  {
+    "id": "NEG-F09-265",
+    "detector": "F09",
+    "sources": [
+      {
+        "id": "presidencia",
+        "pages": [
+          94,
+          97
+        ]
+      }
+    ],
+    "provisions": [
+      "260",
+      "265"
+    ],
+    "observation": "El registro de la propiedad está asignado de forma concurrente al Ejecutivo y a las municipalidades; art. 260 distingue titularidad de gestión.",
+    "model": {
+      "alignment": "same",
+      "review": "unknown",
+      "left_capacity": "concurrent",
+      "right_capacity": "concurrent",
+      "left_holder": 1,
+      "right_holder": 2
+    },
+    "expected": "noFlag",
+    "proof": "ConstitutionEC.Normative.documentary_examples",
+    "legal_status": "UNRESOLVED",
+    "limits": "Control de alcance textual; no certifica todas las reglas de operación."
+  },
+  {
+    "id": "NEG-F09-261-264",
+    "detector": "F09",
+    "sources": [
+      {
+        "id": "presidencia",
+        "pages": [
+          94,
+          96
+        ]
+      }
+    ],
+    "provisions": [
+      "261.6",
+      "264.7"
+    ],
+    "observation": "Políticas de educación y salud frente a infraestructura y equipamiento en esas materias: funciones descritas de modo distinto.",
+    "model": {
+      "alignment": "different",
+      "review": "unknown",
+      "left_capacity": "exclusive",
+      "right_capacity": "exclusive",
+      "left_holder": 1,
+      "right_holder": 2
+    },
+    "expected": "noFlag",
+    "proof": "ConstitutionEC.Normative.documentary_examples",
+    "legal_status": "UNRESOLVED",
+    "limits": "Distinción funcional en la extracción de la edición; el solapamiento de un expediente y la legislación complementaria no han sido evaluados."
+  },
+  {
+    "id": "UNK-F09-261-264",
+    "detector": "F09",
+    "sources": [
+      {
+        "id": "presidencia",
+        "pages": [
+          94,
+          96
+        ]
+      }
+    ],
+    "provisions": [
+      "261.6",
+      "264.7"
+    ],
+    "observation": "Si no se ha determinado la equivalencia concreta de funciones, no se puede emitir candidato.",
+    "model": {
+      "alignment": "unknown",
+      "review": "unknown",
+      "left_capacity": "exclusive",
+      "right_capacity": "exclusive",
+      "left_holder": 1,
+      "right_holder": 2
+    },
+    "expected": "unknown",
+    "proof": "ConstitutionEC.Normative.documentary_examples",
+    "legal_status": "UNRESOLVED",
+    "limits": "Sin decisión automática de identidad de acción o territorio."
+  }
+]
