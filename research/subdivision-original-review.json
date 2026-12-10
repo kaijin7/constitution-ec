@@ -1,0 +1,72 @@
+{
+  "source": "ro449",
+  "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+  "review": "visual del facsimil ESACC; solo numerales de primer nivel de estos articulos",
+  "articles": [
+    {
+      "article": 120,
+      "complete_top_level_numerals": true,
+      "groups": [
+        {
+          "page": 29,
+          "numerals": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "page": 30,
+          "numerals": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "article": 436,
+      "complete_top_level_numerals": true,
+      "article_start_page": 72,
+      "groups": [
+        {
+          "page": 73,
+          "numerals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "article": 441,
+      "complete_top_level_numerals": true,
+      "groups": [
+        {
+          "page": 73,
+          "numerals": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "legal_validity": "unresolved"
+}

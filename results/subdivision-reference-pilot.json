@@ -1,0 +1,80 @@
+[
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 34,
+    "line": 30,
+    "origin_candidate": "EC.CRE.2008.ART.81",
+    "target": "EC.CRE.2008.ART.120.NUM.6",
+    "context": "marked_note",
+    "target_status": "observed",
+    "target_page": 49,
+    "original_label_confirmed": true,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 151,
+    "line": 37,
+    "origin_candidate": "EC.CRE.2008.ART.436",
+    "target": "EC.CRE.2008.ART.436.NUM.1",
+    "context": "marked_note",
+    "target_status": "observed",
+    "target_page": 150,
+    "original_label_confirmed": true,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 151,
+    "line": 37,
+    "origin_candidate": "EC.CRE.2008.ART.436",
+    "target": "EC.CRE.2008.ART.436.NUM.6",
+    "context": "marked_note",
+    "target_status": "observed",
+    "target_page": 151,
+    "original_label_confirmed": true,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 33,
+    "line": 29,
+    "origin_candidate": "EC.CRE.2008.ART.81",
+    "target": "EC.CRE.2008.ART.120.NUM.6",
+    "context": "marked_note",
+    "target_status": "observed",
+    "target_page": 47,
+    "original_label_confirmed": true,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 145,
+    "line": 7,
+    "origin_candidate": "EC.CRE.2008.ART.436",
+    "target": "EC.CRE.2008.ART.436.NUM.1",
+    "context": "marked_note",
+    "target_status": "observed",
+    "target_page": 144,
+    "original_label_confirmed": true,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 145,
+    "line": 7,
+    "origin_candidate": "EC.CRE.2008.ART.436",
+    "target": "EC.CRE.2008.ART.436.NUM.6",
+    "context": "marked_note",
+    "target_status": "observed",
+    "target_page": 144,
+    "original_label_confirmed": true,
+    "legal_status": "unresolved"
+  }
+]

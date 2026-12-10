@@ -75,3 +75,11 @@ El primer control requiere los PDF locales verificados. El segundo usa solo la a
 ```
 
 Requiere el PDF CNC local con el hash del manifiesto. Regenera texto local ignorado por Git y contrasta los perfiles y controles. No sustituye las extracciones anteriores ni certifica el orden de lectura completo.
+
+## Piloto de subdivisiones
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts/subdivision_audit.py --check
+```
+
+Requiere extracciones locales regeneradas con corpus.py y column_audit.py. El cotejo visual de tres artículos del original es un registro separado, no una extracción certificada.
