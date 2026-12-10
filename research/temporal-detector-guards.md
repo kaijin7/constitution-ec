@@ -1,0 +1,17 @@
+# F02, F03 y F05 — núcleos condicionales de detección
+
+Iteración 2026-12-10. Sin nuevas fuentes ni cambios al corpus.
+
+## F02 y F03
+
+ReferenceTime.lean separa la resolución de identidad y fecha jurídicamente relevante, la cobertura documental, la fecha de cese (F02) o inicio (F03) y la revisión de excepciones. Las fechas son etiquetas ordinales normalizadas; no se hace aritmética de fechas. Para F02 se adopta el primer instante excluido como frontera de cese; para F03 el primer instante incluido como frontera de existencia. Estas convenciones deben comprobarse para cada caso. El estado exceptionsExcluded requiere descartar régimen transitorio, remisión estática o dinámica, ultraactividad, sustitución y jurisprudencia relevante (F02), o efectos prospectivos autorizados (F03). El modelo no realiza por sí mismo esa revisión, ni presume continuidad o ausencia de reactivación. La cobertura debe acreditar la frontera con el significado jurídico usado y el período consultado. Sin identidad, cobertura o frontera, devuelve unknown. Si se cumple la comparación temporal y existe excepción, devuelve exceptionProtected; sin resolver excepciones devuelve unknown. Solo devuelve candidate cuando todas las premisas exigidas constan y el límite se cruza. noTemporalFlag significa que esta comparación concreta no se activa, no validez jurídica general. Seis teoremas auditados, incluidos bicondicionales de ambos candidatos y casos sintéticos de frontera. No se han clasificado referencias reales con este módulo.
+
+## F05
+
+Deadlines.lean representa ventanas inclusivas sobre una escala temporal discreta común. La comparabilidad (acción, sujeto, hecho inicial, unidad, condiciones, reglas de cómputo y aplicabilidad) es una premisa externa explícita, no una conclusión automática. Dos ventanas admiten fecha común si y solo si el máximo de los límites inferiores no supera el mínimo de los superiores. Se prueban equivalencia, simetría, frontera compartida, monotonía al estrechar ventanas, guardas y casos sintéticos (nueve teoremas).
+
+DeadlineSet.lean generaliza a listas finitas. La factibilidad conjunta equivale a la factibilidad de todos los pares, incluidos los autopares, de modo que una ventana individual vacía también se identifica. Cuando todos los pares son factibles, el máximo de los límites inferiores es un testigo común; la lista vacía es vacuamente factible en cero. El detector booleano pairwise recorre pares, O(n²), y se prueba equivalente a la falta de fecha común. Se conserva estado desconocido cuando no consta comparabilidad o falta la lista. Cinco teoremas auditados. La regla no cubre disyunciones, recursos compartidos, órdenes de acciones distintas, calendarios laborables, suspensiones, ni plazos relativos sin normalización. No se ha identificado contradicción jurídica real.
+
+## Reproducción y límites
+
+Ejecutar python -X utf8 -m unittest discover -s tests -q y python -X utf8 scripts/verify.py con Lean en PATH. El primer intento del bicondicional de conjuntos utilizó tácticas no disponibles en el entorno; se reemplazaron por una demostración explícita con Classical.byContradiction. Los casos sintéticos solo validan el comportamiento bajo las premisas. Próxima unidad: conectar hechos históricos a guardas explícitas (no presumir comparabilidad), ampliar formatos de fechas y referencias, y reconstruir fuentes de 2018 pendientes. No hay nuevas conclusiones jurídicas certificadas.
