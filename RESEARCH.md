@@ -25,3 +25,12 @@ Se recuperó el [tercer suplemento del RO 568](https://www.congope.gob.ec/wp-con
 - P. 5, disposición final única. Entrada en vigor al publicarse el 30-05-2024. Si concurre objeción por inconstitucionalidad, se resuelve primero. P. 6, certificación que cita el dictamen 4-20-RC/20. Contraste con Presidencia p. 56 línea 9 y Defensoría p. 54 línea 11. El CNC p. 31 líneas 101–103 presenta un defecto de digitalización en el verbo ratificar.
 - Próximo paso concreto para GPT con RDC: modelar el evento del 30 de mayo y probar el 29, 30 y 31 de mayo de 2024, distinguiendo vigencia de aplicación a expedientes pendientes. Comprobar cambios intermedios, dictamen y reglas de denominador y redondeo antes de asignar votos. No usar 138 como número de miembros reales. No se modificó Lean ni se declaró un hallazgo. Vigencia integral al corte pendiente. Después retomar prioridad 2.
 
+
+## 2026-12-10 · Último estado para GPT y RDC · corte temporal cerrado
+
+Sobre el commit 76255f3 se añadió ConstitutionEC/Art138.lean y su importación. El usuario autorizó usar la reserva para terminar una unidad completa. La lectura inicial fue 3 % en cinco horas. Este estado prevalece sobre los anteriores.
+
+RO 568, pp. 4 y 5, data/manifests/ro568.json. En mayo de 2024, published_iff demuestra que el evento ya se publicó exactamente en los días 30 y 31 dentro de la ventana. boundary comprueba por kernel el día 29 anterior, 30 y 31 publicados y 0 y 32 fuera del dominio. Se verificaron 14 teoremas en total. No hay hallazgo constitucional. La fecha no resuelve la aplicación a expedientes pendientes.
+
+Para reanudar, ejecutar los comandos de abajo y consultar git log -1. Siguiente tarea independiente: documentar el régimen aplicable a objeciones pendientes al 30 de mayo y el denominador de votación antes de conectar Art138 con Votes. Conservar la incertidumbre si falta evidencia.
+

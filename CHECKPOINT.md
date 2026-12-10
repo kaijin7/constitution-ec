@@ -2,6 +2,14 @@
 
 **10 de diciembre de 2026 · America/Guayaquil · primera iteración de V1.** Este documento es autónomo. La primera parte explica cómo retomar la investigación. El anexo final contiene los 36.497 bytes del master prompt original, sin resumirlo. No hace falta recuperar la conversación anterior.
 
+## 2026-12-10 · Último estado para GPT y RDC · corte temporal cerrado
+
+Sobre el commit 76255f3 se añadió ConstitutionEC/Art138.lean y su importación. El usuario autorizó usar la reserva para terminar una unidad completa. La lectura inicial fue 3 % en cinco horas. Este estado prevalece sobre los anteriores.
+
+RO 568, pp. 4 y 5, data/manifests/ro568.json. En mayo de 2024, published_iff demuestra que el evento ya se publicó exactamente en los días 30 y 31 dentro de la ventana. boundary comprueba por kernel el día 29 anterior, 30 y 31 publicados y 0 y 32 fuera del dominio. Se verificaron 14 teoremas en total. No hay hallazgo constitucional. La fecha no resuelve la aplicación a expedientes pendientes.
+
+Para reanudar, ejecutar los comandos de abajo y consultar git log -1. Siguiente tarea independiente: documentar el régimen aplicable a objeciones pendientes al 30 de mayo y el denominador de votación antes de conectar Art138 con Votes. Conservar la incertidumbre si falta evidencia.
+
 ## 2026-12-10 · Segundo traspaso a GPT normal y RDC · artículo 138
 
 Umbral observado de 8 % restante en cinco horas y 20 % semanal. Se detuvo la investigación. Esta actualización prevalece sobre la prioridad 1 anterior. Base previa 8ea7476 con CI aprobada. Consultar git log -1 para el commit de este traspaso. El anexo maestro sigue íntegro.
