@@ -1,0 +1,59 @@
+{
+  "cnc": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+  "ro449": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+  "windows": [
+    {
+      "site": "19-12",
+      "uid": "EC.CRE.2008.ART.66.NUM.12",
+      "page": 19,
+      "first": 9,
+      "last": 15,
+      "ro449_page": 20,
+      "column": 1,
+      "kind": "damaged_transcription",
+      "before": [
+        "12. El derecho a la objeción de conciencia,",
+        "*!i",
+        "menoscabar otros der.:chr--",
+        "causar",
+        "personas o a la natural(",
+        "Toda persona tiene negarse a usar la",
+        "violencia y a participar er, ,:rvicio militar."
+      ],
+      "after": [
+        "12. El derecho a la objeción de conciencia, que no podrá",
+        "menoscabar otros derechos, ni causar daño a las",
+        "personas o a la naturaleza.",
+        "",
+        "Toda persona tiene derecho a negarse a usar la",
+        "violencia y a participar en el servicio militar."
+      ],
+      "legal_error": false
+    },
+    {
+      "site": "35-102",
+      "uid": "EC.CRE.2008.ART.165.NUM.4",
+      "page": 35,
+      "first": 98,
+      "last": 103,
+      "ro449_page": 36,
+      "column": 2,
+      "kind": "extra_fragments",
+      "before": [
+        "4. Disponer censura previa en la información de los",
+        "medios de comunicación social con estricta relación a",
+        "v",
+        "a,",
+        "los motivos del estado de excepción y a la seguridad del",
+        "Estado."
+      ],
+      "after": [
+        "4. Disponer censura previa en la información de los",
+        "medios de comunicación social con estricta relación a",
+        "los motivos del estado de excepción y a la seguridad del",
+        "Estado."
+      ],
+      "legal_error": false
+    }
+  ]
+}

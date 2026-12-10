@@ -1,0 +1,147 @@
+{
+  "source": "ro490",
+  "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec",
+  "vote": "2011-05-07",
+  "publication": "2011-07-13",
+  "legal_boundary": null,
+  "total_voters": 8634376,
+  "questions": [
+    {
+      "question": 1,
+      "pages": [
+        2
+      ],
+      "yes": 4357105,
+      "no": 3356545,
+      "blank": 462867,
+      "null": 457859,
+      "valid": 7713650,
+      "operations": [
+        {
+          "target": "EC.CRE.2008.ART.77.NUM.9",
+          "action": "insert_after_first_paragraph"
+        }
+      ]
+    },
+    {
+      "question": 2,
+      "pages": [
+        2
+      ],
+      "yes": 4167893,
+      "no": 3525832,
+      "blank": 449296,
+      "null": 491355,
+      "valid": 7693725,
+      "operations": [
+        {
+          "target": "EC.CRE.2008.ART.77.NUM.1",
+          "action": "replace"
+        },
+        {
+          "target": "EC.CRE.2008.ART.77.NUM.11",
+          "action": "replace"
+        }
+      ]
+    },
+    {
+      "question": 3,
+      "pages": [
+        3
+      ],
+      "yes": 4074307,
+      "no": 3616589,
+      "blank": 451226,
+      "null": 492254,
+      "valid": 7690896,
+      "operations": [
+        {
+          "target": "EC.CRE.2008.ART.312.PAR.1",
+          "action": "replace"
+        },
+        {
+          "target": "EC.CRE.2008-10-20.RO449.DT.29.PAR.1",
+          "action": "replace"
+        }
+      ]
+    },
+    {
+      "question": 4,
+      "pages": [
+        3
+      ],
+      "yes": 3984723,
+      "no": 3674727,
+      "blank": 478597,
+      "null": 496329,
+      "valid": 7659450,
+      "operations": [
+        {
+          "target": "EC.CRE.2008.RT.ART.20",
+          "action": "replace"
+        }
+      ]
+    },
+    {
+      "question": 5,
+      "pages": [
+        3,
+        4,
+        7
+      ],
+      "yes": 4029458,
+      "no": 3622646,
+      "blank": 505490,
+      "null": 476782,
+      "valid": 7652104,
+      "operations": [
+        {
+          "target": "EC.CRE.2008.ART.179",
+          "action": "replace"
+        },
+        {
+          "target": "EC.CRE.2008.ART.181",
+          "action": "replace"
+        },
+        {
+          "target": "EC.CRE.2008.ART.180",
+          "action": "remove_last_paragraph"
+        }
+      ]
+    }
+  ],
+  "secondary_law_excluded": true,
+  "comparison": {
+    "original": {
+      "source": "ro449",
+      "pages": [
+        38,
+        39,
+        79
+      ],
+      "members": 9,
+      "term_years": 6,
+      "ordinary_votes": 5,
+      "suspension_dismissal_votes": 7,
+      "rt20_organization_days": 180
+    },
+    "amended": {
+      "source": "ro490",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "members": 5,
+      "term_years": 6,
+      "ordinary_rule": "simple_majority",
+      "quorum_secondary_law": 3,
+      "tie_break_secondary_law": true,
+      "rt20_transitional_members": 3,
+      "rt20_duration_months": 18,
+      "rt20_start": null,
+      "rt20_end": null
+    },
+    "legal_status": "UNRESOLVED"
+  }
+}

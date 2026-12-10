@@ -103,3 +103,11 @@ python scripts/check_sources.py desde raíz con los PDF locales. Exige correspon
 ## Referéndum 2018 y alcance de decisión 16-22-IN/24
 
 Ejecutar python scripts/check_sources.py, python -m unittest discover -s tests y python scripts/verify.py. Los dos PDF nuevos están en el manifiesto reelection-2022-2024.json. research/referendum-2018.json conserva las fechas de hitos por separado y no asigna una frontera jurídica. El RO181 y la convocatoria CNE cotejados vía web no forman parte de los PDF locales; no atribuirles hash. La desestimación no constituye pronunciamiento de fondo de CRE114 o DG1/DG2.
+
+## Cotejo de ventanas dañadas y referéndum 2011
+
+Tras generar cnc-geometric.json:
+    python scripts/geometry_overlay.py
+    python scripts/geometry_overlay.py --check
+
+La salida es una proyección separada de dos ventanas, no un corpus reindexado. Coordenadas originales en research/geometry-overlays.json. research/referendum-2011.json y Reform2011.lean contrastan resultados, operaciones y escenarios aritméticos; suite y verify.py comprueban reproducibilidad.
