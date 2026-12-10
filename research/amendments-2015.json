@@ -1,0 +1,171 @@
+{
+  "instrument": "EC.ENM.2015-12-21.RO653",
+  "source": "ro653",
+  "publication": "2015-12-21",
+  "approval": "2015-12-03",
+  "review": "textual_unverified_facsimile",
+  "amendments": [
+    {
+      "amendment": 1,
+      "target": "EC.CRE.2008.ART.104.PAR.3",
+      "action": "edit",
+      "page": 2,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 1,
+      "target": "EC.CRE.2008.ART.104.PAR.4",
+      "action": "edit",
+      "page": 2,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 2,
+      "target": "EC.CRE.2008.ART.114",
+      "action": "edit",
+      "page": 2,
+      "declared_start": "2017-05-24",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 3,
+      "target": "EC.CRE.2008.ART.142",
+      "action": "edit",
+      "page": 2,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 4,
+      "target": "EC.CRE.2008.ART.144.PAR.2",
+      "action": "edit",
+      "page": 2,
+      "declared_start": "2017-05-24",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 5,
+      "target": "EC.CRE.2008.ART.158.PAR.2",
+      "action": "replace",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 6,
+      "target": "EC.CRE.2008.ART.211",
+      "action": "edit",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 7,
+      "target": "EC.CRE.2008.ART.212.NUM.2",
+      "action": "edit",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 8,
+      "target": "EC.CRE.2008.ART.229.PAR.3",
+      "action": "remove",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 9,
+      "target": "EC.CRE.2008.ART.326.NUM.16",
+      "action": "edit",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 10,
+      "target": "EC.CRE.2008.ART.261.NUM.6",
+      "action": "edit",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 11,
+      "target": "EC.CRE.2008.ART.264.NUM.7",
+      "action": "replace",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 12,
+      "target": "EC.CRE.2008.ART.370",
+      "action": "append_paragraph",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 13,
+      "target": "EC.CRE.2008.ART.372.PAR.2",
+      "action": "edit",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 14,
+      "target": "EC.CRE.2008.ART.384",
+      "action": "prepend_paragraph",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    },
+    {
+      "amendment": 15,
+      "target": "EC.CRE.2008-10-20.RO449.DT.1.NUM.9",
+      "action": "edit",
+      "page": 3,
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null
+    }
+  ],
+  "own_clauses": [
+    "DT.1",
+    "DT.2",
+    "DG.1",
+    "DF.1"
+  ],
+  "court_scope": {
+    "decision": "2018-08-01",
+    "source": "sent018",
+    "page": 54,
+    "excluded_amendments": [
+      2,
+      4
+    ],
+    "notification": null,
+    "reported_results_publication": "2018-02-14",
+    "note": "Point 3 declares amendments unconstitutional for form except articles 2 and 4. Own clauses and legal effects require review; no automatic revival."
+  }
+}

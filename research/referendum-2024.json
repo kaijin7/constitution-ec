@@ -55,7 +55,7 @@
     ],
     "disposiciones": [
       "EC.CRE.2008.ART.86.NUM.2",
-      "EC.CRE.2008.ART.86.NUM.3"
+      "EC.CRE.2008.ART.86.NUM.3.PAR.2"
     ],
     "efecto": "enmienda; reformas legales LOGJCC difieren un año; reglas transitorias de competencia y posesión; vigencia constitucional y aplicación por expediente separadas"
   },
@@ -80,11 +80,16 @@
     "yes": 2912979,
     "no": 6638627,
     "resultado": "rechazado",
-    "propuesta_paginas": [],
+    "propuesta_paginas": [
+      30,
+      31
+    ],
     "resultado_paginas": [
       49
     ],
-    "disposiciones": [],
-    "efecto": "propuesta no incorporable; anexo específico pendiente de cotejo"
+    "disposiciones": [
+      "EC.CRE.2008.ART.327"
+    ],
+    "efecto": "propuesta no incorporable; anexo contrastado por extracci?n de RO508 pp.30-31; C?digo del Trabajo fuera de V1"
   }
 ]

@@ -1,0 +1,2245 @@
+{
+  "cutoff": "2026-12-10",
+  "coverage_complete": false,
+  "legal_status": "unresolved",
+  "operations": [
+    {
+      "id": "2011-Q1:EC.CRE.2008.ART.77.NUM.9:insert_after_first_paragraph",
+      "event": "2011-Q1",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.77.NUM.9",
+      "operation": "insert_after_first_paragraph",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            2
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q2:EC.CRE.2008.ART.77.NUM.1:replace",
+      "event": "2011-Q2",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.77.NUM.1",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            2
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q2:EC.CRE.2008.ART.77.NUM.11:replace",
+      "event": "2011-Q2",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.77.NUM.11",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            2
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q3:EC.CRE.2008.ART.312.PAR.1:replace",
+      "event": "2011-Q3",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.312.PAR.1",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            3
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q3:EC.CRE.2008-10-20.RO449.DT.29.PAR.1:replace",
+      "event": "2011-Q3",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008-10-20.RO449.DT.29.PAR.1",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            3
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q4:EC.CRE.2008.RT.ART.20:replace",
+      "event": "2011-Q4",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.RT.ART.20",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            3
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q5:EC.CRE.2008.ART.179:replace",
+      "event": "2011-Q5",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.179",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            3,
+            4,
+            7
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q5:EC.CRE.2008.ART.181:replace",
+      "event": "2011-Q5",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.181",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            3,
+            4,
+            7
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2011-Q5:EC.CRE.2008.ART.180:remove_last_paragraph",
+      "event": "2011-Q5",
+      "instrument": "EC.REF.2011-07-13.RO490",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.180",
+      "operation": "remove_last_paragraph",
+      "precision": "parent_envelope",
+      "status": "approved",
+      "publication": "2011-07-13",
+      "publication_kind": "instrument_and_results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex_and_result",
+      "sources": [
+        {
+          "source": "ro490",
+          "pages": [
+            3,
+            4,
+            7
+          ],
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.104.PAR.3:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.1",
+      "target": "EC.CRE.2008.ART.104.PAR.3",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.104.PAR.4:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.1",
+      "target": "EC.CRE.2008.ART.104.PAR.4",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.114:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.2",
+      "target": "EC.CRE.2008.ART.114",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2017-05-24",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.142:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.3",
+      "target": "EC.CRE.2008.ART.142",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.144.PAR.2:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.4",
+      "target": "EC.CRE.2008.ART.144.PAR.2",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2017-05-24",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.158.PAR.2:replace",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.5",
+      "target": "EC.CRE.2008.ART.158.PAR.2",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.211:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.6",
+      "target": "EC.CRE.2008.ART.211",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.212.NUM.2:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.7",
+      "target": "EC.CRE.2008.ART.212.NUM.2",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.229.PAR.3:remove",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.8",
+      "target": "EC.CRE.2008.ART.229.PAR.3",
+      "operation": "remove",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.326.NUM.16:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.9",
+      "target": "EC.CRE.2008.ART.326.NUM.16",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.261.NUM.6:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.10",
+      "target": "EC.CRE.2008.ART.261.NUM.6",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.264.NUM.7:replace",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.11",
+      "target": "EC.CRE.2008.ART.264.NUM.7",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.370:append_paragraph",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.12",
+      "target": "EC.CRE.2008.ART.370",
+      "operation": "append_paragraph",
+      "precision": "parent_envelope",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.372.PAR.2:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.13",
+      "target": "EC.CRE.2008.ART.372.PAR.2",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008.ART.384:prepend_paragraph",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.14",
+      "target": "EC.CRE.2008.ART.384",
+      "operation": "prepend_paragraph",
+      "precision": "parent_envelope",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.CRE.2008-10-20.RO449.DT.1.NUM.9:edit",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": "EC.ENM.2015-12-21.RO653.ART.15",
+      "target": "EC.CRE.2008-10-20.RO449.DT.1.NUM.9",
+      "operation": "edit",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": "2015-12-21",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.ENM.2015-12-21.RO653.DT.1:create_clause",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.DT.1",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.ENM.2015-12-21.RO653.DT.2:create_clause",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.DT.2",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.ENM.2015-12-21.RO653.DG.1:create_clause",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.DG.1",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2015-ENM:EC.ENM.2015-12-21.RO653.DF.1:create_clause",
+      "event": "2015-ENM",
+      "instrument": "EC.ENM.2015-12-21.RO653",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.DF.1",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2015-12-21",
+      "publication_kind": "instrument",
+      "decision": "2015-12-03",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "textual_unverified_facsimile",
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.1:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.1",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.3:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.3",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.5:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.5",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.6:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.6",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.7:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.7",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.8:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.8",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.9:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.9",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.10:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.10",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.11:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.11",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.12:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.12",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.13:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.13",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.14:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.14",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-CC:EC.ENM.2015-12-21.RO653.ART.15:declare_form_invalid",
+      "event": "2018-CC",
+      "instrument": "EC.CC.018-18-SIN-CC",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.15",
+      "operation": "declare_form_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": "2019-04-30",
+      "publication_kind": "judgment",
+      "decision": "2018-08-01",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "judicial_text_and_corroboration",
+      "sources": [
+        {
+          "source": "sent018",
+          "pages": [
+            54
+          ],
+          "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e"
+        },
+        {
+          "source": "expediente11_16_cn",
+          "pages": [
+            8
+          ],
+          "sha256": "13cf58df02bca2922cd958c8ad0a45515b0cb231d1cf7ceb254ad9f21bd0b6f4"
+        }
+      ]
+    },
+    {
+      "id": "2018-Q2:EC.CRE.2008.ART.114:replace",
+      "event": "2018-Q2",
+      "instrument": "EC.Q2.2018-02-15.RO181",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.114",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2018-02-15",
+      "publication_kind": "annex",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "annex_web_partial_and_local_corroboration",
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0"
+        },
+        {
+          "source": "auto16_22",
+          "pages": [
+            2
+          ],
+          "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31"
+        },
+        {
+          "source": "ro448ec",
+          "pages": [
+            51
+          ],
+          "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e"
+        }
+      ]
+    },
+    {
+      "id": "2018-Q2:EC.CRE.2008.ART.144.PAR.2:replace",
+      "event": "2018-Q2",
+      "instrument": "EC.Q2.2018-02-15.RO181",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.144.PAR.2",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2018-02-15",
+      "publication_kind": "annex",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "annex_web_partial_and_local_corroboration",
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0"
+        },
+        {
+          "source": "auto16_22",
+          "pages": [
+            2
+          ],
+          "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31"
+        },
+        {
+          "source": "ro448ec",
+          "pages": [
+            51
+          ],
+          "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e"
+        }
+      ]
+    },
+    {
+      "id": "2018-Q2:EC.Q2.2018-02-15.RO181.DG.1:create_clause",
+      "event": "2018-Q2",
+      "instrument": "EC.Q2.2018-02-15.RO181",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.Q2.2018-02-15.RO181.DG.1",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2018-02-15",
+      "publication_kind": "annex",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "annex_web_partial_and_local_corroboration",
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0"
+        },
+        {
+          "source": "auto16_22",
+          "pages": [
+            2
+          ],
+          "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31"
+        },
+        {
+          "source": "ro448ec",
+          "pages": [
+            51
+          ],
+          "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e"
+        }
+      ]
+    },
+    {
+      "id": "2018-Q2:EC.Q2.2018-02-15.RO181.DG.2:create_clause",
+      "event": "2018-Q2",
+      "instrument": "EC.Q2.2018-02-15.RO181",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.Q2.2018-02-15.RO181.DG.2",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2018-02-15",
+      "publication_kind": "annex",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "annex_web_partial_and_local_corroboration",
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0"
+        },
+        {
+          "source": "auto16_22",
+          "pages": [
+            2
+          ],
+          "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31"
+        },
+        {
+          "source": "ro448ec",
+          "pages": [
+            51
+          ],
+          "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e"
+        }
+      ]
+    },
+    {
+      "id": "2018-Q2:EC.ENM.2015-12-21.RO653.ART.2:leave_without_effect",
+      "event": "2018-Q2",
+      "instrument": "EC.Q2.2018-02-15.RO181",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.2",
+      "operation": "leave_without_effect",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2018-02-15",
+      "publication_kind": "annex",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "annex_web_partial_and_local_corroboration",
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0"
+        },
+        {
+          "source": "auto16_22",
+          "pages": [
+            2
+          ],
+          "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31"
+        },
+        {
+          "source": "ro448ec",
+          "pages": [
+            51
+          ],
+          "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e"
+        }
+      ]
+    },
+    {
+      "id": "2018-Q2:EC.ENM.2015-12-21.RO653.ART.4:leave_without_effect",
+      "event": "2018-Q2",
+      "instrument": "EC.Q2.2018-02-15.RO181",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.ART.4",
+      "operation": "leave_without_effect",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2018-02-15",
+      "publication_kind": "annex",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "annex_web_partial_and_local_corroboration",
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0"
+        },
+        {
+          "source": "auto16_22",
+          "pages": [
+            2
+          ],
+          "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31"
+        },
+        {
+          "source": "ro448ec",
+          "pages": [
+            51
+          ],
+          "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e"
+        }
+      ]
+    },
+    {
+      "id": "2018-Q2:EC.ENM.2015-12-21.RO653.DT.2:leave_without_effect",
+      "event": "2018-Q2",
+      "instrument": "EC.Q2.2018-02-15.RO181",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.ENM.2015-12-21.RO653.DT.2",
+      "operation": "leave_without_effect",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2018-02-15",
+      "publication_kind": "annex",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "annex_web_partial_and_local_corroboration",
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0"
+        },
+        {
+          "source": "auto16_22",
+          "pages": [
+            2
+          ],
+          "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31"
+        },
+        {
+          "source": "ro448ec",
+          "pages": [
+            51
+          ],
+          "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e"
+        }
+      ]
+    },
+    {
+      "id": "2021-272:EC.CRE.2008.ART.272.NUM.4:add",
+      "event": "2021-272",
+      "instrument": "EC.ENM.2021-01-25.RO377",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.272.NUM.4",
+      "operation": "add",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2021-01-25",
+      "publication_kind": "instrument",
+      "decision": null,
+      "declared_start": "2021-01-25",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex",
+      "sources": [
+        {
+          "source": "ro377",
+          "pages": [
+            3,
+            4
+          ],
+          "sha256": "bb1b35f24185e93e9766cb21462bf7dcd582b41ec28bda8f78a3cefc1be091a9"
+        }
+      ]
+    },
+    {
+      "id": "2024-A:EC.CRE.2008.ART.158:insert_after_second_paragraph",
+      "event": "2024-A",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.CRE.2008.ART.158",
+      "operation": "insert_after_second_paragraph",
+      "precision": "parent_envelope",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            23,
+            24
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            48
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-A:EC.A.2024-05-09.RO554.DG.3:create_clause",
+      "event": "2024-A",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.A.2024-05-09.RO554.DG.3",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            23,
+            24
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            48
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-A:EC.A.2024-05-09.RO554.DT.2:create_clause",
+      "event": "2024-A",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.A.2024-05-09.RO554.DT.2",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            23,
+            24
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            48
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-A:EC.A.2024-05-09.RO554.DT.3:create_clause",
+      "event": "2024-A",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.A.2024-05-09.RO554.DT.3",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            23,
+            24
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            48
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-A:EC.A.2024-05-09.RO554.DF.1:create_clause",
+      "event": "2024-A",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.A.2024-05-09.RO554.DF.1",
+      "operation": "create_clause",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            23,
+            24
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            48
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-B:EC.CRE.2008.ART.79:replace",
+      "event": "2024-B",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.CRE.2008.ART.79",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            25
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            48,
+            49
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-C:EC.CRE.2008.ART.86.NUM.2:edit",
+      "event": "2024-C",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.CRE.2008.ART.86.NUM.2",
+      "operation": "edit",
+      "precision": "parent_envelope",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            49
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-C:EC.CRE.2008.ART.86.NUM.3.PAR.2:replace",
+      "event": "2024-C",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.CRE.2008.ART.86.NUM.3.PAR.2",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "approved",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            49
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-D:EC.CRE.2008.ART.422:replace",
+      "event": "2024-D",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.CRE.2008.ART.422",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "rejected",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            30
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            49
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-E:EC.CRE.2008.ART.327:replace",
+      "event": "2024-E",
+      "instrument": "EC.REF.2024-05-09.RO554",
+      "source_instrument": "EC.CNE.2024-02-29.RO508",
+      "provision": null,
+      "target": "EC.CRE.2008.ART.327",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "rejected",
+      "publication": "2024-05-09",
+      "publication_kind": "results",
+      "decision": null,
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "published_proposal_and_result",
+      "sources": [
+        {
+          "source": "ro508",
+          "pages": [
+            30,
+            31
+          ],
+          "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3"
+        },
+        {
+          "source": "ro554",
+          "pages": [
+            49
+          ],
+          "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0"
+        }
+      ]
+    },
+    {
+      "id": "2024-138:EC.CRE.2008.ART.138:replace",
+      "event": "2024-138",
+      "instrument": "EC.ENM.2024-05-30.RO568",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CRE.2008.ART.138",
+      "operation": "replace",
+      "precision": "exact_path",
+      "status": "enacted",
+      "publication": "2024-05-30",
+      "publication_kind": "instrument",
+      "decision": "2024-05-30",
+      "declared_start": "2024-05-30",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_annex",
+      "sources": [
+        {
+          "source": "ro568",
+          "pages": [
+            4,
+            5
+          ],
+          "sha256": "153e8144604534ad32d7536336bc5e6022502ff6bf73731ea4580f8f14d93075"
+        }
+      ]
+    },
+    {
+      "id": "2025-CJ:EC.CJ.2025.006.ART.1:declare_invalid",
+      "event": "2025-CJ",
+      "instrument": "EC.CC.12-25-IN-25",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CJ.2025.006.ART.1",
+      "operation": "declare_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": null,
+      "publication_kind": "judgment",
+      "decision": "2025-05-26",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_judgment",
+      "sources": [
+        {
+          "source": "sent12_25",
+          "pages": [
+            34,
+            35
+          ],
+          "sha256": "8470b842608e341fc3eb0421a5083d61c57239f8c39dcc626df3239030324f22"
+        }
+      ]
+    },
+    {
+      "id": "2025-CJ:EC.CJ.2025.006.ART.3:declare_invalid",
+      "event": "2025-CJ",
+      "instrument": "EC.CC.12-25-IN-25",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CJ.2025.006.ART.3",
+      "operation": "declare_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": null,
+      "publication_kind": "judgment",
+      "decision": "2025-05-26",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_judgment",
+      "sources": [
+        {
+          "source": "sent12_25",
+          "pages": [
+            34,
+            35
+          ],
+          "sha256": "8470b842608e341fc3eb0421a5083d61c57239f8c39dcc626df3239030324f22"
+        }
+      ]
+    },
+    {
+      "id": "2025-CJ:EC.CJ.2025.006.ART.4:declare_invalid",
+      "event": "2025-CJ",
+      "instrument": "EC.CC.12-25-IN-25",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CJ.2025.006.ART.4",
+      "operation": "declare_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": null,
+      "publication_kind": "judgment",
+      "decision": "2025-05-26",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_judgment",
+      "sources": [
+        {
+          "source": "sent12_25",
+          "pages": [
+            34,
+            35
+          ],
+          "sha256": "8470b842608e341fc3eb0421a5083d61c57239f8c39dcc626df3239030324f22"
+        }
+      ]
+    },
+    {
+      "id": "2025-CJ:EC.CJ.2025.006.ART.5:declare_invalid",
+      "event": "2025-CJ",
+      "instrument": "EC.CC.12-25-IN-25",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CJ.2025.006.ART.5",
+      "operation": "declare_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": null,
+      "publication_kind": "judgment",
+      "decision": "2025-05-26",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_judgment",
+      "sources": [
+        {
+          "source": "sent12_25",
+          "pages": [
+            34,
+            35
+          ],
+          "sha256": "8470b842608e341fc3eb0421a5083d61c57239f8c39dcc626df3239030324f22"
+        }
+      ]
+    },
+    {
+      "id": "2025-CJ:EC.CJ.2025.006.ART.6:declare_invalid",
+      "event": "2025-CJ",
+      "instrument": "EC.CC.12-25-IN-25",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CJ.2025.006.ART.6",
+      "operation": "declare_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": null,
+      "publication_kind": "judgment",
+      "decision": "2025-05-26",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_judgment",
+      "sources": [
+        {
+          "source": "sent12_25",
+          "pages": [
+            34,
+            35
+          ],
+          "sha256": "8470b842608e341fc3eb0421a5083d61c57239f8c39dcc626df3239030324f22"
+        }
+      ]
+    },
+    {
+      "id": "2025-CJ:EC.CJ.2025.006.ART.7:declare_invalid",
+      "event": "2025-CJ",
+      "instrument": "EC.CC.12-25-IN-25",
+      "source_instrument": null,
+      "provision": null,
+      "target": "EC.CJ.2025.006.ART.7",
+      "operation": "declare_invalid",
+      "precision": "exact_path",
+      "status": "judicial_declaration",
+      "publication": null,
+      "publication_kind": "judgment",
+      "decision": "2025-05-26",
+      "declared_start": null,
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "application": "unknown",
+      "knowledge": "2026-12-10",
+      "evidence": "visual_judgment",
+      "sources": [
+        {
+          "source": "sent12_25",
+          "pages": [
+            34,
+            35
+          ],
+          "sha256": "8470b842608e341fc3eb0421a5083d61c57239f8c39dcc626df3239030324f22"
+        }
+      ]
+    }
+  ]
+}

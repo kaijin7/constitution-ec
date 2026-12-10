@@ -117,3 +117,13 @@ La salida es una proyección separada de dos ventanas, no un corpus reindexado. 
     python scripts/historical_impact.py --check
 
 Consulta results/historical-impact-2011.json. El filtro compara raíces y rutas; un origen o destino listado no demuestra ruptura ni validez. Las notas editoriales permanecen fuera del piloto y la frontera jurídica sigue desconocida.
+
+## Historial unificado y selección temporal
+
+    python scripts/history_ledger.py --check
+    python scripts/history_ledger.py --check --target EC.CRE.2008.ART.114 --at 2017-05-23 --as-of 2026-12-10
+    python scripts/history_ledger.py --check --target EC.CRE.2008.ART.229
+    python -m unittest discover -s tests -v
+    python scripts/verify.py
+
+Las consultas conservan observaciones documentales directas e indirectas, pero el estado jurídico es desconocido sin fronteras y cobertura revisadas. No convertir la fecha declarada en vigencia automáticamente. Ver research/unified-history.md.
