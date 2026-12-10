@@ -25,7 +25,7 @@ class CaseAuditTests(unittest.TestCase):
         registry = json.loads(Path("results/case-register.json").read_text(encoding="utf-8"))
         sources = source_index()
         self.assertEqual(len({r["id"] for r in registry}), len(registry))
-        self.assertEqual(len(registry), 6)
+        self.assertEqual(len(registry), 7)
         names = set()
         for path in Path("ConstitutionEC").glob("*.lean"):
             src = path.read_text(encoding="utf-8")
@@ -89,3 +89,16 @@ class CaseAuditTests(unittest.TestCase):
         if p.exists():
             with p.open("rb") as stream:
                 self.assertEqual(hashlib.file_digest(stream, "sha256").hexdigest(), m["sha256"])
+
+    def test_reform_observation(self):
+        row = next(r for r in json.loads(Path("results/case-register.json").read_text(encoding="utf-8"))
+                   if r["id"] == "EC-CRE-REFORM-OBS-0001")
+        f = row["facts"]
+        self.assertGreaterEqual(3*f["initiative_signatures"], f["initiative_members"])
+        self.assertLess(3*(f["initiative_signatures"]-1), f["initiative_members"])
+        self.assertEqual(f["yes"]+f["no"]+f["blank"]+f["abstention"], f["registered"])
+        self.assertIsNone(f["approval_members"])
+        self.assertIsNone(f["normalized_timing"])
+        lean = Path("ConstitutionEC/ReformProcedure.lean").read_text(encoding="utf-8")
+        self.assertIn("fractionGate 1 3 (some 137) (some 46)", lean)
+        self.assertIn("fractionGate 2 3 (some 137) (some 94)", lean)

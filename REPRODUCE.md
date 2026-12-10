@@ -50,3 +50,11 @@ Con los PDF originales en data/raw, desde raíz:
 ```
 
 El registro results/case-register.json mantiene observaciones, candidatos y casos externos separados de errores certificados. La suite comprueba los identificadores, páginas, nombres de pruebas y datos numéricos; no sustituye la revisión documental y jurídica independiente.
+
+## Prueba de auditoría preventiva (F17)
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts/preventive.py research/preventive-example.json
+```
+
+El ejemplo compara umbrales bajo capacidad común hipotética; no acredita comparabilidad jurídica ni ejecuta Lean desde Python. Ver research/reform-preventive.md. La suite comprueba casos sintéticos, guardas y el vínculo con el registro.
