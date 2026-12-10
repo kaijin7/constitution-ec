@@ -1,0 +1,16 @@
+# EC-CRE-QUANT-CAND-0001 — divergencia textual de mayorías
+
+Estado: PROBABLE como discrepancia documental; aplicación simultánea y efecto jurídico UNRESOLVED. No es un certificado de inconstitucionalidad ni se añade al dataset de hallazgos certificados.
+
+Fuentes contrastadas:
+- RO 568, pp. 4-5, 30-05-2024: enmienda del art. 138, ratificación ante objeción parcial por mayoría absoluta.
+- RO 326, art. 58, 10-11-2020: art. 64 LOFL, mayoría calificada. La compilación de Ediciones Legales alojada en mit.gob.ec, p. 1, declara última reforma 13-10-2025 y advierte vigencia general diferida hasta siguiente legislatura (14-05-2021 según nota editorial), con excepciones transitorias. No asignar fecha de publicación como vigencia de todos los artículos. La extracción local del RO 326 no permitió localizar la frase; falta cotejar imagen de disposición final original.
+- Compilación alojada por la Asamblea (PDF 48, impresa 46): conserva mayoría calificada, nota de reforma con numeración discordante con el RO 326. URL https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-20/intranet-2023/marco-juridico/LEY_ORGANICA_FUNCION_LEGISLATIVA_ACTUALIZADA.pdf ; fecha exacta de edición no acreditada.
+- Compilación alojada por mit.gob.ec, PDF 1 y 49 cotejadas visualmente; PDF 4, art. 8 leído en extracción. Descargada y hash comprobado; PDF 49 contiene la regla textual. La ruta 2026/10 no acredita fecha de publicación ni vigencia. Manifiesto separado lofl2025.json. No tratar como publicación legislativa auténtica ni como prueba de ausencia de reformas.
+- Acta 931 y RO 584: ratificación con 76 votos el 04-06-2024, umbral aplicado 70; evidencia práctica de prioridad de regla constitucional en ese caso.
+- Asamblea, 27-01-2026: https://www.asambleanacional.gob.ec/es/noticia/112747-asamblea-nacional-tramito-objecion-total-al-proyecto-de ; reforma LOFL no superó veto total. No demuestra inexistencia de otras reformas. El trámite de objeción total no se confunde con la parcial.
+- Pendiente verificar instrumentos RO 610 y RO 142, resto de reformas, decisiones de Corte y eventual actualización posterior a 13-10-2025. No se ha cerrado cadena histórica.
+
+Formalización: Temporal.gap n v significa ceil(n/2+1) ≤ v < ceil(2n/3). Para n≥10 existe un testigo factible v≤n; cota suficiente, no necesaria. Para 137, intervalo inclusivo 70..91 (22 valores); para 151, 77..100 (24 valores; escenario paramétrico). No hay inconsistencia insatisfacible: una votación superior satisface ambas condiciones. Hay diferencia de extensión de predicados bajo hipótesis de mismo denominador, ámbito y fecha; la jerarquía normativa puede resolverla. No inferir derogación tácita ni nulidad.
+
+Temporal.Coverage es intervalo de cobertura expresamente justificado, no inferido a partir de dos copias. lookup devuelve none fuera del intervalo. Event separa fecha de publicación e inicio opcional; commenced no equivale a vigencia actual ni aplicación a un expediente. compareThresholds devuelve unknown si una regla falta; divergence equivale a dos datos conocidos distintos. No se asigna un intervalo de vigencia real al art. 64 hasta verificar cadena. Los ejemplos 70/92 son datos condicionales. Próximo: fuentes originales, RO 554, modelo de cobertura histórica por disposición y evidencia de aplicación.

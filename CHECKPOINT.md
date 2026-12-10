@@ -1,5 +1,15 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · GPT + RDC · núcleo temporal y divergencia documental
+
+Base a71e90f. Nuevo expediente research/art138-lofl-divergence.md, identificador EC-CRE-QUANT-CAND-0001: discrepancia textual PROBABLE, efecto jurídico UNRESOLVED. No es un hallazgo constitucional certificado ni jurídicamente revisado. La compilación LOFL alojada en mit.gob.ec declara última reforma 13-10-2025 y conserva mayoría calificada para objeción parcial (PDF 49). Cotejo visual de pp. 1 y 49, hash local verificado y manifiesto data/manifests/lofl2025.json. Diez PDF locales en total, sin redistribuir. La portada advierte vigencia general diferida de reforma 2020; no se logró recuperar la frase del original por extracción y falta cotejo visual de la disposición final. No se presume vigencia al corte ni ausencia de reformas posteriores. La propuesta LOFL vetada totalmente y no ratificada 27-01-2026 no es ley vigente.
+
+Temporal.lean añade once teoremas y tipos mínimos para cobertura inclusiva, publicación e inicio opcional, comparación con estado desconocido y divergencia condicional de umbrales. gap_nonempty prueba testigo factible para n≥10; gap_137 caracteriza 70..91 y gap_151 77..100. No equivale a inconsistencia insatisfacible, derogación o nulidad. No interpolar cobertura entre documentos. No se cambió el modelo anterior. 33 teoremas auditados; 16 pruebas Python. Primera compilación requirió simplificación explícita de Votes.minimum y corregir un paso redundante; repetición satisfactoria. Estado F11/F15/F16: modelo comparativo inicial, no detector de vigencia integral.
+
+Siguiente prioridad: cotejar reformas originales RO 610 y RO 142, verificar disposiciones y jurisprudencia posterior y revisar RO 554 (2024) para inventario constitucional. Mantener candidato separado y desconocido donde falte evidencia. Confirmados formales constitucionales: 0; jurídicamente revisados: 0; un candidato documental, no incorporado a resultados publicados. No Codex, no Work, no push. Consultar git log -1.
+
+
+
 ## 2026-12-10 · Iteración GPT + RDC · aplicación observada y cómputo LOFL
 
 Base de trabajo 9e67445, rama main. Esta actualización prevalece sobre anteriores. Se recuperaron cuatro PDF auxiliares por RDC (RO 326, acta 931, RO 584 y dictamen 4-20-RC/20), con hash y páginas en data/manifests/art138-evidence.json; nueve PDF locales en total, no incorporarlos al extractor constitucional de cuatro fuentes ni publicar los archivos. Expediente documental en research/art138-application.md. La revisión visual del RO 326 directo no estuvo disponible en el visor web; se contrastó su extracción con la imagen del art. 8 en compilación institucional. No se verificaron firmas.
