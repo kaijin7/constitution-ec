@@ -1,5 +1,10 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · RELEVO A CODEX (solicitado explícitamente por el usuario)
+
+Leer CODEX_HANDOFF.md: consolida íntegramente las catorce iteraciones GPT/RDC y los pendientes con referencias a la evidencia y al mandato original del anexo. Baseline de desarrollo 0ade241, 177 teoremas auditados, 51 pruebas aprobadas, 21 PDF locales, 7 casos estructurados, 8 falsos positivos descartados, cero errores constitucionales certificados. Rama main, remoto privado, no push ni despliegue. Esta entrada prevalece sobre restricciones anteriores de no usar Codex (ahora autorizado por el usuario); no cambia privacidad, alcance V1 ni rigor. Reproducir baseline, abordar transitorias por instrumento, 19 páginas geométricas ambiguas y muestra de control, ampliar subdivisiones, cadena histórica y fuentes pendientes, después integrar detectores. Mantener checkpoints con BASE intacto y consultar cuota 5h/semanal tras hitos; al 8% o menos en cualquiera, dejar relevo verificado a GPT/RDC. Ver CODEX_HANDOFF.md y prompt local CODEX_RESUME_PROMPT.txt (ignorado fuera del repo si está en TEMP). No tocar otros proyectos.
+
+
 ## 2026-12-10 · GPT + RDC · piloto de subdivisiones y destinos numéricos
 
 Base b6066c3. Subdivision.lean (6 teoremas) rutas tipadas inciso/numeral/literal, edición, estado unknown/observed/confirmed/absent y completitud limitada a numerales positivos de primer nivel. Cotejo visual RO449 PDF pp.29-30,72-73: arts.120 (13),436 (10),441 (2). 25 numerales originales, 75 observaciones de tres copias, 100 registros. Cuatro referencias extraídas con seis destinos (120.6,436.1,436.6 duplicados por edición), todos observados en edición respectiva y todos en notas marcadas; no vínculo normativo confirmado. IDs de edición enlazados a manifiestos en Python. Primer build corrigió prueba confirmed_iff; no nuevo PDF ni error certificado. Transitorias ordinales reiniciadas requieren identidad del instrumento. Ver research/subdivision-pilot.md. 177 teoremas, 51 pruebas esperadas. Pendiente: transitorias por instrumento, revisión geométrica 19 páginas, cadena histórica e integración. No push ni despliegue.

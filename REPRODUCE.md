@@ -11,7 +11,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe scripts/verify.py
 ```
 
-En Linux, usar python3 y .venv/bin/python. En el equipo original también funciona python directamente si conserva la dependencia fijada. verify.py ejecuta lake build y después lake env lean con #print axioms. El inventario inicial contiene doce teoremas. El flujo de CI coteja metadatos y pruebas conservadas sin depender de servidores jurídicos.
+En Linux, usar python3 y .venv/bin/python. En el equipo original también funciona python directamente si conserva la dependencia fijada. verify.py ejecuta lake build y después lake env lean con #print axioms. La auditoría descubre dinámicamente los teoremas; el último estado verificado antes del relevo contiene 177. El flujo de CI coteja metadatos y pruebas conservadas sin depender de servidores jurídicos.
 
 ## Rehacer el inventario
 
