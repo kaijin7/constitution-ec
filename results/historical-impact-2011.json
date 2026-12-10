@@ -1,0 +1,93 @@
+{
+  "event": "RO490-2011-07-13",
+  "legal_boundary": null,
+  "origin": "EC.CRE.2008.RT.ART.20",
+  "target": "EC.CRE.2008.ART.179",
+  "observations": [
+    {
+      "source": "ro490",
+      "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec",
+      "page": 3,
+      "evidence": "visual_published_annex",
+      "context": "normative_published_2011"
+    },
+    {
+      "source": "presidencia",
+      "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+      "page": 166,
+      "line": 16,
+      "evidence": "reviewed_extraction",
+      "context": "consolidated"
+    }
+  ],
+  "origin_introduced_by_question": 4,
+  "target_replaced_by_question": 5,
+  "combined": {
+    "status": "both",
+    "origin_matches": [
+      {
+        "target": "EC.CRE.2008.RT.ART.20",
+        "action": "replace",
+        "question": 4,
+        "precision": "structural_overlap"
+      }
+    ],
+    "target_matches": [
+      {
+        "target": "EC.CRE.2008.ART.179",
+        "action": "replace",
+        "question": 5,
+        "precision": "structural_overlap"
+      }
+    ]
+  },
+  "by_question": [
+    {
+      "question": 1,
+      "status": "none_listed",
+      "origin_matches": [],
+      "target_matches": []
+    },
+    {
+      "question": 2,
+      "status": "none_listed",
+      "origin_matches": [],
+      "target_matches": []
+    },
+    {
+      "question": 3,
+      "status": "none_listed",
+      "origin_matches": [],
+      "target_matches": []
+    },
+    {
+      "question": 4,
+      "status": "origin_only",
+      "origin_matches": [
+        {
+          "target": "EC.CRE.2008.RT.ART.20",
+          "action": "replace",
+          "question": 4,
+          "precision": "structural_overlap"
+        }
+      ],
+      "target_matches": []
+    },
+    {
+      "question": 5,
+      "status": "target_only",
+      "origin_matches": [],
+      "target_matches": [
+        {
+          "target": "EC.CRE.2008.ART.179",
+          "action": "replace",
+          "question": 5,
+          "precision": "structural_overlap"
+        }
+      ]
+    }
+  ],
+  "excluded_editorial_observations": 6,
+  "coverage_complete": false,
+  "legal_status": "unresolved"
+}

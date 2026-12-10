@@ -28,3 +28,4 @@ import ConstitutionEC.Subdivision
 import ConstitutionEC.Provision
 import ConstitutionEC.Election2018
 import ConstitutionEC.Reform2011
+import ConstitutionEC.PathImpact

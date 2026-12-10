@@ -111,3 +111,9 @@ Tras generar cnc-geometric.json:
     python scripts/geometry_overlay.py --check
 
 La salida es una proyección separada de dos ventanas, no un corpus reindexado. Coordenadas originales en research/geometry-overlays.json. research/referendum-2011.json y Reform2011.lean contrastan resultados, operaciones y escenarios aritméticos; suite y verify.py comprueban reproducibilidad.
+
+## Impacto estructural F15 del referéndum de 2011
+
+    python scripts/historical_impact.py --check
+
+Consulta results/historical-impact-2011.json. El filtro compara raíces y rutas; un origen o destino listado no demuestra ruptura ni validez. Las notas editoriales permanecen fuera del piloto y la frontera jurídica sigue desconocida.
