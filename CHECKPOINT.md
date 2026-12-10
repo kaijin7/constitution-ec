@@ -1,5 +1,9 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · Revisión geométrica puntual del CNC
+
+Base e90e6c0. 56 pruebas, 179 teoremas. Cotejo visual contra RO449 de todas las zonas señaladas por el perfil en 19 páginas, no de todas sus líneas. 22 colisiones de línea base y dos cercanías al corte se solapan en p.71. Los sitios 71-27 y 71-29 corresponden a la misma ventana del art.428. 22 ventanas distintas de alerta. En 16 se reproduce una palabra reinsertando una letra aislada entre fragmentos, cuatro presentan fragmentación o puntuación y dos requieren transcripción adicional (19-12 y 35-102). No se corrigieron los textos. Cinco controles sin alerta seleccionados antes del cotejo por orden SHA-256 del hash CNC, semilla control-v1 y página, sin reemplazo (11,17,30,48,49). Una línea fija próxima al primer cuartil de cada página, las cinco anclas coinciden. Muestra de páginas, no de todas las líneas, sin inferencia de precisión global. Coordenadas en results/geometry-sites.json, lecturas y hashes en research/geometry-review.json. Se normalizó el fin de RESEARCH.md tras aviso de línea vacía. Sigue ampliar subdivisiones por versión. Sin nuevos hallazgos jurídicos.
+
 ## 2026-12-10 · Identidad de disposiciones y referéndum de 2018
 
 Base 0d868e6 reproducida sin diferencias, incluidos 21 hashes, 51 pruebas y 177 teoremas. Se añadió el suplemento RO 180 del 14-02-2018 recuperado en ESACC. Pregunta 2 en p. 5, 6.115.590 sí y 3.410.298 no. El anexo de RO 181 sigue pendiente (403). Total 22 PDF. REPRODUCE ya recogía 177 al relevo. El nuevo control tiene 54 pruebas y 179 teoremas auditados. Sin push, cero defectos constitucionales certificados.

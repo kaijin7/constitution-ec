@@ -1,0 +1,380 @@
+{
+  "cnc": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+  "ro449": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+  "reviewed": "2026-12-10",
+  "windows": [
+    {
+      "sites": [
+        "8-86"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "inviolable",
+      "ro449_pdf": 9,
+      "column": 2,
+      "cnc_chunks": [
+        96,
+        95,
+        97
+      ]
+    },
+    {
+      "sites": [
+        "10-17"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "desenvolvimiento",
+      "ro449_pdf": 11,
+      "column": 1,
+      "cnc_chunks": [
+        17,
+        16,
+        18
+      ]
+    },
+    {
+      "sites": [
+        "11-27"
+      ],
+      "kind": "control",
+      "visual_anchor": "responsabilidad",
+      "ro449_pdf": 12,
+      "column": 1,
+      "cnc_chunks": [
+        29
+      ]
+    },
+    {
+      "sites": [
+        "12-37"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "entre",
+      "ro449_pdf": 13,
+      "column": 1,
+      "cnc_chunks": [
+        42,
+        41,
+        43
+      ]
+    },
+    {
+      "sites": [
+        "14-56"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "convivencia",
+      "ro449_pdf": 15,
+      "column": 2,
+      "cnc_chunks": [
+        62,
+        61,
+        63
+      ]
+    },
+    {
+      "sites": [
+        "17-27"
+      ],
+      "kind": "control",
+      "visual_anchor": "metodologías",
+      "ro449_pdf": 18,
+      "column": 1,
+      "cnc_chunks": [
+        28
+      ]
+    },
+    {
+      "sites": [
+        "19-12"
+      ],
+      "kind": "damaged",
+      "visual_anchor": "derechos",
+      "ro449_pdf": 20,
+      "column": 1,
+      "cnc_chunks": [
+        12,
+        11,
+        13
+      ]
+    },
+    {
+      "sites": [
+        "19-57"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "inviolabilidad",
+      "ro449_pdf": 20,
+      "column": 2,
+      "cnc_chunks": [
+        57,
+        56,
+        58
+      ]
+    },
+    {
+      "sites": [
+        "26-83"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "convocatoria",
+      "ro449_pdf": 27,
+      "column": 2,
+      "cnc_chunks": [
+        87,
+        86,
+        88
+      ]
+    },
+    {
+      "sites": [
+        "30-27"
+      ],
+      "kind": "control",
+      "visual_anchor": "Vicepresidenta",
+      "ro449_pdf": 31,
+      "column": 1,
+      "cnc_chunks": [
+        30
+      ]
+    },
+    {
+      "sites": [
+        "31-70"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "enviará",
+      "ro449_pdf": 32,
+      "column": 2,
+      "cnc_chunks": [
+        72,
+        71,
+        73
+      ]
+    },
+    {
+      "sites": [
+        "31-87"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "volver",
+      "ro449_pdf": 32,
+      "column": 2,
+      "cnc_chunks": [
+        90,
+        89,
+        91
+      ]
+    },
+    {
+      "sites": [
+        "35-102"
+      ],
+      "kind": "damaged",
+      "visual_anchor": "relación",
+      "ro449_pdf": 36,
+      "column": 2,
+      "cnc_chunks": [
+        53,
+        54,
+        108
+      ]
+    },
+    {
+      "sites": [
+        "42-58"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "corresponda",
+      "ro449_pdf": 43,
+      "column": 1,
+      "cnc_chunks": [
+        59,
+        58,
+        60
+      ]
+    },
+    {
+      "sites": [
+        "42-64"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "convocados",
+      "ro449_pdf": 43,
+      "column": 2,
+      "cnc_chunks": [
+        65,
+        64,
+        66
+      ]
+    },
+    {
+      "sites": [
+        "43-25"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "resolver",
+      "ro449_pdf": 44,
+      "column": 1,
+      "cnc_chunks": [
+        27,
+        24,
+        25,
+        26,
+        28
+      ]
+    },
+    {
+      "sites": [
+        "45-101"
+      ],
+      "kind": "fragment",
+      "visual_anchor": "consultas",
+      "ro449_pdf": 46,
+      "column": 2,
+      "cnc_chunks": [
+        103,
+        102,
+        104
+      ]
+    },
+    {
+      "sites": [
+        "48-24"
+      ],
+      "kind": "control",
+      "visual_anchor": "internacionales",
+      "ro449_pdf": 49,
+      "column": 1,
+      "cnc_chunks": [
+        27
+      ]
+    },
+    {
+      "sites": [
+        "49-26"
+      ],
+      "kind": "control",
+      "visual_anchor": "arquitectónico",
+      "ro449_pdf": 50,
+      "column": 1,
+      "cnc_chunks": [
+        27
+      ]
+    },
+    {
+      "sites": [
+        "51-96"
+      ],
+      "kind": "fragment",
+      "visual_anchor": "recuperación",
+      "ro449_pdf": 52,
+      "column": 2,
+      "cnc_chunks": [
+        101,
+        100,
+        102
+      ]
+    },
+    {
+      "sites": [
+        "52-85"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "inversión",
+      "ro449_pdf": 53,
+      "column": 2,
+      "cnc_chunks": [
+        86,
+        85,
+        87
+      ]
+    },
+    {
+      "sites": [
+        "59-55"
+      ],
+      "kind": "fragment",
+      "visual_anchor": "social",
+      "ro449_pdf": 60,
+      "column": 2,
+      "cnc_chunks": [
+        60,
+        59,
+        61
+      ]
+    },
+    {
+      "sites": [
+        "62-80"
+      ],
+      "kind": "fragment",
+      "visual_anchor": "alcohol",
+      "ro449_pdf": 63,
+      "column": 2,
+      "cnc_chunks": [
+        88,
+        87,
+        89
+      ]
+    },
+    {
+      "sites": [
+        "66-45"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "convivencia",
+      "ro449_pdf": 67,
+      "column": 1,
+      "cnc_chunks": [
+        51,
+        50,
+        52
+      ]
+    },
+    {
+      "sites": [
+        "68-82"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "invernadero",
+      "ro449_pdf": 69,
+      "column": 2,
+      "cnc_chunks": [
+        91,
+        90,
+        92
+      ]
+    },
+    {
+      "sites": [
+        "71-27",
+        "71-29"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "resolverá",
+      "ro449_pdf": 72,
+      "column": 1,
+      "cnc_chunks": [
+        30,
+        28,
+        29,
+        31,
+        32
+      ]
+    },
+    {
+      "sites": [
+        "74-31"
+      ],
+      "kind": "glyph",
+      "visual_anchor": "partir",
+      "ro449_pdf": 75,
+      "column": 1,
+      "cnc_chunks": [
+        33,
+        32,
+        34
+      ]
+    }
+  ]
+}

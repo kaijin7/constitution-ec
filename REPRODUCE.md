@@ -87,3 +87,7 @@ Requiere extracciones locales regeneradas con corpus.py y column_audit.py. El co
 ## Identidad de disposiciones y referéndum de 2018
 
 Tras corpus y column_audit, ejecutar python scripts/provisions.py --check desde la raíz con el entorno del proyecto. Se usan solo los perfiles de edición fijados. El manifiesto ro180.json documenta el archivo local adicional. Repetir suite y scripts/verify.py.
+
+## Revisión geométrica puntual del CNC
+
+Tras column_audit.py --check ejecutar python scripts/geometry_review.py --check. Añadir --render si se dispone de pdftoppm en PATH para ver los recortes en tmp/pdfs. Solo lectura visual de RO449, sin redistribución. Coordenadas CNC en puntos desde abajo, columna e índice de línea desde 1, fragmentos desde 0. El testigo comprueba una palabra, sin validar todo el contexto.
