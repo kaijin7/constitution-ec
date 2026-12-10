@@ -8,7 +8,7 @@ import re
 
 from corpus import MANIFEST, BOUNDARIES, write_json
 
-ARTICLES = (120,436,441)
+ARTICLES = (11,120,179,180,181,436,441)
 NUM = re.compile(r"^([1-9][0-9]*)\.\s")
 NOTE = re.compile(r"^notas?\s*:",re.I)
 
@@ -49,6 +49,8 @@ def generate():
         raise ValueError("Original edition mismatch")
     rows=[]
     for a in review["articles"]:
+        if not a["complete_top_level_numerals"] or a["article"] not in ARTICLES:
+            raise ValueError("Fuera del ámbito revisado")
         for group in a["groups"]:
             for n in group["numerals"]:
                 rows.append(dict(source="ro449",uid=uid(a["article"],n),
@@ -62,6 +64,7 @@ def generate():
         rows.extend(candidates(d,src))
     for r in rows:
         r["sha256"]=sources[r["source"]]["sha256"]
+        r["version_key"]=r["sha256"] + ":" + r["uid"]
     if len({(r["source"],r["uid"]) for r in rows})!=len(rows):
         raise ValueError("Duplicate candidate ID in pilot")
     observed={(r["source"],r["uid"]):r for r in rows}

@@ -91,3 +91,7 @@ Tras corpus y column_audit, ejecutar python scripts/provisions.py --check desde 
 ## Revisión geométrica puntual del CNC
 
 Tras column_audit.py --check ejecutar python scripts/geometry_review.py --check. Añadir --render si se dispone de pdftoppm en PATH para ver los recortes en tmp/pdfs. Solo lectura visual de RO449, sin redistribución. Coordenadas CNC en puntos desde abajo, columna e índice de línea desde 1, fragmentos desde 0. El testigo comprueba una palabra, sin validar todo el contexto.
+
+## Subdivisiones del original y separación de ediciones
+
+Ejecutar python scripts/subdivision_audit.py --check tras generar la extracción local. Esperar 42 registros por fuente y seis destinos en notas. Consultar research/subdivision-original-review.json. El piloto anterior de 25 numerales es histórico.

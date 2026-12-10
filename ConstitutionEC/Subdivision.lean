@@ -76,10 +76,19 @@ theorem paragraph_not_numeral (s : Scope) (a n : Nat) :
 def numerals (a count : Nat) : List Target :=
   (List.range' 1 count).map (fun n => ⟨.main,a,[.numeral n]⟩)
 
-/-- RO449 printed pp.28-29,71-72, visually reviewed top-level lists only. -/
+/-- RO449 printed pp.9-10,28-29,37-38,71-72. Only top-level numerals. -/
 def original : Edition :=
-  ⟨"ro449", [], numerals 120 13 ++ numerals 436 10 ++ numerals 441 2,
-    [(.main,120),(.main,436),(.main,441)]⟩
+  ⟨"ro449", [], numerals 120 13 ++ numerals 436 10 ++ numerals 441 2 ++
+    numerals 11 9 ++ numerals 180 3 ++ numerals 181 5,
+    [(.main,11),(.main,120),(.main,179),(.main,180),(.main,181),(.main,436),(.main,441)]⟩
+
+theorem original_council :
+    classify original "ro449" ⟨.main,179,[.numeral 1]⟩ = .absent ∧
+    classify original "ro449" ⟨.main,179,[.paragraph 1]⟩ = .unknown ∧
+    classify original "ro449" ⟨.main,180,[.numeral 3]⟩ = .confirmed ∧
+    classify original "ro449" ⟨.main,181,[.numeral 5]⟩ = .confirmed ∧
+    classify original "ro490" ⟨.main,181,[.numeral 5]⟩ = .unknown := by
+  decide +kernel
 
 theorem original_pilot :
     classify original "ro449" ⟨.main,120,[.numeral 6]⟩ = .confirmed ∧

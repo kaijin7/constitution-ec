@@ -23,9 +23,12 @@ class SubdivisionTests(unittest.TestCase):
         sources=source_index()
         rows=json.loads(Path("results/subdivision-pilot.json").read_text(encoding="utf-8"))
         links=json.loads(Path("results/subdivision-reference-pilot.json").read_text(encoding="utf-8"))
-        expected={uid(a,n) for a,count in ((120,13),(436,10),(441,2)) for n in range(1,count+1)}
-        self.assertEqual(len(rows),100)
-        self.assertEqual(len({(r["source"],r["uid"]) for r in rows}),100)
+        expected={uid(a,n) for a,count in ((11,9),(120,13),(180,3),(181,5),(436,10),(441,2))
+                  for n in range(1,count+1)}
+        self.assertEqual(len(rows),168)
+        self.assertEqual(len({r["version_key"] for r in rows}),168)
+        for row in rows:
+            self.assertEqual(row["version_key"],row["sha256"]+":"+row["uid"])
         for source in ("ro449","cnc","presidencia","defensoria"):
             group=[r for r in rows if r["source"]==source]
             self.assertEqual({r["uid"] for r in group},expected)
@@ -44,6 +47,7 @@ class SubdivisionTests(unittest.TestCase):
             self.assertTrue(r["original_label_confirmed"])
         lean=Path("ConstitutionEC/Subdivision.lean").read_text(encoding="utf-8")
         self.assertIn("numerals 120 13 ++ numerals 436 10 ++ numerals 441 2",lean)
+        self.assertIn("numerals 11 9 ++ numerals 180 3 ++ numerals 181 5",lean)
 
     def test_local_reproduction(self):
         if all(Path(f"data/normalized/{s}.json").exists()

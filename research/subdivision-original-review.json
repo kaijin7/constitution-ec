@@ -4,6 +4,31 @@
   "review": "visual del facsimil ESACC; solo numerales de primer nivel de estos articulos",
   "articles": [
     {
+      "article": 11,
+      "complete_top_level_numerals": true,
+      "groups": [
+        {
+          "page": 10,
+          "numerals": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "page": 11,
+          "numerals": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
       "article": 120,
       "complete_top_level_numerals": true,
       "groups": [
@@ -28,6 +53,51 @@
             11,
             12,
             13
+          ]
+        }
+      ]
+    },
+    {
+      "article": 179,
+      "complete_top_level_numerals": true,
+      "groups": [
+        {
+          "page": 38,
+          "numerals": []
+        }
+      ]
+    },
+    {
+      "article": 180,
+      "complete_top_level_numerals": true,
+      "groups": [
+        {
+          "page": 38,
+          "numerals": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "article": 181,
+      "complete_top_level_numerals": true,
+      "groups": [
+        {
+          "page": 38,
+          "numerals": [
+            1,
+            2
+          ]
+        },
+        {
+          "page": 39,
+          "numerals": [
+            3,
+            4,
+            5
           ]
         }
       ]

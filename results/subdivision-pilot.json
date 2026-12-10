@@ -1,12 +1,103 @@
 [
   {
     "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.1",
+    "page": 10,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.1"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.2",
+    "page": 10,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.2"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.3",
+    "page": 10,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.3"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.4",
+    "page": 10,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.4"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.5",
+    "page": 11,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.5"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.6",
+    "page": 11,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.6"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.7",
+    "page": 11,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.7"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.8",
+    "page": 11,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.8"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.11.NUM.9",
+    "page": 11,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.11.NUM.9"
+  },
+  {
+    "source": "ro449",
     "uid": "EC.CRE.2008.ART.120.NUM.1",
     "page": 29,
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.1"
   },
   {
     "source": "ro449",
@@ -15,7 +106,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.2"
   },
   {
     "source": "ro449",
@@ -24,7 +116,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.3"
   },
   {
     "source": "ro449",
@@ -33,7 +126,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.4"
   },
   {
     "source": "ro449",
@@ -42,7 +136,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.5"
   },
   {
     "source": "ro449",
@@ -51,7 +146,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.6"
   },
   {
     "source": "ro449",
@@ -60,7 +156,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.7"
   },
   {
     "source": "ro449",
@@ -69,7 +166,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.8"
   },
   {
     "source": "ro449",
@@ -78,7 +176,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.9"
   },
   {
     "source": "ro449",
@@ -87,7 +186,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.10"
   },
   {
     "source": "ro449",
@@ -96,7 +196,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.11"
   },
   {
     "source": "ro449",
@@ -105,7 +206,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.12"
   },
   {
     "source": "ro449",
@@ -114,7 +216,88 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.120.NUM.13"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.180.NUM.1",
+    "page": 38,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.180.NUM.1"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.180.NUM.2",
+    "page": 38,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.180.NUM.2"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.180.NUM.3",
+    "page": 38,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.180.NUM.3"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.181.NUM.1",
+    "page": 38,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.181.NUM.1"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.181.NUM.2",
+    "page": 38,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.181.NUM.2"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.181.NUM.3",
+    "page": 39,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.181.NUM.3"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.181.NUM.4",
+    "page": 39,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.181.NUM.4"
+  },
+  {
+    "source": "ro449",
+    "uid": "EC.CRE.2008.ART.181.NUM.5",
+    "page": 39,
+    "line": null,
+    "coordinate_type": "visual",
+    "status": "confirmed",
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.181.NUM.5"
   },
   {
     "source": "ro449",
@@ -123,7 +306,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.1"
   },
   {
     "source": "ro449",
@@ -132,7 +316,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.2"
   },
   {
     "source": "ro449",
@@ -141,7 +326,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.3"
   },
   {
     "source": "ro449",
@@ -150,7 +336,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.4"
   },
   {
     "source": "ro449",
@@ -159,7 +346,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.5"
   },
   {
     "source": "ro449",
@@ -168,7 +356,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.6"
   },
   {
     "source": "ro449",
@@ -177,7 +366,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.7"
   },
   {
     "source": "ro449",
@@ -186,7 +376,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.8"
   },
   {
     "source": "ro449",
@@ -195,7 +386,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.9"
   },
   {
     "source": "ro449",
@@ -204,7 +396,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.436.NUM.10"
   },
   {
     "source": "ro449",
@@ -213,7 +406,8 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.441.NUM.1"
   },
   {
     "source": "ro449",
@@ -222,7 +416,98 @@
     "line": null,
     "coordinate_type": "visual",
     "status": "confirmed",
-    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe"
+    "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "version_key": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe:EC.CRE.2008.ART.441.NUM.2"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.1",
+    "page": 9,
+    "line": 58,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.1"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.2",
+    "page": 9,
+    "line": 62,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.2"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.3",
+    "page": 9,
+    "line": 79,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.3"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.4",
+    "page": 9,
+    "line": 92,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.4"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.5",
+    "page": 10,
+    "line": 1,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.5"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.6",
+    "page": 10,
+    "line": 6,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.6"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.7",
+    "page": 10,
+    "line": 9,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.7"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.8",
+    "page": 10,
+    "line": 18,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.8"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.11.NUM.9",
+    "page": 10,
+    "line": 27,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.11.NUM.9"
   },
   {
     "source": "cnc",
@@ -231,7 +516,8 @@
     "line": 89,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.1"
   },
   {
     "source": "cnc",
@@ -240,7 +526,8 @@
     "line": 94,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.2"
   },
   {
     "source": "cnc",
@@ -249,7 +536,8 @@
     "line": 98,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.3"
   },
   {
     "source": "cnc",
@@ -258,7 +546,8 @@
     "line": 101,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.4"
   },
   {
     "source": "cnc",
@@ -267,7 +556,8 @@
     "line": 1,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.5"
   },
   {
     "source": "cnc",
@@ -276,7 +566,8 @@
     "line": 3,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.6"
   },
   {
     "source": "cnc",
@@ -285,7 +576,8 @@
     "line": 5,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.7"
   },
   {
     "source": "cnc",
@@ -294,7 +586,8 @@
     "line": 8,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.8"
   },
   {
     "source": "cnc",
@@ -303,7 +596,8 @@
     "line": 10,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.9"
   },
   {
     "source": "cnc",
@@ -312,7 +606,8 @@
     "line": 15,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.10"
   },
   {
     "source": "cnc",
@@ -321,7 +616,8 @@
     "line": 20,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.11"
   },
   {
     "source": "cnc",
@@ -330,7 +626,8 @@
     "line": 27,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.12"
   },
   {
     "source": "cnc",
@@ -339,7 +636,88 @@
     "line": 30,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.120.NUM.13"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.180.NUM.1",
+    "page": 37,
+    "line": 78,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.180.NUM.1"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.180.NUM.2",
+    "page": 37,
+    "line": 80,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.180.NUM.2"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.180.NUM.3",
+    "page": 37,
+    "line": 84,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.180.NUM.3"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.181.NUM.1",
+    "page": 37,
+    "line": 97,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.181.NUM.1"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.181.NUM.2",
+    "page": 37,
+    "line": 99,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.181.NUM.2"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.181.NUM.3",
+    "page": 38,
+    "line": 1,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.181.NUM.3"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.181.NUM.4",
+    "page": 38,
+    "line": 5,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.181.NUM.4"
+  },
+  {
+    "source": "cnc",
+    "uid": "EC.CRE.2008.ART.181.NUM.5",
+    "page": 38,
+    "line": 8,
+    "coordinate_type": "geometric",
+    "status": "observed",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.181.NUM.5"
   },
   {
     "source": "cnc",
@@ -348,7 +726,8 @@
     "line": 1,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.1"
   },
   {
     "source": "cnc",
@@ -357,7 +736,8 @@
     "line": 7,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.2"
   },
   {
     "source": "cnc",
@@ -366,7 +746,8 @@
     "line": 13,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.3"
   },
   {
     "source": "cnc",
@@ -375,7 +756,8 @@
     "line": 17,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.4"
   },
   {
     "source": "cnc",
@@ -384,7 +766,8 @@
     "line": 22,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.5"
   },
   {
     "source": "cnc",
@@ -393,7 +776,8 @@
     "line": 31,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.6"
   },
   {
     "source": "cnc",
@@ -402,7 +786,8 @@
     "line": 37,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.7"
   },
   {
     "source": "cnc",
@@ -411,7 +796,8 @@
     "line": 40,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.8"
   },
   {
     "source": "cnc",
@@ -420,7 +806,8 @@
     "line": 44,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.9"
   },
   {
     "source": "cnc",
@@ -429,7 +816,8 @@
     "line": 46,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.436.NUM.10"
   },
   {
     "source": "cnc",
@@ -438,7 +826,8 @@
     "line": 92,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.441.NUM.1"
   },
   {
     "source": "cnc",
@@ -447,7 +836,98 @@
     "line": 96,
     "coordinate_type": "geometric",
     "status": "observed",
-    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c"
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "version_key": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c:EC.CRE.2008.ART.441.NUM.2"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.1",
+    "page": 5,
+    "line": 7,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.1"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.2",
+    "page": 5,
+    "line": 9,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.2"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.3",
+    "page": 5,
+    "line": 20,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.3"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.4",
+    "page": 5,
+    "line": 29,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.4"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.5",
+    "page": 5,
+    "line": 31,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.5"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.6",
+    "page": 5,
+    "line": 34,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.6"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.7",
+    "page": 6,
+    "line": 4,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.7"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.8",
+    "page": 6,
+    "line": 8,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.8"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.11.NUM.9",
+    "page": 6,
+    "line": 13,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.11.NUM.9"
   },
   {
     "source": "presidencia",
@@ -456,7 +936,8 @@
     "line": 22,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.1"
   },
   {
     "source": "presidencia",
@@ -465,7 +946,8 @@
     "line": 25,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.2"
   },
   {
     "source": "presidencia",
@@ -474,7 +956,8 @@
     "line": 28,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.3"
   },
   {
     "source": "presidencia",
@@ -483,7 +966,8 @@
     "line": 30,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.4"
   },
   {
     "source": "presidencia",
@@ -492,7 +976,8 @@
     "line": 32,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.5"
   },
   {
     "source": "presidencia",
@@ -501,7 +986,8 @@
     "line": 4,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.6"
   },
   {
     "source": "presidencia",
@@ -510,7 +996,8 @@
     "line": 6,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.7"
   },
   {
     "source": "presidencia",
@@ -519,7 +1006,8 @@
     "line": 8,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.8"
   },
   {
     "source": "presidencia",
@@ -528,7 +1016,8 @@
     "line": 9,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.9"
   },
   {
     "source": "presidencia",
@@ -537,7 +1026,8 @@
     "line": 12,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.10"
   },
   {
     "source": "presidencia",
@@ -546,7 +1036,8 @@
     "line": 15,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.11"
   },
   {
     "source": "presidencia",
@@ -555,7 +1046,8 @@
     "line": 19,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.12"
   },
   {
     "source": "presidencia",
@@ -564,7 +1056,88 @@
     "line": 21,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.120.NUM.13"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.180.NUM.1",
+    "page": 70,
+    "line": 25,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.180.NUM.1"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.180.NUM.2",
+    "page": 70,
+    "line": 26,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.180.NUM.2"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.180.NUM.3",
+    "page": 70,
+    "line": 28,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.180.NUM.3"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.181.NUM.1",
+    "page": 70,
+    "line": 34,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.181.NUM.1"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.181.NUM.2",
+    "page": 71,
+    "line": 4,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.181.NUM.2"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.181.NUM.3",
+    "page": 71,
+    "line": 6,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.181.NUM.3"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.181.NUM.4",
+    "page": 71,
+    "line": 9,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.181.NUM.4"
+  },
+  {
+    "source": "presidencia",
+    "uid": "EC.CRE.2008.ART.181.NUM.5",
+    "page": 71,
+    "line": 11,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.181.NUM.5"
   },
   {
     "source": "presidencia",
@@ -573,7 +1146,8 @@
     "line": 31,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.1"
   },
   {
     "source": "presidencia",
@@ -582,7 +1156,8 @@
     "line": 4,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.2"
   },
   {
     "source": "presidencia",
@@ -591,7 +1166,8 @@
     "line": 8,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.3"
   },
   {
     "source": "presidencia",
@@ -600,7 +1176,8 @@
     "line": 11,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.4"
   },
   {
     "source": "presidencia",
@@ -609,7 +1186,8 @@
     "line": 14,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.5"
   },
   {
     "source": "presidencia",
@@ -618,7 +1196,8 @@
     "line": 19,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.6"
   },
   {
     "source": "presidencia",
@@ -627,7 +1206,8 @@
     "line": 23,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.7"
   },
   {
     "source": "presidencia",
@@ -636,7 +1216,8 @@
     "line": 25,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.8"
   },
   {
     "source": "presidencia",
@@ -645,7 +1226,8 @@
     "line": 28,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.9"
   },
   {
     "source": "presidencia",
@@ -654,7 +1236,8 @@
     "line": 29,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.436.NUM.10"
   },
   {
     "source": "presidencia",
@@ -663,7 +1246,8 @@
     "line": 32,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.441.NUM.1"
   },
   {
     "source": "presidencia",
@@ -672,7 +1256,98 @@
     "line": 4,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "version_key": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790:EC.CRE.2008.ART.441.NUM.2"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.1",
+    "page": 4,
+    "line": 33,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.1"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.2",
+    "page": 5,
+    "line": 4,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.2"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.3",
+    "page": 5,
+    "line": 15,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.3"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.4",
+    "page": 5,
+    "line": 24,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.4"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.5",
+    "page": 5,
+    "line": 26,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.5"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.6",
+    "page": 5,
+    "line": 29,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.6"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.7",
+    "page": 5,
+    "line": 31,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.7"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.8",
+    "page": 5,
+    "line": 35,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.8"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.11.NUM.9",
+    "page": 6,
+    "line": 8,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.11.NUM.9"
   },
   {
     "source": "defensoria",
@@ -681,7 +1356,8 @@
     "line": 32,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.1"
   },
   {
     "source": "defensoria",
@@ -690,7 +1366,8 @@
     "line": 35,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.2"
   },
   {
     "source": "defensoria",
@@ -699,7 +1376,8 @@
     "line": 5,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.3"
   },
   {
     "source": "defensoria",
@@ -708,7 +1386,8 @@
     "line": 7,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.4"
   },
   {
     "source": "defensoria",
@@ -717,7 +1396,8 @@
     "line": 9,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.5"
   },
   {
     "source": "defensoria",
@@ -726,7 +1406,8 @@
     "line": 10,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.6"
   },
   {
     "source": "defensoria",
@@ -735,7 +1416,8 @@
     "line": 12,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.7"
   },
   {
     "source": "defensoria",
@@ -744,7 +1426,8 @@
     "line": 14,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.8"
   },
   {
     "source": "defensoria",
@@ -753,7 +1436,8 @@
     "line": 15,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.9"
   },
   {
     "source": "defensoria",
@@ -762,7 +1446,8 @@
     "line": 18,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.10"
   },
   {
     "source": "defensoria",
@@ -771,7 +1456,8 @@
     "line": 22,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.11"
   },
   {
     "source": "defensoria",
@@ -780,7 +1466,8 @@
     "line": 26,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.12"
   },
   {
     "source": "defensoria",
@@ -789,7 +1476,88 @@
     "line": 28,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.120.NUM.13"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.180.NUM.1",
+    "page": 67,
+    "line": 8,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.180.NUM.1"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.180.NUM.2",
+    "page": 67,
+    "line": 9,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.180.NUM.2"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.180.NUM.3",
+    "page": 67,
+    "line": 11,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.180.NUM.3"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.181.NUM.1",
+    "page": 67,
+    "line": 17,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.181.NUM.1"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.181.NUM.2",
+    "page": 67,
+    "line": 19,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.181.NUM.2"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.181.NUM.3",
+    "page": 67,
+    "line": 21,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.181.NUM.3"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.181.NUM.4",
+    "page": 67,
+    "line": 24,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.181.NUM.4"
+  },
+  {
+    "source": "defensoria",
+    "uid": "EC.CRE.2008.ART.181.NUM.5",
+    "page": 67,
+    "line": 26,
+    "coordinate_type": "physical",
+    "status": "observed",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.181.NUM.5"
   },
   {
     "source": "defensoria",
@@ -798,7 +1566,8 @@
     "line": 4,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.1"
   },
   {
     "source": "defensoria",
@@ -807,7 +1576,8 @@
     "line": 7,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.2"
   },
   {
     "source": "defensoria",
@@ -816,7 +1586,8 @@
     "line": 11,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.3"
   },
   {
     "source": "defensoria",
@@ -825,7 +1596,8 @@
     "line": 14,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.4"
   },
   {
     "source": "defensoria",
@@ -834,7 +1606,8 @@
     "line": 17,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.5"
   },
   {
     "source": "defensoria",
@@ -843,7 +1616,8 @@
     "line": 22,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.6"
   },
   {
     "source": "defensoria",
@@ -852,7 +1626,8 @@
     "line": 26,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.7"
   },
   {
     "source": "defensoria",
@@ -861,7 +1636,8 @@
     "line": 28,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.8"
   },
   {
     "source": "defensoria",
@@ -870,7 +1646,8 @@
     "line": 31,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.9"
   },
   {
     "source": "defensoria",
@@ -879,7 +1656,8 @@
     "line": 32,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.436.NUM.10"
   },
   {
     "source": "defensoria",
@@ -888,7 +1666,8 @@
     "line": 37,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.441.NUM.1"
   },
   {
     "source": "defensoria",
@@ -897,6 +1676,7 @@
     "line": 6,
     "coordinate_type": "physical",
     "status": "observed",
-    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96"
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "version_key": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96:EC.CRE.2008.ART.441.NUM.2"
   }
 ]
