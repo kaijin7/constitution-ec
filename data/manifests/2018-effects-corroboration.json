@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sent21_20_is",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidiOTliMTEwYS0xMWI4LTQzYzQtYTk1MS1mMGFmNjBkOWM1NGQucGRmJ30%3D",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Corte Constitucional",
+    "decision": "2023-06-21",
+    "publicacion": null,
+    "recuperacion": "2026-12-10",
+    "paginas": 7,
+    "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+    "evidencia": "PDF 3,6,7 cotejo visual, párrs.8,14-16; cese por notificación, excepción artículos 2/4, no medida adicional al Ministerio de Trabajo. No fecha exacta de notificación establecida en estos párrafos.",
+    "firmas": "no verificadas",
+    "uso": "consulta local; no redistribuir"
+  },
+  {
+    "id": "mdt21_20_is",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2VzY3JpdG8nLCB1dWlkOicwYTNkMTBmYy1hNWJjLTQ1MWQtYjIwNy05YmM0MGU3ZjVhMmIucGRmJ30%3D",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Ministerio del Trabajo",
+    "tipo": "escrito de parte, no fallo judicial",
+    "recuperacion": "2026-12-10",
+    "paginas": 8,
+    "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+    "evidencia": "PDF 2 cotejo visual, apartados 1.3-1.4: fecha de notificación reportada 02-08-2018; no constancia original.",
+    "firmas": "no verificadas",
+    "uso": "consulta local; no redistribuir ni reproducir datos personales"
+  }
+]

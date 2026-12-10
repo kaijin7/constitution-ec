@@ -1,0 +1,805 @@
+{
+  "cutoff": "2026-12-10",
+  "coverage_complete": false,
+  "boundaries": [
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.1@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.1@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.2@RO653",
+      "kind": "start",
+      "day": "2017-05-24",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.2@RO653",
+      "kind": "end",
+      "day": "2018-02-14",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0",
+          "role": "result_publication"
+        },
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_quote_of_clarification"
+        }
+      ],
+      "reason": "Fecha reportada por la Corte; RO181 y revisión del alcance temporal pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.3@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.3@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.4@RO653",
+      "kind": "start",
+      "day": "2017-05-24",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.4@RO653",
+      "kind": "end",
+      "day": "2018-02-14",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro180",
+          "pages": [
+            5
+          ],
+          "sha256": "646748f7552fa346fd283a0aa4f01ce332739ece2411e8257e84c3ae84ea58d0",
+          "role": "result_publication"
+        },
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_quote_of_clarification"
+        }
+      ],
+      "reason": "Fecha reportada por la Corte; RO181 y revisión del alcance temporal pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.5@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.5@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.6@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.6@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.7@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.7@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.8@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.8@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.9@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.9@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.10@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.10@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.11@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.11@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.12@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.12@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.13@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.13@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.14@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.14@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.15@RO653",
+      "kind": "start",
+      "day": "2015-12-21",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro653",
+          "pages": [
+            2,
+            3
+          ],
+          "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+          "role": "textual_commencement_clause"
+        }
+      ],
+      "reason": "Cláusula declarada; facsímil y aplicación jurídica pendientes."
+    },
+    {
+      "version": "EC.ENM.2015-12-21.RO653.ART.15@RO653",
+      "kind": "end",
+      "day": "2018-08-02",
+      "grade": "corroborated",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "sent21_20_is",
+          "pages": [
+            3,
+            6,
+            7
+          ],
+          "sha256": "f4dd6d2434333a45ab573b099b3dbd78c45641661a0563d5961db788a335b265",
+          "role": "court_rule_effect_at_notification"
+        },
+        {
+          "source": "mdt21_20_is",
+          "pages": [
+            2
+          ],
+          "sha256": "51f44d0cbd7604801528a3af8025adeb700722afec896d3ef8321d3ab3a4ca22",
+          "role": "party_reports_notification_date"
+        }
+      ],
+      "reason": "Regla confirmada por la Corte; fecha afirmada por parte institucional, falta constancia original."
+    },
+    {
+      "version": "EC.CRE.2008.ART.138@RO568",
+      "kind": "start",
+      "day": "2024-05-30",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro568",
+          "pages": [
+            4,
+            5
+          ],
+          "sha256": "153e8144604534ad32d7536336bc5e6022502ff6bf73731ea4580f8f14d93075",
+          "role": "visual_commencement_clause"
+        }
+      ],
+      "reason": "Inicio expreso por publicación; no determina aplicación a procedimientos iniciados antes."
+    },
+    {
+      "version": "EC.CRE.2008.ART.272.NUM.4@RO377",
+      "kind": "start",
+      "day": "2021-01-25",
+      "grade": "declared",
+      "known": "2026-12-10",
+      "reviewed_legal_boundary": null,
+      "sources": [
+        {
+          "source": "ro377",
+          "pages": [
+            3,
+            4
+          ],
+          "sha256": "bb1b35f24185e93e9766cb21462bf7dcd582b41ec28bda8f78a3cefc1be091a9",
+          "role": "prior_visual_commencement_review"
+        }
+      ],
+      "reason": "Cláusula de inicio revisada documentalmente; sin cobertura de historia posterior."
+    }
+  ],
+  "controls": [
+    {
+      "label": "receipt",
+      "date": "2024-05-15",
+      "version": "EC.CRE.2008.ART.138@RO568",
+      "relative_to_declared_start": "before",
+      "legal_result": "unknown"
+    },
+    {
+      "label": "vote",
+      "date": "2024-06-04",
+      "version": "EC.CRE.2008.ART.138@RO568",
+      "relative_to_declared_start": "on_or_after",
+      "legal_result": "unknown"
+    }
+  ],
+  "judicial_scope": {
+    "source": "sent21_20_is",
+    "pages": [
+      6,
+      7
+    ],
+    "measure_actor": "Asamblea Nacional",
+    "measure": "regular votación y aprobación de enmiendas de iniciativa legislativa",
+    "mdt2019_373_ordered_measure": false,
+    "agreement_validity": "unresolved"
+  },
+  "certified_legal_error": false
+}

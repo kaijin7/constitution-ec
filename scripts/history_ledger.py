@@ -88,7 +88,9 @@ def generate():
         if n not in r["court_scope"]["excluded_amendments"]:
             emit("2018-CC","EC.CC.018-18-SIN-CC",r["instrument"]+".ART."+str(n),
                  "declare_form_invalid","judicial_declaration","2019-04-30",
-                 [dict(source="sent018",pages=[54]),dict(source="expediente11_16_cn",pages=[8])],
+                 [dict(source="sent018",pages=[54]),dict(source="expediente11_16_cn",pages=[8]),
+                  dict(source="sent21_20_is",pages=[3,6,7],role="later_court_confirmation"),
+                  dict(source="mdt21_20_is",pages=[2],role="party_reported_date")],
                  decision=r["court_scope"]["decision"],basis="judicial_text_and_corroboration")
     r18=load("research/referendum-2018.json")
     locs=lambda:[dict(source="ro180",pages=[5]),dict(source="auto16_22",pages=[2]),

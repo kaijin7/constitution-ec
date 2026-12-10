@@ -127,3 +127,14 @@ Consulta results/historical-impact-2011.json. El filtro compara raíces y rutas;
     python scripts/verify.py
 
 Las consultas conservan observaciones documentales directas e indirectas, pero el estado jurídico es desconocido sin fronteras y cobertura revisadas. No convertir la fecha declarada en vigencia automáticamente. Ver research/unified-history.md.
+
+## Piloto de fronteras temporales (F02/F03)
+
+    python -m scripts.boundary_audit --check
+    python -m scripts.boundary_audit --check --version EC.ENM.2015-12-21.RO653.ART.8@RO653 --at 2018-08-02 --as-of 2026-12-10
+    python scripts/history_ledger.py --check
+    python scripts/check_sources.py
+    python -m unittest discover -s tests -v
+    python scripts/verify.py
+
+La consulta compara fechas documentales; no promueve automáticamente una frontera a revisión jurídica. Ver research/temporal-boundaries.md.
