@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ro508",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiM2NkZjMwNGMtMGU4Ny00YThjLThlYzQtNmMzY2RiMTdkODYyLnBkZiJ9",
+    "custodio": "Corte Constitucional, ESACC",
+    "emisor": "CNE",
+    "registro": "Suplemento RO 508",
+    "publicacion": "2024-02-29",
+    "paginas": 47,
+    "sha256": "1cf73f8f9b387a937f65fb361ad54152fc54750c572ff2353bbec68bc52c17a3",
+    "evidencia": "pp. 23-24 A, p. 25 B, p. 26 C (cotejo visual); pp. 29-30 disposiciones transitorias de C; pp. 30 ss. D y E (extracción)",
+    "recuperacion": "2026-12-10",
+    "uso": "consulta local; no redistribuir",
+    "firmas": "no verificadas"
+  },
+  {
+    "id": "ro554",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMjQwYWI5MTQtMWVmOS00NTg5LWIzOTctY2M5MTA0NDAxZTcxLnBkZiJ9",
+    "custodio": "Corte Constitucional, ESACC",
+    "emisor": "CNE",
+    "registro": "Suplemento RO 554",
+    "publicacion": "2024-05-09",
+    "paginas": 54,
+    "sha256": "db55a3ac60f71c4f9072cce171e16375dc945bd084f83a94cf8094527453d7a0",
+    "evidencia": "pp. 48-49, resolución PLE-CNE-1-8-5-2024, votos A-E (cotejo visual)",
+    "recuperacion": "2026-12-10",
+    "uso": "consulta local; no redistribuir",
+    "firmas": "no verificadas"
+  },
+  {
+    "id": "ro610",
+    "url": "https://www.asambleanacional.gob.ec/es/system/files/regist1_1.pdf",
+    "custodio": "Asamblea Nacional",
+    "emisor": "Asamblea Nacional",
+    "registro": "Cuarto Suplemento RO 610",
+    "publicacion": "2024-07-29",
+    "paginas": 79,
+    "sha256": "e5df5e7a0d7f1fb711f16053ff4c1aec8b8efe60cb91ff52c3822137d84c3ecf",
+    "evidencia": "p. 73 disposición reformatoria tercera, p. 76 disposición final (cotejo visual)",
+    "recuperacion": "2026-12-10",
+    "uso": "consulta local; no redistribuir",
+    "firmas": "no verificadas"
+  },
+  {
+    "id": "ro142",
+    "url": "https://www.asambleanacional.gob.ec/es/system/files/ro_20.pdf",
+    "custodio": "Asamblea Nacional",
+    "emisor": "Asamblea Nacional",
+    "registro": "Sexto Suplemento RO 142",
+    "publicacion": "2025-10-13",
+    "paginas": 63,
+    "sha256": "ab2f5c2a38027e8c3aebb5d4b10a9128b669cdfa7306ef062d01b47d6c577a69",
+    "evidencia": "pp. 59-60 reformatoria quinta, p. 61 disposición final (extracción contrastada; visor no disponible)",
+    "recuperacion": "2026-12-10",
+    "uso": "consulta local; no redistribuir",
+    "firmas": "no verificadas"
+  }
+]

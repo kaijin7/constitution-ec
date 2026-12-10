@@ -1,0 +1,90 @@
+[
+  {
+    "casillero": "A",
+    "yes": 7079407,
+    "no": 2720584,
+    "resultado": "aprobado",
+    "propuesta_paginas": [
+      23,
+      24
+    ],
+    "resultado_paginas": [
+      48
+    ],
+    "disposiciones": [
+      "EC.CRE.2008.ART.158",
+      "EC.CRE.GENERAL.3",
+      "EC.CRE.REFORMA.2024.A.TRANSITORIA.2",
+      "EC.CRE.REFORMA.2024.A.TRANSITORIA.3",
+      "EC.CRE.REFORMA.2024.A.FINAL"
+    ],
+    "efecto": "reforma parcial; cláusula desde publicación; reconstrucción de aplicación pendiente"
+  },
+  {
+    "casillero": "B",
+    "yes": 6263941,
+    "no": 3472059,
+    "resultado": "aprobado",
+    "propuesta_paginas": [
+      25
+    ],
+    "resultado_paginas": [
+      48,
+      49
+    ],
+    "disposiciones": [
+      "EC.CRE.2008.ART.79"
+    ],
+    "efecto": "enmienda; además Ley de Extradición; aplicación pendiente"
+  },
+  {
+    "casillero": "C",
+    "yes": 5771174,
+    "no": 3860518,
+    "resultado": "aprobado",
+    "propuesta_paginas": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "resultado_paginas": [
+      49
+    ],
+    "disposiciones": [
+      "EC.CRE.2008.ART.86.NUM.2",
+      "EC.CRE.2008.ART.86.NUM.3"
+    ],
+    "efecto": "enmienda; reformas legales LOGJCC difieren un año; reglas transitorias de competencia y posesión; vigencia constitucional y aplicación por expediente separadas"
+  },
+  {
+    "casillero": "D",
+    "yes": 3314564,
+    "no": 6199181,
+    "resultado": "rechazado",
+    "propuesta_paginas": [
+      30
+    ],
+    "resultado_paginas": [
+      49
+    ],
+    "disposiciones": [
+      "EC.CRE.2008.ART.422"
+    ],
+    "efecto": "propuesta no incorporable por este resultado"
+  },
+  {
+    "casillero": "E",
+    "yes": 2912979,
+    "no": 6638627,
+    "resultado": "rechazado",
+    "propuesta_paginas": [],
+    "resultado_paginas": [
+      49
+    ],
+    "disposiciones": [],
+    "efecto": "propuesta no incorporable; anexo específico pendiente de cotejo"
+  }
+]

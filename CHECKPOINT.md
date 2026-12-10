@@ -1,5 +1,15 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · GPT + RDC · referéndum 2024, fuentes LOFL y F01 inicial
+
+Base 21e0a84. Cuatro PDF adicionales (RO 508, 554, 610, 142), 14 PDF locales, hashes y páginas en data/manifests/history-2024-2025.json. RO 508/554 y 610 cotejo visual de páginas pertinentes; RO 142 extracción de fuentes y archivo local, visor no disponible. No se verificaron firmas. RO 610 y 142 reforman expresamente art. 9 LOFL, no art. 64; no acreditan cadena integral ni cambian clasificación del candidato previo. RO 610 cláusula de vigencia diferida.
+
+Referendum.lean certifica seis teoremas: aprobación/rechazo por votos válidos, control de incorporación con publicación y anexo verificado, rechazo no incorporable y resultados A-E (tres sí, dos no). Anexos A, B, C contrastados; C separa art. 86, reformas LOGJCC y disposiciones transitorias de aplicación. D identificado (422) y E pendiente de cotejo específico. Inventario piloto research/referendum-2024.json y explicación research/history-2024-2025.md. No reconstrucción completa ni vigencia al corte.
+
+References.lean agrega siete teoremas: clasificación ternaria de rótulo numérico por edición y ámbito, condición necesaria y suficiente de ausencia/presencia, guardas, ejemplos sintéticos y enlace RT20 -> CRE179 en Presidencia, p. 166 línea 16. Evidencia results/reference-pilot.json y prueba de enlace con índice/hash. La presencia no certifica aplicación histórica. F01 inicial, no análisis exhaustivo ni ausencia real certificada. 46 teoremas y 19 pruebas Python. Primer build requirió quitar pasos redundantes de simplificación. Sin Codex, Work, push ni publicaciones. Siguiente: ampliar inventario 2011/2015/2018/2021, reconstruir art. 179, recuperar sentencia 12-25-IN/25 y formalizar versiones/fecha de conocimiento. Cero errores constitucionales certificados; un candidato documental previo.
+
+
+
 ## 2026-12-10 · GPT + RDC · núcleo temporal y divergencia documental
 
 Base a71e90f. Nuevo expediente research/art138-lofl-divergence.md, identificador EC-CRE-QUANT-CAND-0001: discrepancia textual PROBABLE, efecto jurídico UNRESOLVED. No es un hallazgo constitucional certificado ni jurídicamente revisado. La compilación LOFL alojada en mit.gob.ec declara última reforma 13-10-2025 y conserva mayoría calificada para objeción parcial (PDF 49). Cotejo visual de pp. 1 y 49, hash local verificado y manifiesto data/manifests/lofl2025.json. Diez PDF locales en total, sin redistribuir. La portada advierte vigencia general diferida de reforma 2020; no se logró recuperar la frase del original por extracción y falta cotejo visual de la disposición final. No se presume vigencia al corte ni ausencia de reformas posteriores. La propuesta LOFL vetada totalmente y no ratificada 27-01-2026 no es ley vigente.

@@ -1,0 +1,13 @@
+{
+  "id": "REF-PILOT-0001",
+  "source": "presidencia",
+  "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+  "origin": "EC.CRE.2008.RT.ART.20",
+  "target": "EC.CRE.2008.ART.179",
+  "page": 166,
+  "line": 16,
+  "status": "present_in_document",
+  "scope_resolved": true,
+  "coverage_complete": false,
+  "interpretation": "Referencia explícita al artículo 179 de la Constitución enmendada; presencia del rótulo documental, no acredita vigencia en el caso histórico. Revisión de extracción, no cotejo visual del original 2011."
+}
