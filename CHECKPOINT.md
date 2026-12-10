@@ -1,5 +1,10 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · GPT/RDC · reanudación y control de 2018/16-22-IN
+
+Base 147a17a verificada: 180 teoremas, 57 pruebas y 22 PDF, hash BASE correcto. GPT_RDC_HANDOFF leído íntegramente. Nuevos PDF auto16_22 (7p, auto 03-06-2022) y ro448ec (65p, sentencia 16-22-IN/24, 24-10-2024, publicación 16-12-2024), cotejo visual pp2 y 44/45/51; hashes manifiesto reelection-2022-2024. Alcance de mérito solo Código Democracia 93 inciso 2; CRE114/DG1/DG2 fuera del mérito, no validez universal. RO181 p6 visual, p7 extracción, convocatoria CNE p6 visual (descarga no PDF); no hash RO181 ni nueva solicitud al enlace 403. Separar fechas voto/proclamación/resultados/anexo, frontera jurídica null; DG1 apunta a arts2/4 y DT2 del instrumento 2015. Auto 8-16-IN/19 original y notificación pendientes. Election2018.lean (6 teoremas) y research/referendum-2018.json; 24 PDF comprobados, 59 pruebas aprobadas, 186 teoremas auditados. Ver research/reelection-2018-scope.md. RDC perdió conexión temporalmente durante verificación, recuperada y salida exitosa. No nuevos hallazgos certificados, no push. Siguiente: zonas CNC 19-12/35-102, historial 179-181/RT20 y fuente 2018 primaria cuando haya nueva ruta.
+
+
 ## 2026-12-10 · Traspaso de Codex a GPT y RDC · cierre local
 
 Desde el relevo 0d868e6 se completaron e90e6c0 (disposiciones y RO180), 8dda3cb (19 páginas señaladas y cinco controles) y 245498f (42 numerales por copia). Este último bloque añade verificación completa de 22 PDF, 57 pruebas Python, 180 teoremas Lean. Para el HEAD actual usar git log -1. Sin push, CI remota no ejecutada. Se mantienen siete casos y cero errores constitucionales certificados. Reserva semanal próxima al umbral. Leer las tres entradas siguientes junto con CODEX_HANDOFF.md y el anexo original. Estas entradas prevalecen sobre recuentos anteriores. No reiniciar ni repetir DVNS.

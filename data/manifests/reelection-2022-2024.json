@@ -1,0 +1,33 @@
+[
+  {
+    "id": "auto16_22",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic1OGJjOGFlMy03Y2RjLTQyZjktYjQ5Mi0xMWNkNTBjMTc3MDYucGRmJ30%3D",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Sala de Admisión de la Corte Constitucional",
+    "decision": "2022-06-03",
+    "publicacion": null,
+    "recuperacion": "2026-12-10",
+    "paginas": 7,
+    "sha256": "6b5fbf4d80618942bfc9c9e65eb16517c88b2eb16c7e22e40ad503b85cc15c31",
+    "uso": "Consulta local sin redistribución",
+    "firmas": "no verificadas",
+    "evidencia": "PDF 2 cotejo visual, párrs. 6–9 y nota 3; PDF 5 extracción, certificación mayoría y voto salvado.",
+    "vigencia_al_corte": "desconocida"
+  },
+  {
+    "id": "ro448ec",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNjI0MTAyM2UtMDRkYS00YWYwLWIwY2EtZTNlZDg5YWIzY2I4LnBkZiJ9",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Corte Constitucional",
+    "registro": "Edición Constitucional RO 448",
+    "publicacion": "2024-12-16",
+    "decision": "2024-10-24",
+    "recuperacion": "2026-12-10",
+    "paginas": 65,
+    "sha256": "b4b396fa21a42a0123582bb50a6693e01f54f5b1fffea9e3df019ade2827f02e",
+    "uso": "Consulta local sin redistribución",
+    "firmas": "no verificadas",
+    "evidencia": "Sentencia 16-22-IN/24 PDF 44,45,51 cotejo visual; decisión limitada al segundo inciso de artículo 93 Código de la Democracia.",
+    "vigencia_al_corte": "desconocida"
+  }
+]

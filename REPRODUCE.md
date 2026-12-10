@@ -99,3 +99,7 @@ Ejecutar python scripts/subdivision_audit.py --check tras generar la extracción
 ## Traspaso de Codex a GPT y RDC · cierre local
 
 python scripts/check_sources.py desde raíz con los PDF locales. Exige correspondencia entre IDs de manifiestos y archivos PDF, cabecera y SHA-256. Excluye descargas parciales .part. No valida firmas ni vigencia. En CI solo se prueba el control con archivos sintéticos.
+
+## Referéndum 2018 y alcance de decisión 16-22-IN/24
+
+Ejecutar python scripts/check_sources.py, python -m unittest discover -s tests y python scripts/verify.py. Los dos PDF nuevos están en el manifiesto reelection-2022-2024.json. research/referendum-2018.json conserva las fechas de hitos por separado y no asigna una frontera jurídica. El RO181 y la convocatoria CNE cotejados vía web no forman parte de los PDF locales; no atribuirles hash. La desestimación no constituye pronunciamiento de fondo de CRE114 o DG1/DG2.

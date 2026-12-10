@@ -1,0 +1,89 @@
+{
+  "question": 2,
+  "election": "2018-02-04",
+  "proclamation": "2018-02-08",
+  "results_publication": "2018-02-14",
+  "annex_publication": "2018-02-15",
+  "legal_boundary": null,
+  "votes": {
+    "yes": 6115590,
+    "no": 3410298
+  },
+  "affected_2015": [
+    {
+      "group": "article",
+      "number": 2
+    },
+    {
+      "group": "article",
+      "number": 4
+    },
+    {
+      "group": "transitional",
+      "number": 2
+    }
+  ],
+  "new_provisions": [
+    "EC.CRE.2008.ART.114",
+    "EC.CRE.2008.ART.144.PAR.2",
+    "EC.Q2.2018-02-15.RO181.DG.1",
+    "EC.Q2.2018-02-15.RO181.DG.2"
+  ],
+  "legal_status": "UNRESOLVED",
+  "local_sources": [
+    {
+      "id": "ro180",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "auto16_22",
+      "pages": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "ro448ec",
+      "pages": [
+        44,
+        45,
+        51
+      ]
+    }
+  ],
+  "external_sources": [
+    {
+      "url": "https://www.registroficial.gob.ec/suplemento-al-registro-oficial-no-181-7/",
+      "role": "official_catalogue",
+      "local_sha256": null
+    },
+    {
+      "url": "https://esilecstorage.s3.amazonaws.com/biblioteca_silec/REGOFPDF/2018/BED882E7E8B9F9E03D6F1D1A2373AD6EBD7BD629.pdf",
+      "role": "published_annex_visual_p6_text_p7",
+      "local_sha256": null
+    },
+    {
+      "url": "https://www.cne.gob.ec/images/d/2018/Consulta/CONVOCATORIA_CONSULTA_POPULAR_Y_REFER%C3%89NDUM_2018.pdf",
+      "role": "call_visual_p6_not_published_annex",
+      "local_sha256": null
+    }
+  ],
+  "judicial_scope": {
+    "admission": "2022-06-03",
+    "decision": "2024-10-24",
+    "publication": "2024-12-16",
+    "admitted": [
+      "electoral93Second"
+    ],
+    "outside_merits": [
+      "constitution114",
+      "constitutionGeneral1",
+      "constitutionGeneral2"
+    ],
+    "outcome": "dismissed_on_arguments",
+    "universal_validity": null
+  },
+  "notification_2018": null
+}
