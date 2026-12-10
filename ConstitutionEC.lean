@@ -6,3 +6,4 @@ import ConstitutionEC.Art138Application
 import ConstitutionEC.Temporal
 import ConstitutionEC.Referendum
 import ConstitutionEC.References
+import ConstitutionEC.Versions

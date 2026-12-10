@@ -1,0 +1,95 @@
+[
+  {
+    "id": "E2011-Q4-Q5",
+    "source": "ro490",
+    "kind": "reform",
+    "provisions": [
+      "RT20",
+      "179",
+      "181"
+    ],
+    "publication": "2011-07-13",
+    "decision": null,
+    "commencement": null,
+    "effect_end": null,
+    "knowledge": "2026-12-10",
+    "pages": [
+      3,
+      4
+    ],
+    "note": "Q4 establece referencia a art. 179; Q5 modifica arts. 179 y 181. No asignar vigencia continua."
+  },
+  {
+    "id": "E2015-DEFERRED",
+    "source": "ro653",
+    "kind": "reform",
+    "provisions": [
+      "114",
+      "144.2"
+    ],
+    "publication": "2015-12-21",
+    "decision": null,
+    "commencement": "2017-05-24",
+    "effect_end": null,
+    "knowledge": "2026-12-10",
+    "pages": [
+      2,
+      3
+    ],
+    "note": "Fecha literal de la disposicion transitoria segunda, pendiente cotejo facsimilar. El fin no se deduce de la clausula."
+  },
+  {
+    "id": "E2018-CC",
+    "source": "sent018",
+    "kind": "judgment",
+    "provisions": [],
+    "publication": "2019-04-30",
+    "decision": "2018-08-01",
+    "commencement": null,
+    "effect_end": null,
+    "knowledge": "2026-12-10",
+    "pages": [],
+    "note": "Declaracion por forma; exceptua enmiendas 2 y 4, derogadas por referendum 2018. Notificacion y efectos pendientes de fuente primaria; RO 180 pendiente."
+  },
+  {
+    "id": "E2021-272",
+    "source": "ro377",
+    "kind": "reform",
+    "provisions": [
+      "272.4"
+    ],
+    "publication": "2021-01-25",
+    "decision": null,
+    "commencement": "2021-01-25",
+    "effect_end": null,
+    "knowledge": "2026-12-10",
+    "pages": [
+      3,
+      4
+    ],
+    "note": "Fecha impresa prevalece como observacion documental frente a metadato del portal; transitoria 120 dias, no prueba cumplimiento."
+  },
+  {
+    "id": "E2025-CJ",
+    "source": "sent12_25",
+    "kind": "judgment",
+    "provisions": [
+      "CJ006-2025.1",
+      "CJ006-2025.3",
+      "CJ006-2025.4",
+      "CJ006-2025.5",
+      "CJ006-2025.6",
+      "CJ006-2025.7"
+    ],
+    "publication": null,
+    "decision": "2025-05-26",
+    "commencement": null,
+    "effect_end": null,
+    "knowledge": "2026-12-10",
+    "pages": [
+      34,
+      35
+    ],
+    "note": "Declaracion oficial; no invalida el art. 86 CRE. No incluir art. 2 en lista no equivale a declarar su validez."
+  }
+]

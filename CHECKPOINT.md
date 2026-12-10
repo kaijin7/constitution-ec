@@ -1,5 +1,12 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## Iteracion 2026-12-10 — versiones y decisiones
+- 5 PDF adicionales (RO 490, RO 653, RO 377, sentencia 018-18-SIN-CC y 12-25-IN/25); 19 PDF locales en total. Manifest y registro version-events; hash comprobado si hay copia local.
+- Versions.lean: cobertura bitemporal documental, conflicto simetrico, clausulas 2015/2021 y alcance de fallo CJ. 57 teoremas esperados; verificar auditoria. Dos pruebas nuevas.
+- Sin inferencia de fin de vigencia, fecha de efectos 2018/2025 ni validez de art. 2 CJ. RO 653 y sentencia 018 sin cotejo facsimilar completo; RO 180/auto 8-16-AN/19 pendientes. Cero nuevos errores constitucionales confirmados.
+- Proxima unidad: fuente primaria 2018, reconstruccion por disposicion y extraccion de referencias con controles de contexto.
+
+
 ## 2026-12-10 · GPT + RDC · referéndum 2024, fuentes LOFL y F01 inicial
 
 Base 21e0a84. Cuatro PDF adicionales (RO 508, 554, 610, 142), 14 PDF locales, hashes y páginas en data/manifests/history-2024-2025.json. RO 508/554 y 610 cotejo visual de páginas pertinentes; RO 142 extracción de fuentes y archivo local, visor no disponible. No se verificaron firmas. RO 610 y 142 reforman expresamente art. 9 LOFL, no art. 64; no acreditan cadena integral ni cambian clasificación del candidato previo. RO 610 cláusula de vigencia diferida.

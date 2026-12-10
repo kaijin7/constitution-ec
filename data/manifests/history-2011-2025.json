@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ro490",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2M1YTUwMjYtZTcyMS00NTExLWFlMmEtZGE2MjZlMDllYjUzLnBkZiJ9",
+    "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec",
+    "pages": 36,
+    "published": "2011-07-13",
+    "review": "visual pp.1-3; RO 490"
+  },
+  {
+    "id": "ro653",
+    "url": "https://www.puertobolivar.gob.ec/images/2016/Transparencia/Documentos/Juridico/ENMIENDAS_CONSTITUCIONALES_21_diciembre_2015.pdf",
+    "sha256": "e8f10f630f8361cf3db829d3cc77e175bdc058ed1830b7614c6c586ff0b3ae45",
+    "pages": 3,
+    "published": "2015-12-21",
+    "review": "digitizacion textual pp.2-3; cotejo visual no disponible; RO 653"
+  },
+  {
+    "id": "ro377",
+    "url": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-29/Enmiendas/3sro377_20210125.pdf",
+    "sha256": "bb1b35f24185e93e9766cb21462bf7dcd582b41ec28bda8f78a3cefc1be091a9",
+    "pages": 16,
+    "published": "2021-01-25",
+    "review": "visual pp.3-4; fecha impresa"
+  },
+  {
+    "id": "sent018",
+    "url": "https://www.enamiep.gob.ec/wp-content/uploads/downloads/2020/07/DECLARATORIA-INCONSTITUCIONALIDAD-ENMIENDAS-2015.pdf",
+    "sha256": "3b2eac078cdf151e3e9a38c2daddbb7da758a0342beb548b98d2c35738fc707e",
+    "pages": 55,
+    "published": "2019-04-30",
+    "review": "copia institucional textual; fecha de efectos no resuelta"
+  },
+  {
+    "id": "sent12_25",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkZDRlZmYwMy00NGNkLTRjZjUtOGQ3OS0wOGRkOTdhZGRlOWYucGRmJ30%3D",
+    "sha256": "8470b842608e341fc3eb0421a5083d61c57239f8c39dcc626df3239030324f22",
+    "pages": 35,
+    "published": null,
+    "review": "visual pp.34-35; fecha de decision 2025-05-26"
+  }
+]
