@@ -2,6 +2,16 @@
 
 **10 de diciembre de 2026 · America/Guayaquil · primera iteración de V1.** Este documento es autónomo. La primera parte explica cómo retomar la investigación. El anexo final contiene los 36.497 bytes del master prompt original, sin resumirlo. No hace falta recuperar la conversación anterior.
 
+## 2026-12-10 · Segundo traspaso a GPT normal y RDC · artículo 138
+
+Umbral observado de 8 % restante en cinco horas y 20 % semanal. Se detuvo la investigación. Esta actualización prevalece sobre la prioridad 1 anterior. Base previa 8ea7476 con CI aprobada. Consultar git log -1 para el commit de este traspaso. El anexo maestro sigue íntegro.
+
+Se recuperó el [tercer suplemento del RO 568](https://www.congope.gob.ec/wp-content/uploads/2024/12/Enmienda-Constitucional_Votacion-asambleistas-Art.-138.pdf) alojado en CONGOPE, 55 páginas. Quinto PDF local data/raw/ro568.pdf, SHA-256 153e8144604534ad32d7536336bc5e6022502ff6bf73731ea4580f8f14d93075. Manifiesto separado data/manifests/ro568.json. No añadirlo al extractor F06 de cuatro fuentes. Para recuperarlo en otro equipo usar la URL del manifiesto, verificar SHA-256 y consultar visualmente las páginas 4 a 6. La extracción de texto con pypdf fue insuficiente. Se cotejaron imágenes con Poppler. No se validaron firmas digitales.
+
+- P. 4, artículo único. Se sustituye el art. 138. Para ratificar el texto inicial ante objeción parcial se pasa de dos tercios de miembros en el RO 449, p. impresa 31, a mayoría absoluta. El allanamiento y enmienda requieren mayoría de asistentes. El plazo de examen es de treinta días desde la entrega. Ante objeción total se mantienen la espera de un año y los dos tercios de miembros.
+- P. 5, disposición final única. Entrada en vigor al publicarse el 30-05-2024. Si concurre objeción por inconstitucionalidad, se resuelve primero. P. 6, certificación que cita el dictamen 4-20-RC/20. Contraste con Presidencia p. 56 línea 9 y Defensoría p. 54 línea 11. El CNC p. 31 líneas 101–103 presenta un defecto de digitalización en el verbo ratificar.
+- Próximo paso concreto para GPT con RDC: modelar el evento del 30 de mayo y probar el 29, 30 y 31 de mayo de 2024, distinguiendo vigencia de aplicación a expedientes pendientes. Comprobar cambios intermedios, dictamen y reglas de denominador y redondeo antes de asignar votos. No usar 138 como número de miembros reales. No se modificó Lean ni se declaró un hallazgo. Vigencia integral al corte pendiente. Después retomar prioridad 2.
+
 ## Instrucción de reanudación
 
 > Continúa CONSTITUTION.EC en español desde el repositorio existente. Usa RDC si está disponible y autorizado para acceder a este equipo. Lee este estado, comprueba la raíz, la rama y los cambios pendientes, y valida el trabajo previo con los comandos de abajo. Conserva los archivos del usuario. Continúa por la prioridad 1. Distingue evidencia primaria, transformación, interpretación, modelo y demostración. No atribuyas vigencia o errores a partir de una extracción. Actualiza este archivo y RESEARCH.md al terminar cada avance significativo, sin alterar el anexo. Si no hay acceso al equipo, informa qué pudiste comprobar y no simules ejecuciones.
