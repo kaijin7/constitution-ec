@@ -1,5 +1,10 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · GPT + RDC · F04 y ampliación F01
+
+Base 47a9e29. Calendar.lean (8 teoremas) y CalendarSnapshot.lean (2 certificados de 19 tuplas observadas). Calendario gregoriano, año positivo, equivalencia de invalidez, periodicidad bisiesta 400 años; 184800 combinaciones comparadas con datetime y 5 fronteras. 93 ocurrencias de fechas, cero imposibles en muestra restringida; 24 referencias candidatas (22 segmentos marcados como nota, 2 RT20→179 sin marcador), 3 multirrenglón, 12 listas, 4 con numerales. Todos los destinos numéricos presentes en índices; no implica vigencia ni cobertura. Nuevos snapshots y scripts/scan_extended.py, preservados los anteriores. Sin nuevas fuentes descargadas ni hallazgos certificados. 74 teoremas auditados, 29 pruebas Python. Primera compilación requirió correcciones aritméticas y de codificación en certificado, verificadas finalmente. Reproducción con --check. Ver research/calendar-reference-extension.md. Próximo: F05 intervalos y F02/F03 con guardas; fuentes 2018 pendientes. No publicar ni push.
+
+
 ## 2026-12-10 · GPT + RDC · F01 reproducible y dos rutas de cese 2015
 
 Base 8ee3539. Veinte PDF locales con manifiesto; nuevo expediente ESACC que contiene sentencia 11-16-CN/19, imagen p. impresa 7 cotejada. Auto 8-16-IN-19 citado en párr. 31, efecto desde notificación, excepción 2/4 (referéndum RO 180, 14-02-2018). Identificador RO 653 en párr. 28 vs 635 en la cita; discrepancia documental, no error constitucional. Acuerdo MDT-2019-373 RO 102 digitalizado corrobora 02-08-2018; descarga 403 y sin imagen, no hash ni original. Fichas RO 180/181 localizadas, facsímiles y auto original pendientes. Mantener fecha de efectos no certificada en evento previo. Amendments2015.lean añade siete teoremas sobre rutas, límites e incertidumbre; 64 totales, 25 pruebas Python previstas. Sin nuevos errores constitucionales confirmados.

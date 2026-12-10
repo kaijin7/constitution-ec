@@ -1,0 +1,540 @@
+[
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 34,
+    "first_line": 30,
+    "column": 43,
+    "last_line": 30,
+    "end_column": 84,
+    "nearest_label": "EC.CRE.2008.ART.81",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      120
+    ],
+    "numerals": [
+      6
+    ],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 53,
+    "first_line": 26,
+    "column": 89,
+    "last_line": 27,
+    "end_column": 22,
+    "nearest_label": "EC.CRE.2008.ART.131",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      154
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 111,
+    "first_line": 33,
+    "column": 16,
+    "last_line": 33,
+    "end_column": 54,
+    "nearest_label": "EC.CRE.2008.ART.313",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 111,
+    "first_line": 35,
+    "column": 37,
+    "last_line": 35,
+    "end_column": 79,
+    "nearest_label": "EC.CRE.2008.ART.313",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 113,
+    "first_line": 27,
+    "column": 16,
+    "last_line": 27,
+    "end_column": 54,
+    "nearest_label": "EC.CRE.2008.ART.315",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 113,
+    "first_line": 29,
+    "column": 37,
+    "last_line": 29,
+    "end_column": 79,
+    "nearest_label": "EC.CRE.2008.ART.315",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 115,
+    "first_line": 6,
+    "column": 16,
+    "last_line": 6,
+    "end_column": 54,
+    "nearest_label": "EC.CRE.2008.ART.316",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 115,
+    "first_line": 8,
+    "column": 37,
+    "last_line": 8,
+    "end_column": 79,
+    "nearest_label": "EC.CRE.2008.ART.316",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 142,
+    "first_line": 33,
+    "column": 63,
+    "last_line": 33,
+    "end_column": 93,
+    "nearest_label": "EC.CRE.2008.ART.408",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      408
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 147,
+    "first_line": 7,
+    "column": 49,
+    "last_line": 7,
+    "end_column": 75,
+    "nearest_label": "EC.CRE.2008.ART.422",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      190
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 151,
+    "first_line": 37,
+    "column": 53,
+    "last_line": 38,
+    "end_column": 12,
+    "nearest_label": "EC.CRE.2008.ART.436",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      436
+    ],
+    "numerals": [
+      1,
+      6
+    ],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 166,
+    "first_line": 16,
+    "column": 7,
+    "last_line": 16,
+    "end_column": 37,
+    "nearest_label": "EC.CRE.2008.RT.ART.20",
+    "context": "unclassified",
+    "legal_status": "unresolved",
+    "articles": [
+      179
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 33,
+    "first_line": 29,
+    "column": 53,
+    "last_line": 29,
+    "end_column": 94,
+    "nearest_label": "EC.CRE.2008.ART.81",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      120
+    ],
+    "numerals": [
+      6
+    ],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 51,
+    "first_line": 32,
+    "column": 1,
+    "last_line": 32,
+    "end_column": 31,
+    "nearest_label": "EC.CRE.2008.ART.131",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      154
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 106,
+    "first_line": 20,
+    "column": 16,
+    "last_line": 20,
+    "end_column": 54,
+    "nearest_label": "EC.CRE.2008.ART.313",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 106,
+    "first_line": 23,
+    "column": 37,
+    "last_line": 23,
+    "end_column": 79,
+    "nearest_label": "EC.CRE.2008.ART.313",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 108,
+    "first_line": 15,
+    "column": 16,
+    "last_line": 15,
+    "end_column": 54,
+    "nearest_label": "EC.CRE.2008.ART.315",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 108,
+    "first_line": 18,
+    "column": 37,
+    "last_line": 18,
+    "end_column": 79,
+    "nearest_label": "EC.CRE.2008.ART.315",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 109,
+    "first_line": 33,
+    "column": 16,
+    "last_line": 33,
+    "end_column": 54,
+    "nearest_label": "EC.CRE.2008.ART.316",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 109,
+    "first_line": 36,
+    "column": 37,
+    "last_line": 36,
+    "end_column": 79,
+    "nearest_label": "EC.CRE.2008.ART.316",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      313,
+      315,
+      316
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 136,
+    "first_line": 14,
+    "column": 63,
+    "last_line": 14,
+    "end_column": 93,
+    "nearest_label": "EC.CRE.2008.ART.408",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      408
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 140,
+    "first_line": 17,
+    "column": 49,
+    "last_line": 17,
+    "end_column": 75,
+    "nearest_label": "EC.CRE.2008.ART.422",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      190
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 145,
+    "first_line": 7,
+    "column": 53,
+    "last_line": 8,
+    "end_column": 12,
+    "nearest_label": "EC.CRE.2008.ART.436",
+    "context": "marked_note",
+    "legal_status": "unresolved",
+    "articles": [
+      436
+    ],
+    "numerals": [
+      1,
+      6
+    ],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 159,
+    "first_line": 7,
+    "column": 19,
+    "last_line": 7,
+    "end_column": 49,
+    "nearest_label": "EC.CRE.2008.RT.ART.20",
+    "context": "unclassified",
+    "legal_status": "unresolved",
+    "articles": [
+      179
+    ],
+    "numerals": [],
+    "literal": null,
+    "article_labels_present": [
+      true
+    ]
+  }
+]
