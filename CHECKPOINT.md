@@ -1,5 +1,17 @@
 # CONSTITUTION.EC · checkpoint para GPT normal y RDC
 
+## 2026-12-10 · Iteración GPT + RDC · aplicación observada y cómputo LOFL
+
+Base de trabajo 9e67445, rama main. Esta actualización prevalece sobre anteriores. Se recuperaron cuatro PDF auxiliares por RDC (RO 326, acta 931, RO 584 y dictamen 4-20-RC/20), con hash y páginas en data/manifests/art138-evidence.json; nueve PDF locales en total, no incorporarlos al extractor constitucional de cuatro fuentes ni publicar los archivos. Expediente documental en research/art138-application.md. La revisión visual del RO 326 directo no estuvo disponible en el visor web; se contrastó su extracción con la imagen del art. 8 en compilación institucional. No se verificaron firmas.
+
+Caso histórico observado: objeción parcial de Participación Ciudadana recibida 15-05-2024, enmienda 30-05, votación 04-06: 76 afirmativos, 29 negativos, 16 abstenciones, 121 registrados, umbral explícito 70 (antes 92), aprobación de ratificación de arts. 2, 5 y disposición reformatoria segunda; RO 584 publicado 21-06. Caso singular documentado, no regla vinculante universal para todos los pendientes. La Asamblea informó 137 miembros para instalación 2023; no inferir denominador exacto únicamente de 92/70 ni confundir presentes con integrantes.
+
+Art138Application.lean agrega ocho teoremas: fórmula redondeada LOFL, equivalencia, diferencia en impares, coincidencia en pares, relajación para n≥4, ambigüedad del denominador, comparación de caso real y testigo sintético. El prototipo Votes permanece intacto y se distingue la mayoría estricta (69 de 137) de la lectura aritmética del art. 8 LOFL (70). No se certificó validez jurídica general ni hallazgo constitucional. Cuatro teoremas nuevos sin dependencias de axiomas; los restantes solo dependencias estándar permitidas. 22 teoremas totales, 14 pruebas Python, 126.250 comparaciones acotadas adicionales (n=1..500, v=0..n+1). El intento inicial de dos certificados necesitó desplegar Votes.condition para inferir Decidable; el primer test de manifiesto detectó un carácter omitido en el hash transcrito, corregido calculándolo desde el archivo. Repetición satisfactoria.
+
+Siguiente prioridad: comprobar la versión exacta de LOFL art. 64 durante y después de la enmienda, con reformas y decisiones relevantes; documentar posible divergencia entre los umbrales de LOFL y Constitución sin declarar inconstitucionalidad, modelar aplicación como estado desconocido cuando falte evidencia. Después construir registro temporal reutilizable y examinar RO 554; no expandir V2. Hallazgos constitucionales certificados, condicionales, probables y jurídicamente revisados: cero. Dos falsos positivos históricos se mantienen. La vigencia integral al 10-12-2026 sigue no acreditada. La cuota de Codex no se consultó ni se utilizó. Ejecutar git log -1, suite Python y scripts/verify.py en RDC antes de reanudar.
+
+
+
 **10 de diciembre de 2026 · America/Guayaquil · primera iteración de V1.** Este documento es autónomo. La primera parte explica cómo retomar la investigación. El anexo final contiene los 36.497 bytes del master prompt original, sin resumirlo. No hace falta recuperar la conversación anterior.
 
 ## 2026-12-10 · Último estado para GPT y RDC · corte temporal cerrado

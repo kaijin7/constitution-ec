@@ -14,3 +14,7 @@ Las dos compilaciones declaran como reforma más reciente el tercer suplemento d
 La [nota de la Asamblea](https://www.asambleanacional.gob.ec/es/noticia/96601-la-enmienda-al-articulo-138-de-la-constitucion-ya-esta) y la [ficha del RO 568](https://www.registroficial.gob.ec/tercer-suplemento-al-registro-oficial-no-568/) orientan el ensayo de F16. El original del art. 138 está en la página impresa 31 del RO 449. La sustitución se localiza en los dos consolidados desde las páginas PDF 55 y 53 respectivamente. Falta incorporar el propio instrumento enmendatorio y acreditar el denominador y la interpretación de cada umbral.
 
 Otras pistas y vacíos se registran en [control de versiones](research/fuentes-ec.md). Los enlaces de investigación todavía sin captura no integran el corpus formal. Se conservan las copias y extracciones exclusivamente en el equipo local. Pendiente definir licencias propias de código y metadatos antes de cualquier distribución.
+
+## Evidencia auxiliar del art. 138
+
+El RO 568 ya consta en data/manifests/ro568.json. El [expediente de aplicación y mayorías](research/art138-application.md) y su [manifiesto auxiliar](data/manifests/art138-evidence.json) distinguen los cuatro documentos adicionales del corpus constitucional base. Los archivos fuente quedan locales. La regla general para todos los expedientes pendientes no se ha acreditado.

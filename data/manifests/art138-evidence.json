@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ro326",
+    "url": "https://www.asambleanacional.gob.ec/es/system/files/sro326_20201110.pdf",
+    "custodio": "Asamblea Nacional",
+    "emisor": "Asamblea Nacional",
+    "publicacion": "2020-11-10",
+    "registro": "Suplemento RO 326",
+    "paginas": 104,
+    "sha256": "7037bf4e15c5c37ff612408a89063c66e2a129ec42f0be29bf8f83ed955450d5",
+    "evidencia": "pp. impresas 7-8 art. 6 (LOFL art. 8), pp. 48-49 art. 58 (LOFL art. 64); texto extraído, art. 8 cotejado visualmente en consolidación oficial, no firma validada",
+    "recuperacion": "2026-12-10",
+    "vigencia_al_corte": "no evaluada",
+    "uso": "consulta local sin redistribución",
+    "firmas": "no verificadas"
+  },
+  {
+    "id": "acta931",
+    "url": "https://archivo.asambleanacional.gob.ec/uploads/r/archivo-biblioteca-juan-leon-mera-5/b/e/b/bebfc29a4d6014fd28448fb20f1d19a0104010062e552c194a9685315f130e5a/931_20240604.pdf",
+    "custodio": "Archivo Asamblea Nacional",
+    "emisor": "Asamblea Nacional",
+    "fecha_acto": "2024-06-04",
+    "publicacion": null,
+    "paginas": 112,
+    "sha256": "bebfc29a4d6014fd28448fb20f1d19a0104010062e552c194a9685315f130e5a",
+    "evidencia": "p. impresa 53, PDF 59: 121 registrados, 76 sí, 29 no, 16 abstenciones, 0 blancos, nuevo umbral 70 vs 92; aprobación declarada",
+    "recuperacion": "2026-12-10",
+    "vigencia_al_corte": "no evaluada",
+    "uso": "consulta local sin redistribución",
+    "firmas": "no verificadas"
+  },
+  {
+    "id": "ro584",
+    "url": "https://www.asambleanacional.gob.ec/es/system/files/ro_publicacion.pdf",
+    "custodio": "Asamblea Nacional",
+    "emisor": "Asamblea Nacional",
+    "publicacion": "2024-06-21",
+    "registro": "Cuarto Suplemento RO 584",
+    "paginas": 14,
+    "sha256": "624cb3dfc5bfbf284269f724efc166c98bf2f362a2ed109f88c0bc26063d16c5",
+    "evidencia": "p. PDF 2: oficio AN-SG-2024-0360-O, objeción 2024-05-15, ratificación parcial 2024-06-04",
+    "recuperacion": "2026-12-10",
+    "vigencia_al_corte": "no evaluada",
+    "uso": "consulta local sin redistribución",
+    "firmas": "no verificadas"
+  },
+  {
+    "id": "dictamen4-20",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOiczOThlMWE3My1kYWNkLTRhZmMtYTJmMC04OGJhYWRiZjJhMmEucGRmJ30%3D",
+    "custodio": "Corte Constitucional",
+    "emisor": "Corte Constitucional",
+    "fecha_acto": "2020-10-14",
+    "publicacion": null,
+    "paginas": 8,
+    "sha256": "9fc65b86d25a44f12949ef219e401bbcfb76b55dacdd2fd258b278670af92505",
+    "evidencia": "p. 5: decisión de vía de enmienda art. 441(2); no resuelve expedientes pendientes; menciona 91 y 70 en motivación (anterior a RO 326)",
+    "recuperacion": "2026-12-10",
+    "vigencia_al_corte": "no evaluada",
+    "uso": "consulta local sin redistribución",
+    "firmas": "no verificadas"
+  }
+]
