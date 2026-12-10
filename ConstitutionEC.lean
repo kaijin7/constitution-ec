@@ -7,3 +7,4 @@ import ConstitutionEC.Temporal
 import ConstitutionEC.Referendum
 import ConstitutionEC.References
 import ConstitutionEC.Versions
+import ConstitutionEC.Amendments2015

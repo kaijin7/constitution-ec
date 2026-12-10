@@ -1,0 +1,86 @@
+[
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 142,
+    "line": 33,
+    "column": 63,
+    "nearest_label": "EC.CRE.2008.ART.408",
+    "proposed_target": "EC.CRE.2008.ART.408",
+    "target_label_present": true,
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 147,
+    "line": 7,
+    "column": 49,
+    "nearest_label": "EC.CRE.2008.ART.422",
+    "proposed_target": "EC.CRE.2008.ART.190",
+    "target_label_present": true,
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "page": 166,
+    "line": 16,
+    "column": 7,
+    "nearest_label": "EC.CRE.2008.RT.ART.20",
+    "proposed_target": "EC.CRE.2008.ART.179",
+    "target_label_present": true,
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 51,
+    "line": 32,
+    "column": 1,
+    "nearest_label": "EC.CRE.2008.ART.131",
+    "proposed_target": "EC.CRE.2008.ART.154",
+    "target_label_present": true,
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 136,
+    "line": 14,
+    "column": 63,
+    "nearest_label": "EC.CRE.2008.ART.408",
+    "proposed_target": "EC.CRE.2008.ART.408",
+    "target_label_present": true,
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 140,
+    "line": 17,
+    "column": 49,
+    "nearest_label": "EC.CRE.2008.ART.422",
+    "proposed_target": "EC.CRE.2008.ART.190",
+    "target_label_present": true,
+    "reviewed": false,
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "page": 159,
+    "line": 7,
+    "column": 19,
+    "nearest_label": "EC.CRE.2008.RT.ART.20",
+    "proposed_target": "EC.CRE.2008.ART.179",
+    "target_label_present": true,
+    "reviewed": false,
+    "legal_status": "unresolved"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "source": "presidencia",
+    "page": 142,
+    "line": 33,
+    "kind": "editorial_note",
+    "note": "La línea está bajo nota de sentencia interpretativa 0006-09-SIC-CC; no es remisión en el texto del art. 408.",
+    "review": "contexto extraído; cotejo visual pendiente",
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "presidencia",
+    "page": 147,
+    "line": 7,
+    "kind": "editorial_note",
+    "note": "Nota de sentencia 0001-09-SIC-CC; no es remisión textual del art. 422.",
+    "review": "contexto extraído; cotejo visual pendiente",
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "presidencia",
+    "page": 166,
+    "line": 16,
+    "kind": "normative_reference",
+    "note": "RT art. 20, segundo párrafo del texto, referencia a CRE art. 179.",
+    "review": "contexto extraído; cotejo visual pendiente",
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "page": 51,
+    "line": 32,
+    "kind": "editorial_note",
+    "note": "Nota sobre sentencia 1-11-IC/20; no es remisión textual del art. 131.",
+    "review": "contexto extraído; cotejo visual pendiente",
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "page": 136,
+    "line": 14,
+    "kind": "editorial_note",
+    "note": "Misma nota de 0006-09-SIC-CC.",
+    "review": "contexto extraído; cotejo visual pendiente",
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "page": 140,
+    "line": 17,
+    "kind": "editorial_note",
+    "note": "Misma nota de 0001-09-SIC-CC.",
+    "review": "contexto extraído; cotejo visual pendiente",
+    "legal_status": "unresolved"
+  },
+  {
+    "source": "defensoria",
+    "page": 159,
+    "line": 7,
+    "kind": "normative_reference",
+    "note": "Misma referencia histórica RT art. 20 a CRE art. 179.",
+    "review": "contexto extraído; cotejo visual pendiente",
+    "legal_status": "unresolved"
+  }
+]
