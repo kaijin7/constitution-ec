@@ -1,0 +1,274 @@
+[
+  {
+    "id": "EC-CRE-QUANT-CAND-0001",
+    "detectors": [
+      "F11",
+      "F15",
+      "F16"
+    ],
+    "classification": "PROBABLE",
+    "legal_status": "UNRESOLVED",
+    "type": "documentary_divergence",
+    "sources": [
+      {
+        "id": "ro568",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "id": "lofl2025",
+        "pages": [
+          4,
+          49
+        ]
+      },
+      {
+        "id": "acta931",
+        "pages": [
+          59
+        ]
+      },
+      {
+        "id": "ro584",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "proofs": [
+      "ConstitutionEC.CaseAudit.recorded_vote_gap",
+      "ConstitutionEC.Temporal.gap_137"
+    ],
+    "facts": {
+      "recorded_yes": 76,
+      "reported_new_threshold": 70,
+      "reported_old_threshold": 92
+    },
+    "missing": [
+      "cadena de vigencia del artículo 64",
+      "aplicación simultánea y reglas de jerarquía",
+      "revisión jurídica independiente"
+    ],
+    "certified_legal_error": false
+  },
+  {
+    "id": "EC-CRE-REF-PILOT-0001",
+    "detectors": [
+      "F01",
+      "F02",
+      "F03"
+    ],
+    "classification": "UNRESOLVED",
+    "legal_status": "UNRESOLVED",
+    "type": "historical_reference",
+    "sources": [
+      {
+        "id": "presidencia",
+        "pages": [
+          166
+        ]
+      },
+      {
+        "id": "defensoria",
+        "pages": [
+          159
+        ]
+      },
+      {
+        "id": "ro490",
+        "pages": [
+          3,
+          4
+        ]
+      }
+    ],
+    "proofs": [
+      "ConstitutionEC.References.transition_reference",
+      "ConstitutionEC.CaseAudit.rt20_unresolved"
+    ],
+    "facts": {
+      "origin": "EC.CRE.2008.RT.ART.20",
+      "target": "EC.CRE.2008.ART.179",
+      "documentary_label_present": true,
+      "cessation": null,
+      "inception": null
+    },
+    "missing": [
+      "fecha jurídicamente relevante del caso",
+      "cadena de versiones y excepciones"
+    ],
+    "certified_legal_error": false
+  },
+  {
+    "id": "EC-CRE-TIME-OBS-0001",
+    "detectors": [
+      "F05"
+    ],
+    "classification": "CONDITIONAL",
+    "legal_status": "UNRESOLVED",
+    "type": "elapsed_observation",
+    "sources": [
+      {
+        "id": "ro568",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "id": "ro584",
+        "pages": [
+          2
+        ]
+      },
+      {
+        "id": "acta931",
+        "pages": [
+          59
+        ]
+      }
+    ],
+    "proofs": [
+      "ConstitutionEC.CaseAudit.elapsed_observation",
+      "ConstitutionEC.CaseAudit.deadline_unresolved"
+    ],
+    "facts": {
+      "received": "2024-05-15",
+      "voted": "2024-06-04",
+      "elapsed_calendar_days": 20,
+      "textual_days": 30,
+      "second_comparable_obligation": null
+    },
+    "missing": [
+      "cómputo jurídico del plazo y su hecho inicial",
+      "segunda obligación comparable"
+    ],
+    "certified_legal_error": false
+  },
+  {
+    "id": "EC-CRE-CITE-OBS-0001",
+    "detectors": [
+      "F01",
+      "F07"
+    ],
+    "classification": "EDITORIAL",
+    "legal_status": "UNRESOLVED",
+    "type": "citation_discrepancy",
+    "sources": [
+      {
+        "id": "ro653",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "expediente11_16_cn",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "proofs": [],
+    "facts": {
+      "instrument_number": 653,
+      "judicial_paragraph_28": 653,
+      "judicial_quoted_paragraph_31": 635
+    },
+    "missing": [
+      "auto original y cadena de transcripción",
+      "atribución del lapsus"
+    ],
+    "certified_legal_error": false
+  },
+  {
+    "id": "EC-CRE-JUDICIAL-OBS-0001",
+    "detectors": [
+      "F14"
+    ],
+    "classification": "OFFICIALLY_ESTABLISHED",
+    "legal_status": "UNRESOLVED",
+    "type": "external_benchmark",
+    "sources": [
+      {
+        "id": "sent12_25",
+        "pages": [
+          34,
+          35
+        ]
+      }
+    ],
+    "proofs": [
+      "ConstitutionEC.Versions.cj_scope"
+    ],
+    "facts": {
+      "decision": "2025-05-26",
+      "instrument": "CJ 006-2025",
+      "invalidated_articles": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constitutional_article_invalidated": false
+    },
+    "missing": [
+      "fecha de notificación y efectos",
+      "reproducción del razonamiento judicial"
+    ],
+    "certified_legal_error": false
+  },
+  {
+    "id": "EC-CRE-SUSPENSION-OBS-0001",
+    "detectors": [
+      "F05",
+      "F13"
+    ],
+    "classification": "CONDITIONAL",
+    "legal_status": "UNRESOLVED",
+    "type": "observed_suspension",
+    "sources": [
+      {
+        "id": "acta930",
+        "pages": [
+          38,
+          40,
+          43,
+          44
+        ]
+      },
+      {
+        "id": "presidencia",
+        "pages": [
+          152,
+          153
+        ]
+      }
+    ],
+    "proofs": [
+      "ConstitutionEC.Suspension.observed_scenarios",
+      "ConstitutionEC.Suspension.observed_window"
+    ],
+    "facts": {
+      "first": "2022-11-01",
+      "stop": "2023-05-17",
+      "resume": "2023-11-17",
+      "second": "2024-05-30",
+      "reported_deadline": "2024-06-01",
+      "elapsed": 576,
+      "pause": 184,
+      "active": 392,
+      "reported_margin": 2,
+      "legal_authority": null
+    },
+    "missing": [
+      "acta 808 original y memorando jurídico original",
+      "revisión de autoridad de suspensión y reglas de cómputo, inclusividad y jurisprudencia",
+      "no generalizar año como 365 días"
+    ],
+    "certified_legal_error": false
+  }
+]

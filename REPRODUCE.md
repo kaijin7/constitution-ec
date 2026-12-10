@@ -37,3 +37,16 @@ python -X utf8 scripts/dvns.py
 ```
 
 Si ya está presente la copia fijada, ejecutar solo la última línea. El objetivo completo DvnsLeanReperti es opcional y consumió demasiada memoria en el equipo de referencia. Ver [bitácora](research/dvns.md).
+
+## Reproducción de extracciones y auditoría de casos
+
+Con los PDF originales en data/raw, desde raíz:
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts/reference_scan.py --check
+.\.venv\Scripts\python.exe -X utf8 scripts/scan_extended.py --check
+.\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -X utf8 scripts/verify.py
+```
+
+El registro results/case-register.json mantiene observaciones, candidatos y casos externos separados de errores certificados. La suite comprueba los identificadores, páginas, nombres de pruebas y datos numéricos; no sustituye la revisión documental y jurídica independiente.

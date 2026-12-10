@@ -13,3 +13,5 @@ import ConstitutionEC.CalendarSnapshot
 import ConstitutionEC.Deadlines
 import ConstitutionEC.ReferenceTime
 import ConstitutionEC.DeadlineSet
+import ConstitutionEC.CaseAudit
+import ConstitutionEC.Suspension
