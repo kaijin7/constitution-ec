@@ -1,0 +1,36 @@
+[
+  {
+    "id": "EC-CRE-F06-FP-001",
+    "status": "REJECTED",
+    "rule": "F06",
+    "uid": "EC.CRE.2008.ART.380",
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 64,
+    "line": 54,
+    "observed": "Art. 3811.-",
+    "witness": "ro449",
+    "witness_sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "witness_pdf_page": 65,
+    "verified_number": 380,
+    "reason": "Divergencia de la digitalización frente a la página impresa del RO 449",
+    "legal_review": false
+  },
+  {
+    "id": "EC-CRE-F06-FP-002",
+    "status": "REJECTED",
+    "rule": "F06",
+    "uid": "EC.CRE.2008.RT.ART.11",
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "page": 77,
+    "line": 104,
+    "observed": "Art. II.-",
+    "witness": "ro449",
+    "witness_sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+    "witness_pdf_page": 78,
+    "verified_number": 11,
+    "reason": "Divergencia de la digitalización frente a la página impresa del RO 449",
+    "legal_review": false
+  }
+]

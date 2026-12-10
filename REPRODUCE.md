@@ -1,0 +1,39 @@
+# Reproducción
+
+Desde la raíz del repositorio. Entorno probado en Windows con PowerShell, Git, Python 3.14.7, pypdf 7.1.1, elan y Lean 4.36.0. No se requiere Mathlib. La primera instalación necesita conexión. Los comandos de verificación posteriores pueden ejecutarse sin red con el entorno ya preparado.
+
+```powershell
+$env:Path = "$HOME\.elan\bin;$env:Path"
+elan toolchain install leanprover/lean4:v4.36.0
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --require-hashes -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe scripts/verify.py
+```
+
+En Linux, usar python3 y .venv/bin/python. En el equipo original también funciona python directamente si conserva la dependencia fijada. verify.py ejecuta lake build y después lake env lean con #print axioms. El inventario inicial contiene doce teoremas. El flujo de CI coteja metadatos y pruebas conservadas sin depender de servidores jurídicos.
+
+## Rehacer el inventario
+
+```powershell
+.\.venv\Scripts\python.exe scripts/corpus.py --download
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe scripts/verify.py
+git diff --exit-code -- ConstitutionEC/Snapshots.lean results
+```
+
+Omitir --download si ya existen los cuatro PDF bajo data/raw. El programa comprueba SHA-256 antes de aceptar archivos y rechaza sustituciones. Una nueva edición requiere su propia evaluación y su propio identificador. Los datos normalizados incluyen páginas con notas y rótulos localizables por línea, contada desde uno en la salida de pypdf. Las páginas se cuentan desde la portada del PDF. El facsímil solo se usa para contraste visual.
+
+Para repetir el contraste, abrir RO 449 en las páginas PDF 32, 65, 78 y 79 y comparar con CNC 31, 64, 77 y 78. Verificar en particular los rótulos 380 y 11. Comparar también el cierre del art. 444 en Presidencia p. 153 y Defensoría p. 146.
+
+## Muestra italiana opcional
+
+Usar una copia limpia de la revisión revisada. La reproducción toma siete enunciados y demostraciones literalmente de Git. Compila los módulos de base y una unidad temporal. No ejecuta el pipeline de descarga italiano.
+
+```powershell
+git clone --no-checkout https://github.com/dg996/dvns-law.git .cache/dvns
+git -C .cache/dvns checkout --detach 14ce7ca3ed15100558aa08bd305fc2b5774129d6
+python -X utf8 scripts/dvns.py
+```
+
+Si ya está presente la copia fijada, ejecutar solo la última línea. El objetivo completo DvnsLeanReperti es opcional y consumió demasiada memoria en el equipo de referencia. Ver [bitácora](research/dvns.md).

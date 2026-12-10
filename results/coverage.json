@@ -1,0 +1,68 @@
+[
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "scope": "main",
+    "labels": 444,
+    "expected": 444,
+    "deviations": 0,
+    "reviewed_readings": 1,
+    "first_page": 8,
+    "last_page": 73
+  },
+  {
+    "source": "cnc",
+    "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+    "scope": "transition",
+    "labels": 30,
+    "expected": 30,
+    "deviations": 0,
+    "reviewed_readings": 1,
+    "first_page": 76,
+    "last_page": 79
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "scope": "main",
+    "labels": 444,
+    "expected": 444,
+    "deviations": 0,
+    "reviewed_readings": 0,
+    "first_page": 2,
+    "last_page": 153
+  },
+  {
+    "source": "presidencia",
+    "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+    "scope": "transition",
+    "labels": 30,
+    "expected": 30,
+    "deviations": 0,
+    "reviewed_readings": 0,
+    "first_page": 160,
+    "last_page": 168
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "scope": "main",
+    "labels": 444,
+    "expected": 444,
+    "deviations": 0,
+    "reviewed_readings": 0,
+    "first_page": 2,
+    "last_page": 146
+  },
+  {
+    "source": "defensoria",
+    "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+    "scope": "transition",
+    "labels": 30,
+    "expected": 30,
+    "deviations": 0,
+    "reviewed_readings": 0,
+    "first_page": 153,
+    "last_page": 160
+  }
+]

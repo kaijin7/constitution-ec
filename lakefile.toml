@@ -1,0 +1,9 @@
+name = "constitution_ec"
+version = "0.1.0"
+defaultTargets = ["ConstitutionEC"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "ConstitutionEC"

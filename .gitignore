@@ -1,0 +1,12 @@
+.cache/
+.lake/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+tmp/
+data/raw/
+data/normalized/
+.env
+*.log
