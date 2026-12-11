@@ -28,6 +28,19 @@ NOTE = re.compile(r"^notas?\s*:", re.I)
 FURNITURE = re.compile(r"^https?://|^todos los derechos reservados|^piense en el medio ambiente", re.I)
 
 
+# A lexical exclusion gate, not a determination of constitutional identity.
+# A named or historical qualification cannot silently become a main-2008 ID.
+TITLE = re.compile(r"^\s+(?:de\s+la\s+rep[uú]blica(?:\s+del\s+ecuador)?|del\s+ecuador)\b", re.I)
+QUALIFIER = re.compile(r"^\s+(?:de|del|pol[ií]tica|federal|hist[oó]rica|anterior|derogada|[0-9]{4})\b", re.I)
+
+def constitutional_candidate(tail: str) -> bool:
+    """Only excludes explicit ambiguous qualifiers in this narrow grammar.
+    Ordinary unqualified references remain candidates, not resolved identities.
+    """
+    title = TITLE.match(tail)
+    rest = tail[title.end():] if title else tail
+    return QUALIFIER.match(rest) is None
+
 def invalid_date(year: int, month: int, day: int) -> bool:
     if year < 1 or not 1 <= month <= 12 or day < 1:
         return True
@@ -115,7 +128,7 @@ def scan(source: str, fingerprint: str, pages: list[str], entries: list[Entry]):
                     day, month, year = int(match[1]), MONTHS.index(match[2].lower()) + 1, int(match[3])
                     output.append(dict(base, year=year, month=month, day=day,
                                        calendar_invalid=invalid_date(year, month, day)))
-                elif block.nearest_label is not None:
+                elif block.nearest_label is not None and constitutional_candidate(text[match.end():]):
                     article_ids = [int(match[1])] if match[1] else [int(x) for x in re.findall(r"[0-9]+", match[4])]
                     numerals = [int(x) for x in re.findall(r"[0-9]+", match[2] or "")]
                     # Literal scope is not resolved; numeral membership is not checked.

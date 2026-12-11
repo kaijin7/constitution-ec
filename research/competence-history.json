@@ -1,0 +1,339 @@
+{
+  "cutoff": "2026-12-10",
+  "original_source": "ro449",
+  "competence_groups": [
+    {
+      "article": 260,
+      "groups": [
+        {
+          "page": 49,
+          "ordinals": []
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 261,
+      "groups": [
+        {
+          "page": 49,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 262,
+      "groups": [
+        {
+          "page": 49,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 263,
+      "groups": [
+        {
+          "page": 49,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 264,
+      "groups": [
+        {
+          "page": 50,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 265,
+      "groups": [
+        {
+          "page": 50,
+          "ordinals": []
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 266,
+      "groups": [
+        {
+          "page": 50,
+          "ordinals": []
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 267,
+      "groups": [
+        {
+          "page": 50,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 268,
+      "groups": [
+        {
+          "page": 50,
+          "ordinals": []
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 269,
+      "groups": [
+        {
+          "page": 50,
+          "ordinals": [
+            1
+          ]
+        },
+        {
+          "page": 51,
+          "ordinals": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "complete_top_level_numerals": true
+    },
+    {
+      "article": 272,
+      "groups": [
+        {
+          "page": 51,
+          "ordinals": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "complete_top_level_numerals": true
+    }
+  ],
+  "annotated": [
+    {
+      "source": "presidencia",
+      "page": 99,
+      "line": 21,
+      "article": 272,
+      "number": 4
+    },
+    {
+      "source": "defensoria",
+      "page": 94,
+      "line": 28,
+      "article": 272,
+      "number": 4
+    }
+  ],
+  "addition": {
+    "source": "ro377",
+    "pages": [
+      3,
+      4
+    ],
+    "target": "EC.CRE.2008.ART.272.NUM.4",
+    "publication": "2021-01-25",
+    "declared_start": "2021-01-25",
+    "legal_start": null
+  },
+  "amendments": {
+    "source": "ro653_assembly",
+    "pages": [
+      2,
+      3
+    ],
+    "articles": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "own_clauses": [
+      "DT.1",
+      "DT.2",
+      "DG.1",
+      "DF.1"
+    ],
+    "delayed": [
+      2,
+      4
+    ],
+    "referendum": [
+      2,
+      4
+    ],
+    "court": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "date_reported_notification": "2018-08-02",
+    "notification_original": null
+  },
+  "competence_controls": [
+    {
+      "identity": "policy_vs_infrastructure",
+      "original": [
+        261,
+        6,
+        264,
+        7
+      ],
+      "result": "different_functions",
+      "source_pages": [
+        49,
+        50
+      ]
+    },
+    {
+      "identity": "same_sector_conditional_management",
+      "amending_articles": [
+        10,
+        11
+      ],
+      "central_actions": [
+        "plan",
+        "build",
+        "maintain"
+      ],
+      "municipal_actions": [
+        "build",
+        "maintain"
+      ],
+      "municipal_condition": "prior_authorization",
+      "source_page": 3
+    },
+    {
+      "identity": "registration",
+      "article": 265,
+      "result": "express_concurrent_management",
+      "source_pages": [
+        50
+      ]
+    },
+    {
+      "identity": "roads",
+      "articles": [
+        262,
+        263,
+        264,
+        267
+      ],
+      "result": "scope_and_coordination_required",
+      "source_pages": [
+        49,
+        50
+      ]
+    },
+    {
+      "identity": "transfer_and_conflicts",
+      "articles": [
+        260,
+        268,
+        269
+      ],
+      "result": "concurrent_management_and_subsidiary_intervention_distinct_from_exclusive_title",
+      "source_pages": [
+        49,
+        50,
+        51
+      ]
+    }
+  ]
+}

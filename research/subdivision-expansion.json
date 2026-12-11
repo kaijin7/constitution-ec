@@ -1,0 +1,661 @@
+{
+  "source": "ro449",
+  "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+  "review_scope": "complete immediate numeral or literal sibling groups in original only; no legal validity",
+  "groups": [
+    {
+      "article": 47,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 16,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "article": 57,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 17,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "page": 18,
+          "ordinals": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "article": 66,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 19,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "page": 20,
+          "ordinals": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "article": 76,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 21,
+          "ordinals": [
+            1,
+            2
+          ]
+        },
+        {
+          "page": 22,
+          "ordinals": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "article": 77,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 22,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "page": 23,
+          "ordinals": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "article": 83,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 24,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "article": 147,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 34,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "article": 208,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 42,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "page": 43,
+          "ordinals": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "article": 219,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 44,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "page": 45,
+          "ordinals": [
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "article": 264,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 50,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "article": 281,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 52,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "page": 53,
+          "ordinals": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "article": 416,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 70,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "article": 423,
+      "kind": "NUM",
+      "parent": [],
+      "complete": true,
+      "groups": [
+        {
+          "page": 71,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "article": 66,
+      "kind": "LIT",
+      "parent": [
+        [
+          "NUM",
+          3
+        ]
+      ],
+      "complete": true,
+      "groups": [
+        {
+          "page": 19,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "article": 66,
+      "kind": "LIT",
+      "parent": [
+        [
+          "NUM",
+          29
+        ]
+      ],
+      "complete": true,
+      "groups": [
+        {
+          "page": 20,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "article": 76,
+      "kind": "LIT",
+      "parent": [
+        [
+          "NUM",
+          7
+        ]
+      ],
+      "complete": true,
+      "groups": [
+        {
+          "page": 22,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "article": 77,
+      "kind": "LIT",
+      "parent": [
+        [
+          "NUM",
+          7
+        ]
+      ],
+      "complete": true,
+      "groups": [
+        {
+          "page": 23,
+          "ordinals": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "patches": [
+    {
+      "source": "cnc",
+      "article": 47,
+      "page": 15,
+      "line": 55,
+      "before": "II.",
+      "number": 11,
+      "original_page": 16,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 57,
+      "page": 17,
+      "line": 5,
+      "before": "I I .",
+      "number": 11,
+      "original_page": 18,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 66,
+      "page": 19,
+      "line": 1,
+      "before": "II.",
+      "number": 11,
+      "original_page": 20,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 77,
+      "page": 22,
+      "line": 38,
+      "before": "I I .",
+      "number": 11,
+      "original_page": 23,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 83,
+      "page": 23,
+      "line": 28,
+      "before": "I I.",
+      "number": 11,
+      "original_page": 24,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 147,
+      "page": 33,
+      "line": 55,
+      "before": "I I.",
+      "number": 11,
+      "original_page": 34,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 208,
+      "page": 42,
+      "line": 20,
+      "before": "I I .",
+      "number": 11,
+      "original_page": 43,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 264,
+      "page": 49,
+      "line": 34,
+      "before": "II.",
+      "number": 11,
+      "original_page": 50,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 281,
+      "page": 52,
+      "line": 10,
+      "before": "I I.",
+      "number": 11,
+      "original_page": 53,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 416,
+      "page": 69,
+      "line": 1,
+      "before": "I.",
+      "number": 1,
+      "original_page": 70,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 416,
+      "page": 69,
+      "line": 48,
+      "before": "II.",
+      "number": 11,
+      "original_page": 70,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "cnc",
+      "article": 423,
+      "page": 70,
+      "line": 33,
+      "before": "1",
+      "number": 1,
+      "original_page": 71,
+      "reason": "label_transcription",
+      "coordinate_type": "geometric"
+    },
+    {
+      "source": "presidencia",
+      "article": 219,
+      "page": 84,
+      "line": 25,
+      "before": "13.",
+      "number": 13,
+      "original_page": 45,
+      "reason": "resumption_after_editorial_note",
+      "coordinate_type": "physical",
+      "note_start_line": 21
+    },
+    {
+      "source": "defensoria",
+      "article": 219,
+      "page": 80,
+      "line": 25,
+      "before": "13.",
+      "number": 13,
+      "original_page": 45,
+      "reason": "resumption_after_editorial_note",
+      "coordinate_type": "physical",
+      "note_start_line": 21
+    }
+  ],
+  "other_visual_control": {
+    "page": 36,
+    "article": 165,
+    "numeral": 4,
+    "scope": "original wording confirms preexisting geometry overlay; no whole-article completeness"
+  }
+}

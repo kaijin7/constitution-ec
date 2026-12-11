@@ -144,3 +144,99 @@ La consulta compara fechas documentales; no promueve automáticamente una fronte
     python -m scripts.mandate_audit --check
 
 Compara el registro de evidencia del mandato, la respuesta LOFL73 y los escenarios condicionales. No sustituye la revisión jurídica del plazo. Ver research/mandate-2018.md.
+
+## Control de identidad de votación y auditoría local
+
+    python -m unittest discover -s tests -v
+    python scripts/verify.py
+    python scripts/check_sources.py
+
+Ver research/vote-identity.md y research/local-release-audit.md. La prueba aislada sin PDF fue una exportación local, no CI remota. A partir de la orden del usuario del 10-12-2026, no ejecutar git add, git commit ni git push hasta autorización explícita.
+
+## F17 — sensibilidad de votación y procedimiento
+
+    python -m scripts.preventive_procedure --check
+
+El piloto distingue resultados bajo hipótesis enumeradas de una conclusión robusta sobre la ley aplicable. Leer research/preventive-procedure.md; no equiparar escenarios con calificación jurídica. Se mantiene prohibición de stage/commit/push.
+
+## Alcance de convocatoria 2025
+    python -m scripts.consultation_scope --check
+
+Ver research/consultation-scope-2025.md. Las dos fuentes del CNE se cotejaron visualmente vía web pero no se recuperaron como PDF locales; la reproducción del snapshot no equivale a repetir el cotejo. No ejecutar stage/commit/push.
+
+## Historial de propuestas
+    python scripts/history_ledger.py --check
+    python scripts/history_ledger.py --check --target EC.CRE.2008.ART.115 --at 2025-09-11 --as-of 2026-12-10
+    python scripts/history_ledger.py --check --target EC.CRE.2008.ART.110 --at 2025-12-01
+    python -m unittest discover -s tests -q
+    python scripts/verify.py
+
+Ver research/proposal-history.md. La sección proposal_traces no contiene versiones jurídicas acreditadas; los estados pertenecen al procedimiento identificado. La evidencia electoral web previa sigue sin PDF local. La auditoría acepta listas de dependencias estándar con saltos de línea, pero no dependencias nuevas ni informes incompletos. Mantener prohibición de stage/commit/push.
+
+## Evaluación de detectores y mutaciones
+
+    python -m scripts.mutation_benchmark --check
+    python scripts/scan_extended.py --check
+    python -m unittest discover -s tests -q
+    python scripts/verify.py
+    python scripts/check_sources.py
+
+El primer comando ejecuta los casos Lean y Python; las pruebas Python por sí solas no reejecutan todos los casos Lean. Ver research/detector-evaluation.md y research/detector-coverage.json. Las métricas son exclusivamente sintéticas y no acreditan recall constitucional. No stage/commit/push.
+
+## Descubrimiento y grafo documental de referencias
+
+    python scripts/column_audit.py --check
+    python scripts/reference_discovery.py --check
+    python -m scripts.reference_graph --check
+    python -m scripts.mutation_benchmark --check
+    python scripts/check_sources.py
+    python -m unittest discover -s tests -q
+    python scripts/verify.py
+
+El descubrimiento utiliza las cachés locales generadas por corpus.py y column_audit.py. El cotejo visual es una declaración registrada, no reproducido automáticamente por ejecutar los scripts. Ver research/reference-graph.md. No stage/commit/push.
+
+## Transición electoral 2009
+
+    python -m scripts.electoral_transition --check
+    python -m scripts.reference_graph --check
+
+Ver research/electoral-transition-2009.md. Los artículos externos están presentes en copias textuales, no se acredita versión exacta a la fecha de referencia; los disparadores y las fórmulas son condicionales. No stage/commit/push.
+
+## Rutas y reparto de escaños 2009
+
+    python scripts/reference_routes.py --check
+    python -m scripts.reference_graph --check
+    python -m scripts.apportionment_2009 --check
+    python -m unittest discover -s tests -q
+    python scripts/verify.py
+    python scripts/check_sources.py
+
+Ver research/reference-routes.md y research/apportionment-2009.md. La malla sintética no valida cantones ni demuestra incidencia jurídica. No stage/commit/push.
+
+## Cuadro cantonal CNE y contraste censal 2009
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -m scripts.ro515_table --check
+.\.venv\Scripts\python.exe -X utf8 -m scripts.apportionment_census --check --check-local
+```
+Los controles locales requieren RO515 y tres fascículos INEC con sus hashes. El cuadro de asignaciones previstas no constituye resultados definitivos, y las hipótesis de circunscripción no son datos de entrada oficiales recuperados.
+
+## Fronteras poblacionales
+
+    python -m scripts.population_boundaries --check
+
+Modelo literal, no resolución de prioridades legales; fuentes web 2026 sin PDF local. Ver research/population-boundaries.md y research/progress-estimate-v1.json. No stage/commit/push.
+
+## Inventario de subdivisiones y cruce de reformas
+    python -m scripts.subdivision_inventory --check
+    python -m scripts.subdivision_history --check
+
+El primer comando requiere cachés de corpus y PDF locales, y reproduce adiciones de rótulos, no los cotejos visuales. El segundo usa instantáneas y manifiestos; las coincidencias estructurales no son versiones jurídicas. Ver research/subdivision-inventory-history.md.
+
+### Iteración XXXI — reproducción local
+- `python -m scripts.competence_history --check`
+- `python -m scripts.procedure_2015_evidence --check`
+- `python scripts/check_sources.py`
+- `python -m unittest discover -s tests -q`
+- `python scripts/verify.py`
+- `python -m scripts.mutation_benchmark --check`
+- `python scripts/history_ledger.py --check`

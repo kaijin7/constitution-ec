@@ -28,12 +28,23 @@ def main() -> None:
                          "".join(f"#print axioms {n}\n" for n in names), encoding="utf-8")
         out = subprocess.check_output(["lake", "env", "lean", str(audit)], encoding="utf-8")
     print(out, end="")
+    audit_output(names, out)
+
+
+def audit_output(names: list[str], out: str) -> None:
+    """Accept wrapped lists, but reject absent, repeated or unapproved reports."""
     for name in names:
         prefix = re.escape(f"'{name}' ")
-        match = re.search("^" + prefix + r"(?:does not depend on any axioms|"
-                          r"depends on axioms: \[([^\]]+)\])$", out, re.M)
-        if not match or (match[1] and set(match[1].split(", ")) - ALLOWED):
+        matches = list(re.finditer("^" + prefix + r"(?:does not depend on any axioms|"
+                     r"depends on axioms: \[([^\]]+)\])[ \t]*$", out, re.M))
+        if len(matches) != 1:
             raise SystemExit(f"Auditoría fallida para {name}")
+        reported = matches[0][1]
+        if reported is not None:
+            dependencies = [part.strip() for part in reported.split(",")]
+            if (not all(dependencies) or len(set(dependencies)) != len(dependencies)
+                    or set(dependencies) - ALLOWED):
+                raise SystemExit(f"Auditoría fallida para {name}")
 
 
 if __name__ == "__main__":

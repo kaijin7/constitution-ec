@@ -1,0 +1,287 @@
+{
+  "cutoff": "2026-12-10",
+  "coverage_complete": false,
+  "certified_legal_error": false,
+  "commencement": {
+    "publication": "2009-04-27",
+    "official_proclamation": "2009-07-01",
+    "general_start_corroborated": "2009-07-01",
+    "publication_to_start_days": 65,
+    "completion_reviewed": null,
+    "retained_scope_end": null,
+    "exact_version_reviewed": false,
+    "individual_legal_boundary": null,
+    "evidence": [
+      {
+        "source": "ro578",
+        "pages": [
+          53,
+          54
+        ],
+        "sha256": "5e6632a86fa07b541fc6ff40eeb0795e2fb830e2d0b9fe09099dfb5f6658c887",
+        "role": "original_final_and_repeal_clauses"
+      },
+      {
+        "source": "tce470_2009",
+        "pages": [
+          1
+        ],
+        "sha256": "9d9456470acf4c042956173d1850f5040755728ba55a4b1e5a781a5364396e63",
+        "role": "majority_reasoning_general_start"
+      },
+      {
+        "source": "tce470_2009",
+        "pages": [
+          4,
+          5
+        ],
+        "sha256": "9d9456470acf4c042956173d1850f5040755728ba55a4b1e5a781a5364396e63",
+        "role": "separate_dissent_reasoning_general_start"
+      }
+    ],
+    "official_retrospective": {
+      "url": "https://www.cne.gob.ec/resolucion/",
+      "resolution": "PLE-CNE-4-29-7-2009",
+      "decision": "2009-07-29",
+      "web_publication": "2009-07-30",
+      "point": 1
+    },
+    "additional_case": {
+      "url": "https://apps.tce.gob.ec/jml/bajar/secretaria/EXPEDIENTES/374-09-001.pdf",
+      "decision": "2009-08-26",
+      "pages": [
+        23,
+        24,
+        25
+      ],
+      "scope": "first-instance order applying new procedure and constitutional favorability to alleged prior infraction; no local PDF",
+      "local_sha256": null
+    },
+    "original_proclamation_recovered": false
+  },
+  "destinations": [
+    {
+      "edge": "REF-RO449-RT3-6",
+      "source": "lorm2005",
+      "pages": [
+        9
+      ],
+      "article": 27,
+      "kind": "textual_copy",
+      "content": "Municipal councillor counts; categories contain population and provincial-capital/region conditions.",
+      "article_present": true,
+      "exact_historical_version_reviewed": false,
+      "numbers": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        5
+      ],
+      "evidence": {
+        "source": "lorm2005",
+        "pages": [
+          9
+        ],
+        "sha256": "7896e9c5ca31ce965049f07b3d153f9f26a668014cebd470383672c75fb3fb55",
+        "role": "reviewed_destination_textual_copy"
+      }
+    },
+    {
+      "edge": "REF-RO449-RT12",
+      "source": "gasto2000_tce",
+      "pages": [
+        4,
+        5
+      ],
+      "article": 10,
+      "kind": "textual_copy",
+      "content": "Rules for election and campaign spending caps, including rates, floors and percentages.",
+      "article_present": true,
+      "exact_historical_version_reviewed": false,
+      "evidence": {
+        "source": "gasto2000_tce",
+        "pages": [
+          4,
+          5
+        ],
+        "sha256": "415af8e1afab6762e99c50e6ebff43a02908c73c5af0a990172f73ab9b9c9666",
+        "role": "reviewed_destination_textual_copy"
+      }
+    }
+  ],
+  "mandate": {
+    "hypothetical_deadline": "2009-02-17",
+    "required_action": "approve",
+    "approval_date_reviewed": null,
+    "chronology": [
+      {
+        "stage": "first_debate",
+        "date": "2009-01-14",
+        "days_from_anchor": 86,
+        "days_from_hypothetical_deadline": -34
+      },
+      {
+        "stage": "second_debate",
+        "date": "2009-02-10",
+        "days_from_anchor": 113,
+        "days_from_hypothetical_deadline": -7
+      },
+      {
+        "stage": "second_debate",
+        "date": "2009-02-11",
+        "days_from_anchor": 114,
+        "days_from_hypothetical_deadline": -6
+      },
+      {
+        "stage": "second_debate",
+        "date": "2009-02-12",
+        "days_from_anchor": 115,
+        "days_from_hypothetical_deadline": -5
+      },
+      {
+        "stage": "objection_consideration",
+        "date": "2009-04-07",
+        "days_from_anchor": 169,
+        "days_from_hypothetical_deadline": 49
+      },
+      {
+        "stage": "objection_consideration",
+        "date": "2009-04-09",
+        "days_from_anchor": 171,
+        "days_from_hypothetical_deadline": 51
+      },
+      {
+        "stage": "signed",
+        "date": "2009-04-09",
+        "days_from_anchor": 171,
+        "days_from_hypothetical_deadline": 51
+      },
+      {
+        "stage": "publication",
+        "date": "2009-04-27",
+        "days_from_anchor": 189,
+        "days_from_hypothetical_deadline": 69
+      },
+      {
+        "stage": "general_commencement",
+        "date": "2009-07-01",
+        "days_from_anchor": 254,
+        "days_from_hypothetical_deadline": 134
+      }
+    ],
+    "instrument_found": true,
+    "material_status": "instrument_found",
+    "legal_timing": "unknown",
+    "legal_coverage_complete": false,
+    "evidence": [
+      {
+        "source": "ro449",
+        "pages": [
+          74
+        ],
+        "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+        "role": "constitutional_mandate"
+      },
+      {
+        "source": "ro578",
+        "pages": [
+          5,
+          54
+        ],
+        "sha256": "5e6632a86fa07b541fc6ff40eeb0795e2fb830e2d0b9fe09099dfb5f6658c887",
+        "role": "legislative_certificate"
+      }
+    ]
+  },
+  "comparison": {
+    "pairs": [
+      {
+        "id": "presidential",
+        "old_cents": 30,
+        "transition_cents": 15,
+        "old_num": 1,
+        "rt_literal": "a",
+        "delta_cents": -15,
+        "direction": "reduced"
+      },
+      {
+        "id": "andean_parliament",
+        "old_cents": 2,
+        "transition_cents": 5,
+        "old_num": 3,
+        "rt_literal": "b",
+        "delta_cents": 3,
+        "direction": "increased"
+      },
+      {
+        "id": "prefect",
+        "old_cents": 30,
+        "transition_cents": 15,
+        "old_num": 2,
+        "rt_literal": "c",
+        "delta_cents": -15,
+        "direction": "reduced"
+      },
+      {
+        "id": "mayor",
+        "old_cents": 30,
+        "transition_cents": 15,
+        "old_num": 5,
+        "rt_literal": "e",
+        "delta_cents": -15,
+        "direction": "reduced"
+      },
+      {
+        "id": "parish",
+        "old_cents": 30,
+        "transition_cents": 30,
+        "old_num": 7,
+        "rt_literal": "g",
+        "delta_cents": 0,
+        "direction": "unchanged"
+      }
+    ],
+    "council_scaled_old": 900,
+    "council_scaled_transition": 900,
+    "coefficient_equal": true,
+    "units": "hundredth_cent_per_elector",
+    "synthetic_floor": {
+      "electors": 1000,
+      "floor_cents": 1000000,
+      "old_scaled": 30000000,
+      "transition_scaled": 60000000
+    },
+    "unmodeled": [
+      "floor rules",
+      "population and electoral rolls",
+      "regional adjustment",
+      "second round",
+      "tax treatment",
+      "scope of designation/office",
+      "historical amendments",
+      "rounding and monetary unit rules"
+    ],
+    "legal_applicability": "unknown",
+    "evidence": [
+      {
+        "source": "ro449",
+        "pages": [
+          79
+        ],
+        "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+        "role": "express_transition_override"
+      },
+      {
+        "source": "gasto2000_tce",
+        "pages": [
+          4,
+          5
+        ],
+        "sha256": "415af8e1afab6762e99c50e6ebff43a02908c73c5af0a990172f73ab9b9c9666",
+        "role": "textual_destination_copy"
+      }
+    ]
+  }
+}

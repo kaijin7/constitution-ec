@@ -1,0 +1,1050 @@
+{
+  "cutoff": "2026-12-10",
+  "scope": "documentary competence chapter and 2015 issuing-instrument routes",
+  "original_groups": [
+    {
+      "root": "EC.CRE.2008.ART.260",
+      "original": [],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            49
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [],
+        "presidencia": [],
+        "defensoria": []
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.261",
+      "original": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            49
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "presidencia": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "defensoria": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.262",
+      "original": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            49
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "presidencia": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "defensoria": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.263",
+      "original": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            49
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "presidencia": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "defensoria": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.264",
+      "original": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "already_reviewed": true,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            50
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "presidencia": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "defensoria": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.265",
+      "original": [],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            50
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [],
+        "presidencia": [],
+        "defensoria": []
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.266",
+      "original": [],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            50
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [],
+        "presidencia": [],
+        "defensoria": []
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.267",
+      "original": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            50
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "presidencia": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "defensoria": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.268",
+      "original": [],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            50
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [],
+        "presidencia": [],
+        "defensoria": []
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.269",
+      "original": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            50
+          ]
+        },
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            51
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "presidencia": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "defensoria": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "legal_version": null,
+      "difference": "none_observed",
+      "complete_for_consolidations": false
+    },
+    {
+      "root": "EC.CRE.2008.ART.272",
+      "original": [
+        1,
+        2,
+        3
+      ],
+      "already_reviewed": false,
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            51
+          ]
+        }
+      ],
+      "observed": {
+        "cnc": [
+          1,
+          2,
+          3
+        ],
+        "presidencia": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "defensoria": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "legal_version": null,
+      "difference": "documented_2021_addition",
+      "complete_for_consolidations": false
+    }
+  ],
+  "original_paths_added": 45,
+  "original_paths_total": 304,
+  "annotated_candidates": [
+    {
+      "source": "presidencia",
+      "page": 99,
+      "line": 21,
+      "root": "EC.CRE.2008.ART.272",
+      "number": 4,
+      "context": "unclassified",
+      "span_sha256": "2da569557ae42ec18374cad5b0c6727c57d3b70651117087c02437e55deeb470"
+    },
+    {
+      "source": "defensoria",
+      "page": 94,
+      "line": 28,
+      "root": "EC.CRE.2008.ART.272",
+      "number": 4,
+      "context": "unclassified",
+      "span_sha256": "2da569557ae42ec18374cad5b0c6727c57d3b70651117087c02437e55deeb470"
+    }
+  ],
+  "extended_candidate_counts": {
+    "cnc": 664,
+    "presidencia": 665,
+    "defensoria": 665
+  },
+  "documented_difference": {
+    "source": "ro377",
+    "pages": [
+      3,
+      4
+    ],
+    "target": "EC.CRE.2008.ART.272.NUM.4",
+    "publication": "2021-01-25",
+    "declared_start": "2021-01-25",
+    "legal_start": null,
+    "evidence": {
+      "source": "ro377",
+      "sha256": "bb1b35f24185e93e9766cb21462bf7dcd582b41ec28bda8f78a3cefc1be091a9",
+      "pages": [
+        3,
+        4
+      ]
+    }
+  },
+  "amendments": [
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.1",
+      "article": 1,
+      "targets": [
+        "EC.CRE.2008.ART.104.PAR.3",
+        "EC.CRE.2008.ART.104.PAR.4"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          2
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.1:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.2",
+      "article": 2,
+      "targets": [
+        "EC.CRE.2008.ART.114"
+      ],
+      "declared_start": "2017-05-24",
+      "termination_route": "2018-Q2",
+      "termination_trigger": "results_publication_reported_by_court",
+      "reported_date": "2018-02-14",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          2
+        ]
+      },
+      "later_operation": "2018-Q2:EC.ENM.2015-12-21.RO653.ART.2:leave_without_effect"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.3",
+      "article": 3,
+      "targets": [
+        "EC.CRE.2008.ART.142"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          2
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.3:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.4",
+      "article": 4,
+      "targets": [
+        "EC.CRE.2008.ART.144.PAR.2"
+      ],
+      "declared_start": "2017-05-24",
+      "termination_route": "2018-Q2",
+      "termination_trigger": "results_publication_reported_by_court",
+      "reported_date": "2018-02-14",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          2
+        ]
+      },
+      "later_operation": "2018-Q2:EC.ENM.2015-12-21.RO653.ART.4:leave_without_effect"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.5",
+      "article": 5,
+      "targets": [
+        "EC.CRE.2008.ART.158.PAR.2"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.5:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.6",
+      "article": 6,
+      "targets": [
+        "EC.CRE.2008.ART.211"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.6:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.7",
+      "article": 7,
+      "targets": [
+        "EC.CRE.2008.ART.212.NUM.2"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.7:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.8",
+      "article": 8,
+      "targets": [
+        "EC.CRE.2008.ART.229.PAR.3"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.8:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.9",
+      "article": 9,
+      "targets": [
+        "EC.CRE.2008.ART.326.NUM.16"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.9:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.10",
+      "article": 10,
+      "targets": [
+        "EC.CRE.2008.ART.261.NUM.6"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.10:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.11",
+      "article": 11,
+      "targets": [
+        "EC.CRE.2008.ART.264.NUM.7"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.11:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.12",
+      "article": 12,
+      "targets": [
+        "EC.CRE.2008.ART.370"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.12:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.13",
+      "article": 13,
+      "targets": [
+        "EC.CRE.2008.ART.372.PAR.2"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.13:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.14",
+      "article": 14,
+      "targets": [
+        "EC.CRE.2008.ART.384"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.14:declare_form_invalid"
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.ART.15",
+      "article": 15,
+      "targets": [
+        "EC.CRE.2008-10-20.RO449.DT.1.NUM.9"
+      ],
+      "declared_start": "2015-12-21",
+      "termination_route": "2018-CC",
+      "termination_trigger": "judgment_notification",
+      "reported_date": "2018-08-02",
+      "reviewed_start": null,
+      "reviewed_end": null,
+      "legal_version": null,
+      "primary_enactment": {
+        "source": "ro653_assembly",
+        "sha256": "4d05eb65c98cf6d0d26155c8baa9813bdd0325d3fa934503050d34d9d6c62e3c",
+        "pages": [
+          3
+        ]
+      },
+      "later_operation": "2018-CC:EC.ENM.2015-12-21.RO653.ART.15:declare_form_invalid"
+    }
+  ],
+  "own_clauses": [
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.DT.1",
+      "explicit_referendum_route": false,
+      "separate_judicial_scope_reviewed": false,
+      "legal_end": null
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.DT.2",
+      "explicit_referendum_route": true,
+      "separate_judicial_scope_reviewed": false,
+      "legal_end": null
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.DG.1",
+      "explicit_referendum_route": false,
+      "separate_judicial_scope_reviewed": false,
+      "legal_end": null
+    },
+    {
+      "provision": "EC.ENM.2015-12-21.RO653.DF.1",
+      "explicit_referendum_route": false,
+      "separate_judicial_scope_reviewed": false,
+      "legal_end": null
+    }
+  ],
+  "termination_route_counts": {
+    "2018-CC": 13,
+    "2018-Q2": 2
+  },
+  "legal_boundary_reviewed": false,
+  "coverage_complete": false,
+  "certified_legal_error": false,
+  "competence_controls": [
+    {
+      "identity": "policy_vs_infrastructure",
+      "original": [
+        261,
+        6,
+        264,
+        7
+      ],
+      "result": "different_functions",
+      "source_pages": [
+        49,
+        50
+      ]
+    },
+    {
+      "identity": "same_sector_conditional_management",
+      "amending_articles": [
+        10,
+        11
+      ],
+      "central_actions": [
+        "plan",
+        "build",
+        "maintain"
+      ],
+      "municipal_actions": [
+        "build",
+        "maintain"
+      ],
+      "municipal_condition": "prior_authorization",
+      "source_page": 3
+    },
+    {
+      "identity": "registration",
+      "article": 265,
+      "result": "express_concurrent_management",
+      "source_pages": [
+        50
+      ]
+    },
+    {
+      "identity": "roads",
+      "articles": [
+        262,
+        263,
+        264,
+        267
+      ],
+      "result": "scope_and_coordination_required",
+      "source_pages": [
+        49,
+        50
+      ]
+    },
+    {
+      "identity": "transfer_and_conflicts",
+      "articles": [
+        260,
+        268,
+        269
+      ],
+      "result": "concurrent_management_and_subsidiary_intervention_distinct_from_exclusive_title",
+      "source_pages": [
+        49,
+        50,
+        51
+      ]
+    }
+  ],
+  "management_scenarios": [
+    {
+      "action": "plan",
+      "authorization": "unknown",
+      "result": "not_expressly_listed"
+    },
+    {
+      "action": "plan",
+      "authorization": "granted",
+      "result": "not_expressly_listed"
+    },
+    {
+      "action": "plan",
+      "authorization": "denied",
+      "result": "not_expressly_listed"
+    },
+    {
+      "action": "build",
+      "authorization": "unknown",
+      "result": "unknown"
+    },
+    {
+      "action": "build",
+      "authorization": "granted",
+      "result": "express_condition_met"
+    },
+    {
+      "action": "build",
+      "authorization": "denied",
+      "result": "express_condition_not_met"
+    },
+    {
+      "action": "maintain",
+      "authorization": "unknown",
+      "result": "unknown"
+    },
+    {
+      "action": "maintain",
+      "authorization": "granted",
+      "result": "express_condition_met"
+    },
+    {
+      "action": "maintain",
+      "authorization": "denied",
+      "result": "express_condition_not_met"
+    }
+  ]
+}

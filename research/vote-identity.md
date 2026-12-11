@@ -1,0 +1,9 @@
+# F13: identidad de artículos en votaciones finales
+
+VoteIdentity.lean importa Mandate2018. La función validIds exige identificadores positivos distintos y lista no vacía. validTrace exige que cada grupo de votos finales sea válido, cada identificador pertenezca a la propuesta esperada y no se repita en toda la proyección. fullCoverage exige que cada esperado esté presente. El identificador representa un artículo propuesto en una propuesta identificada y revisada, no necesariamente el número de artículo constitucional. Reconsideraciones y mociones procedimentales deben quedar fuera de la traza normalizada.
+
+Audit devuelve desconocido si la regla no es aplicable, la evidencia no es fiable o la traza es inválida. Una agrupación fiable de dos o más artículos distintos genera failed en este patrón, aun con proyección incompleta. Para passed exige completitud externa y cobertura exacta del conjunto de artículos esperados. La ausencia o duplicación de un artículo no prueba votación por bloque. No confundir resultado de patrón con validez jurídica. Se reutiliza grouping y se prueban tres teoremas: traza inválida desconocida, falta de cobertura impide aprobar, controles sintéticos.
+
+scripts/vote_identity.py replica el predicado acotado con conjuntos, no extracción certificada desde Lean. tests/test_vote_identity.py contrasta 1464 trazas/guardas sintéticas con oráculo independiente de recuentos, incluyendo duplicados, grupo vacío, artículo inesperado y falta de cobertura. Todavía no hay traza final completa de una nueva propuesta real; no promover el caso de 2015 por simple conteo de 15 a identidad revisada. Próximo: cotejar identificadores y actas por propuesta, introducir votos y denominadores acreditados y enlazar con F17. Los archivos se mantienen sin commit por instrucción explícita.
+
+Resultado: 224 teoremas auditados, 75 pruebas, 26 PDF, cero errores constitucionales certificados.

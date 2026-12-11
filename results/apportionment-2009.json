@@ -1,0 +1,129 @@
+{
+  "source": "RO449 2008-10-20, Régimen de Transición art. 7; art. 3.6; LORM art. 27 (textual copy)",
+  "source_page_pdf": 78,
+  "corroboration": [
+    {
+      "url": "https://apps.tce.gob.ec/jml/bajar/secretaria/EXPEDIENTES/085-09-001.pdf#page=24",
+      "page_pdf": 24,
+      "type": "CNE codification art. 7, visually reviewed, web only"
+    },
+    {
+      "url": "https://www.cne.gob.ec/documents/Estadisticas/Atlas/capitulo%201%20web.pdf#page=6",
+      "page_pdf": 6,
+      "type": "CNE Atlas, retrospective, visually reviewed, web only"
+    }
+  ],
+  "interpretation": "Independent nearest rounding and minimum one per positive constituency; all tie choices tested; no balancing rule presumed",
+  "population_bound": 100,
+  "totals": [
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+  ],
+  "tie_policies": 4,
+  "witnesses": [
+    {
+      "n": 5,
+      "urban": 99,
+      "rural": 1,
+      "allocation_all_policies": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "urban": 50,
+      "rural": 50,
+      "allocation_all_policies": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  ],
+  "by_total": {
+    "5": {
+      "scenarios": 19800,
+      "excess": 3710,
+      "exact": 16020,
+      "shortfall": 70,
+      "strict_small": 1800
+    },
+    "7": {
+      "scenarios": 19800,
+      "excess": 2570,
+      "exact": 17152,
+      "shortfall": 78,
+      "strict_small": 1232
+    },
+    "9": {
+      "scenarios": 19800,
+      "excess": 1962,
+      "exact": 17736,
+      "shortfall": 102,
+      "strict_small": 920
+    },
+    "11": {
+      "scenarios": 19800,
+      "excess": 1538,
+      "exact": 18180,
+      "shortfall": 82,
+      "strict_small": 720
+    },
+    "13": {
+      "scenarios": 19800,
+      "excess": 1244,
+      "exact": 18476,
+      "shortfall": 80,
+      "strict_small": 576
+    },
+    "15": {
+      "scenarios": 19800,
+      "excess": 1112,
+      "exact": 18548,
+      "shortfall": 140,
+      "strict_small": 480
+    }
+  },
+  "scenarios": 118800,
+  "legal_status": "unresolved",
+  "actual_cantons_validated": 0,
+  "limits": [
+    "No verified historical canton population/seat distribution",
+    "No exhaustive search of corrective rules",
+    "Single-constituency case excluded",
+    "Synthetic ratio grid is not incidence or probability",
+    "No certified legal error"
+  ]
+}

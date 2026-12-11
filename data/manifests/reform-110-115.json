@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dictamen6_24_rc25",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicyMWUzOGUxOS0zYTlhLTQ5ZjktYjk4Yi0wNGY2YTlhYTY2NzEucGRmJ30%3D",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Corte Constitucional",
+    "decision": "2025-09-11",
+    "publicacion": null,
+    "recuperacion": "2026-12-10",
+    "paginas": 28,
+    "sha256": "7ccff0209daf043e8610c683d1491e1e287e085318a8554c6d27bdb54436930c",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir",
+    "evidencia": "PDF 1,14,16 visual; 2,13,15 extracción. Exclusión art115 y considerandos 5-7."
+  },
+  {
+    "id": "assembly110115",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2VzY3JpdG8nLCB1dWlkOidiZGEyMzA2Mi1kNGNjLTQ4ZGQtOGZiNi1jMmFlMTQ4MjZjZDgucGRmJ30=",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Asamblea Nacional",
+    "decision": "2025-08-07",
+    "publicacion": null,
+    "recuperacion": "2026-12-10",
+    "paginas": 7,
+    "sha256": "afc999576de1b1b895d9d9817a23b1f06f79f6ab8196db46b6f94cbe0fa3209a",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir",
+    "evidencia": "PDF 6-7 visual; 5 extracción. Texto de proyecto aprobado, no acta de votos."
+  }
+]

@@ -1,0 +1,2849 @@
+{
+  "source": "ro515",
+  "sha256": "d5b51b394bb9515d2cab60517d4244edc085869c3e772f67beecaaed1ca10c45",
+  "resolution": "PLE-CNE-3-17-12-2008",
+  "decision": "2008-12-17",
+  "publication": "2009-01-27",
+  "stage": "planned",
+  "rows": [
+    {
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 10,
+      "rural": 5,
+      "printed_total": 15,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Gualaceo",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Girón",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Paute",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Sigsig",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Santa Isabel",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Pucará",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Camilo Ponce",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Oña",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "San Fernando",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Nabón",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Chordeleg",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Sevilla de Oro",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "El pan",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Azuay",
+      "canton": "Guachapala",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Bolívar",
+      "canton": "Guaranda",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 4,
+      "printed_total": 9,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Bolívar",
+      "canton": "Chimbo",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Bolívar",
+      "canton": "San Miguel",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Bolívar",
+      "canton": "Chillanes",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Bolívar",
+      "canton": "Echeandía",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Bolívar",
+      "canton": "Caluma",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Bolívar",
+      "canton": "Las Naves",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cañar",
+      "canton": "Azogues",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 4,
+      "printed_total": 9,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cañar",
+      "canton": "Cañar",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cañar",
+      "canton": "Suscal",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cañar",
+      "canton": "Biblián",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cañar",
+      "canton": "La Troncal",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cañar",
+      "canton": "El Tambo",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cañar",
+      "canton": "Déleg",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Carchi",
+      "canton": "Tulcán",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 3,
+      "printed_total": 9,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Carchi",
+      "canton": "Montúfar",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Carchi",
+      "canton": "Espejo",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Carchi",
+      "canton": "Mira",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Carchi",
+      "canton": "Bolívar",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Carchi",
+      "canton": "San Pedro de Huaca",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cotopaxi",
+      "canton": "Latacunga",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 5,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cotopaxi",
+      "canton": "Pujilí",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cotopaxi",
+      "canton": "Salcedo",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cotopaxi",
+      "canton": "Saquisilí",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cotopaxi",
+      "canton": "Pangua",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cotopaxi",
+      "canton": "La Maná",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Cotopaxi",
+      "canton": "Sigchos",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 8,
+      "rural": 3,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Chambo",
+      "pdf_page": 13,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Guano",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Colta",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Guamote",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Alausí",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 6,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Chunchi",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Penipe",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Pallatanga",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Chimborazo",
+      "canton": "Cumandá",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Machala",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 12,
+      "rural": 1,
+      "printed_total": 13,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Santa Rosa",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Zaruma",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Pasaje",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Piñas",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Arenillas",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "El Guabo",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Chilla",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Portovelo",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Huaquillas",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Atahualpa",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Las Lajas",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Marcabelí",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "El Oro",
+      "canton": "Balsas",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "Esmeraldas",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 4,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "Río Verde",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 6,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "Eloy Alfaro",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 6,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "Muisne",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "Quinindé",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 4,
+      "printed_total": 9,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "San Lorenzo",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "Atacames",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Esmeraldas",
+      "canton": "La Concordia",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 14,
+      "rural": 1,
+      "printed_total": 15,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Balao",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Colimes",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "El Empalme",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Yaguachi",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Daule",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 3,
+      "printed_total": 9,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Balzar",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Milagro",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 10,
+      "rural": 1,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Samborondón",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Salitre",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Naranjal",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "El Triunfo",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Naranjito",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Palestina",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Pedro Carbo",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Playas",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Simón Bolívar",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Durán",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 11,
+      "rural": 0,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Alfredo Baquerizo Moreno",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Santa Lucía",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Crnel. Marcelino Maridueña",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Lomas de Sargentillo",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Nobol/Piedrahita",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Gral. Antonio Elizalde",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Guayas",
+      "canton": "Isidro Ayora",
+      "pdf_page": 14,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Imbabura",
+      "canton": "Ibarra",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 8,
+      "rural": 3,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Imbabura",
+      "canton": "Otavalo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 5,
+      "printed_total": 9,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Imbabura",
+      "canton": "Cotacachi",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Imbabura",
+      "canton": "Antonio Ante",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Imbabura",
+      "canton": "Pimampiro",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Imbabura",
+      "canton": "Urcuquí",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Loja",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 9,
+      "rural": 2,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Catamayo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Zapotillo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Saraguro",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Paltas",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Olmedo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Celica",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Calvas",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Macará",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Puyango",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Gonzanamá",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 6,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Espíndola",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Sozoranga",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Pindal",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Quilanga",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Loja",
+      "canton": "Chaguarpamba",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Babahoyo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 4,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Valencia",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Baba",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Vinces",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Pueblo Viejo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Urdaneta",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Quevedo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 10,
+      "rural": 1,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Ventanas",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Quinsaloma",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Montalvo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Palenque",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Buena Fe",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Los Ríos",
+      "canton": "Mocache",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Portoviejo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 10,
+      "rural": 3,
+      "printed_total": 13,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Flavio Alfaro",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Montecristi",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Jaramijó",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Manta",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 10,
+      "rural": 1,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Jipijapa",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "24 de Mayo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Rocafuerte",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Santa Ana",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Sucre",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Jama",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "San Vicente",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Chone",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 5,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Bolívar",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Junín",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Paján",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "El Carmen",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Tosagua",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Pichincha",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Pedernales",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Olmedo",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Manabí",
+      "canton": "Puerto López",
+      "pdf_page": 15,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Morona",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Gualaquiza",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Limón Indanza",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Santiago",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 4,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Sucúa",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Logroño",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Palora",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Huamboya",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Pablo Sexto",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 0,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Tiwintza",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 4,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "San Juan Bosco",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Morona Santiago",
+      "canton": "Taisha",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Napo",
+      "canton": "Tena",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Napo",
+      "canton": "El Chaco",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Napo",
+      "canton": "Carlos Julio Arosemena Tola",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 0,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Napo",
+      "canton": "Quijos",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Napo",
+      "canton": "Archidona",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pastaza",
+      "canton": "Pastaza",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pastaza",
+      "canton": "Mera",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 4,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pastaza",
+      "canton": "Santa Clara",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pastaza",
+      "canton": "Arajuno",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "Quito",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 12,
+      "rural": 3,
+      "printed_total": 15,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "Cayambe",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "Mejía",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "Pedro Moncayo",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "Rumiñahui",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "San Miguel de los Bancos",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "Pedro Vicente Maldonado",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Pichincha",
+      "canton": "Puerto Quito",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 6,
+      "printed_total": 13,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Tisaleo",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Pelileo",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 4,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Píllaro",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 5,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Baños",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Patate",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Quero",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 2,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Cevallos",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Mocha",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Zamora",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Nangaritza",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Chinchipe",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 1,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Palanda",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Yacuambi",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Yanzatza",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "El Pangui",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Centinela del Cóndor",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 5,
+      "rural": 0,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "canton": "Paquisha",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 4,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Galápagos",
+      "canton": "San Cristóbal",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 6,
+      "rural": 1,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Galápagos",
+      "canton": "Santa Cruz",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 1,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Galápagos",
+      "canton": "Isabela",
+      "pdf_page": 16,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 1,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Sucumbíos",
+      "canton": "Lago Agrio",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Sucumbíos",
+      "canton": "Cuyabeno",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 1,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Sucumbíos",
+      "canton": "Sucumbíos",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 4,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Sucumbíos",
+      "canton": "Putumayo",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Sucumbíos",
+      "canton": "Shushufindi",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Sucumbíos",
+      "canton": "Cascales",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 3,
+      "rural": 2,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Sucumbíos",
+      "canton": "Gonzalo Pizarro",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Orellana",
+      "canton": "Francisco de Orellana",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Orellana",
+      "canton": "Aguarico",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Orellana",
+      "canton": "Joya de los Sachas",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 2,
+      "rural": 3,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Orellana",
+      "canton": "Loreto",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 1,
+      "rural": 4,
+      "printed_total": 5,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Santo Domingo de los Tsáchilas",
+      "canton": "Santo Domingo",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 10,
+      "rural": 3,
+      "printed_total": 13,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Santa Elena",
+      "canton": "Santa Elena",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 7,
+      "printed_total": 11,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Santa Elena",
+      "canton": "Salinas",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 4,
+      "rural": 3,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    },
+    {
+      "province": "Santa Elena",
+      "canton": "La Libertad",
+      "pdf_page": 17,
+      "mayors": 1,
+      "urban": 7,
+      "rural": 0,
+      "printed_total": 7,
+      "allocation_stage": "planned",
+      "census_alignment_reviewed": false
+    }
+  ],
+  "subtotals": [
+    {
+      "province": "Azuay",
+      "pdf_page": 13,
+      "printed": [
+        15,
+        71,
+        42,
+        113
+      ],
+      "computed": [
+        15,
+        71,
+        42,
+        113
+      ]
+    },
+    {
+      "province": "Bolívar",
+      "pdf_page": 13,
+      "printed": [
+        7,
+        36,
+        15,
+        51
+      ],
+      "computed": [
+        7,
+        36,
+        15,
+        51
+      ]
+    },
+    {
+      "province": "Cañar",
+      "pdf_page": 13,
+      "printed": [
+        7,
+        35,
+        16,
+        51
+      ],
+      "computed": [
+        7,
+        35,
+        16,
+        51
+      ]
+    },
+    {
+      "province": "Carchi",
+      "pdf_page": 13,
+      "printed": [
+        6,
+        25,
+        19,
+        44
+      ],
+      "computed": [
+        6,
+        25,
+        19,
+        44
+      ]
+    },
+    {
+      "province": "Cotopaxi",
+      "pdf_page": 13,
+      "printed": [
+        7,
+        28,
+        25,
+        53
+      ],
+      "computed": [
+        7,
+        28,
+        25,
+        53
+      ]
+    },
+    {
+      "province": "Chimborazo",
+      "pdf_page": 14,
+      "printed": [
+        10,
+        46,
+        28,
+        74
+      ],
+      "computed": [
+        10,
+        46,
+        28,
+        74
+      ]
+    },
+    {
+      "province": "El Oro",
+      "pdf_page": 14,
+      "printed": [
+        14,
+        78,
+        26,
+        104
+      ],
+      "computed": [
+        14,
+        78,
+        26,
+        104
+      ]
+    },
+    {
+      "province": "Esmeraldas",
+      "pdf_page": 14,
+      "printed": [
+        8,
+        30,
+        32,
+        62
+      ],
+      "computed": [
+        8,
+        30,
+        32,
+        62
+      ]
+    },
+    {
+      "province": "Guayas",
+      "pdf_page": 14,
+      "printed": [
+        25,
+        162,
+        31,
+        193
+      ],
+      "computed": [
+        25,
+        162,
+        31,
+        193
+      ]
+    },
+    {
+      "province": "Imbabura",
+      "pdf_page": 15,
+      "printed": [
+        6,
+        25,
+        23,
+        48
+      ],
+      "computed": [
+        6,
+        25,
+        23,
+        48
+      ]
+    },
+    {
+      "province": "Loja",
+      "pdf_page": 15,
+      "printed": [
+        16,
+        62,
+        54,
+        116
+      ],
+      "computed": [
+        16,
+        62,
+        54,
+        116
+      ]
+    },
+    {
+      "province": "Los Ríos",
+      "pdf_page": 15,
+      "printed": [
+        13,
+        76,
+        23,
+        99
+      ],
+      "computed": [
+        13,
+        76,
+        23,
+        99
+      ]
+    },
+    {
+      "province": "Manabí",
+      "pdf_page": 15,
+      "printed": [
+        22,
+        122,
+        46,
+        168
+      ],
+      "computed": [
+        22,
+        122,
+        46,
+        168
+      ]
+    },
+    {
+      "province": "Morona Santiago",
+      "pdf_page": 16,
+      "printed": [
+        12,
+        30,
+        32,
+        62
+      ],
+      "computed": [
+        12,
+        30,
+        32,
+        62
+      ]
+    },
+    {
+      "province": "Napo",
+      "pdf_page": 16,
+      "printed": [
+        5,
+        15,
+        12,
+        27
+      ],
+      "computed": [
+        5,
+        15,
+        12,
+        27
+      ]
+    },
+    {
+      "province": "Pastaza",
+      "pdf_page": 16,
+      "printed": [
+        4,
+        10,
+        12,
+        22
+      ],
+      "computed": [
+        4,
+        10,
+        12,
+        22
+      ]
+    },
+    {
+      "province": "Pichincha",
+      "pdf_page": 16,
+      "printed": [
+        8,
+        47,
+        17,
+        64
+      ],
+      "computed": [
+        8,
+        47,
+        17,
+        64
+      ]
+    },
+    {
+      "province": "Tungurahua",
+      "pdf_page": 16,
+      "printed": [
+        9,
+        45,
+        24,
+        69
+      ],
+      "computed": [
+        9,
+        45,
+        24,
+        69
+      ]
+    },
+    {
+      "province": "Zamora Chinchipe",
+      "pdf_page": 16,
+      "printed": [
+        9,
+        29,
+        18,
+        47
+      ],
+      "computed": [
+        9,
+        29,
+        18,
+        47
+      ]
+    },
+    {
+      "province": "Galápagos",
+      "pdf_page": 16,
+      "printed": [
+        3,
+        14,
+        3,
+        17
+      ],
+      "computed": [
+        3,
+        14,
+        3,
+        17
+      ]
+    },
+    {
+      "province": "Sucumbíos",
+      "pdf_page": 17,
+      "printed": [
+        7,
+        19,
+        18,
+        37
+      ],
+      "computed": [
+        7,
+        19,
+        18,
+        37
+      ]
+    },
+    {
+      "province": "Orellana",
+      "pdf_page": 17,
+      "printed": [
+        4,
+        9,
+        13,
+        22
+      ],
+      "computed": [
+        4,
+        9,
+        13,
+        22
+      ]
+    },
+    {
+      "province": "Santo Domingo de los Tsáchilas",
+      "pdf_page": 17,
+      "printed": [
+        1,
+        10,
+        3,
+        13
+      ],
+      "computed": [
+        1,
+        10,
+        3,
+        13
+      ]
+    },
+    {
+      "province": "Santa Elena",
+      "pdf_page": 17,
+      "printed": [
+        3,
+        15,
+        10,
+        25
+      ],
+      "computed": [
+        3,
+        15,
+        10,
+        25
+      ]
+    }
+  ],
+  "national": [
+    221,
+    1039,
+    542,
+    1581
+  ],
+  "numeric_rows_visual_corroborated": 221,
+  "province_subtotals_corroborated": 24,
+  "distribution_by_total": {
+    "11": 12,
+    "13": 4,
+    "15": 3,
+    "5": 37,
+    "7": 159,
+    "9": 6
+  },
+  "zero_rural_rows": 44,
+  "one_rural_rows": 27,
+  "zero_urban_rows": 0,
+  "complete_for_printed_canton_table": true,
+  "legal_coverage_complete": false,
+  "coverage_note": "numeric visual transcript and extraction of same source; names extracted, not independently reviewed; population and later changes unverified"
+}

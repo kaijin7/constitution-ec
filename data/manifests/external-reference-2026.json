@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ro303",
+    "url": "https://www.competencias.gob.ec/wp-content/uploads/2021/03/02-COOTAD.pdf",
+    "custodio": "Consejo Nacional de Competencias",
+    "emisor": "Registro Oficial",
+    "publicacion": "2010-10-19",
+    "recuperacion": "2026-12-10",
+    "paginas": 113,
+    "sha256": "1a93f1c8a9f69e6b8ffb039cb4adfd0f379216e127dc611e911735d58b52b3c7",
+    "evidencia": "PDF 112 y 113 cotejadas visualmente, impresas 111 y 112: derogatoria primera a) y disposición final.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "codigo_democracia_tce",
+    "url": "https://www.tce.gob.ec/wp-content/uploads/2024/09/Ley-Organica-Electoral-y-de-Organizaciones-Politicas-de-la-Republica-del-Ecuador.pdf",
+    "custodio": "Tribunal Contencioso Electoral",
+    "emisor": "Ediciones Legales (consolidación)",
+    "publicacion": null,
+    "publicacion_instrumento": "2009-04-27",
+    "recuperacion": "2026-12-10",
+    "paginas": 140,
+    "sha256": "5076c07ca9ffddb60c7a4920a4482e206be1be6a2a1a3c14c6a9efd3a2e53a89",
+    "evidencia": "PDF 138 visual: reformas y derogatorias primera/segunda y disposición final; no facsímil original del RO578.",
+    "firmas": "no verificadas",
+    "uso": "consulta local, restricciones editoriales, no redistribuir"
+  }
+]

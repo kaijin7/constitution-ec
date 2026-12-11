@@ -1,0 +1,188 @@
+{
+  "cutoff": "2026-12-10",
+  "proposal_map": [
+    {
+      "proposal": 1,
+      "target": 88,
+      "enacted": null,
+      "route": "constituyente",
+      "status": "ruta_distinta"
+    },
+    {
+      "proposal": 2,
+      "target": 104,
+      "enacted": 1,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 3,
+      "target": 114,
+      "enacted": 2,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 4,
+      "target": 142,
+      "enacted": 3,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 5,
+      "target": 144,
+      "enacted": 4,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 6,
+      "target": 158,
+      "enacted": 5,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 7,
+      "target": 211,
+      "enacted": 6,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 8,
+      "target": 212,
+      "enacted": 7,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 9,
+      "target": 214,
+      "enacted": null,
+      "route": "enmienda",
+      "status": "retirada"
+    },
+    {
+      "proposal": 10,
+      "target": 229,
+      "enacted": 8,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 11,
+      "target": 326,
+      "enacted": 9,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 12,
+      "target": 261,
+      "enacted": 10,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 13,
+      "target": 264,
+      "enacted": 11,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 14,
+      "target": 370,
+      "enacted": 12,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 15,
+      "target": 372,
+      "enacted": 13,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 16,
+      "target": 384,
+      "enacted": 14,
+      "route": "enmienda",
+      "status": "publicada"
+    },
+    {
+      "proposal": 17,
+      "target": "DT1.9",
+      "enacted": 15,
+      "route": "enmienda",
+      "status": "publicada"
+    }
+  ],
+  "votes": [
+    {
+      "source": "vote360_2015",
+      "page": 1,
+      "kind": "approval",
+      "time": "17:25",
+      "members": 137,
+      "present": 109,
+      "absent": 28,
+      "yes": 100,
+      "no": 8,
+      "blank": 0,
+      "abstain": 1
+    },
+    {
+      "source": "reconsider360_2015",
+      "page": 1,
+      "kind": "reconsideration",
+      "time": "17:29",
+      "members": 137,
+      "present": 109,
+      "absent": 28,
+      "yes": 0,
+      "no": 100,
+      "blank": 0,
+      "abstain": 9
+    }
+  ],
+  "reference_discrepancies": [
+    {
+      "source": "gc009_2014",
+      "page": 13,
+      "printed": "442 numeral 1",
+      "content_target": "441 numeral 1",
+      "basis": "initiative threshold 8%",
+      "derivative": []
+    },
+    {
+      "source": "gc009_2014",
+      "page": 13,
+      "printed": "442 inciso segundo",
+      "content_target": "441 numeral 2",
+      "basis": "two debates, one year and two thirds",
+      "derivative": [
+        {
+          "source": "ro651_auto",
+          "page": 29
+        }
+      ]
+    }
+  ],
+  "source_review": {
+    "proposal_route": "gc009_2014 PDF59",
+    "withdrawal": "ro651_auto PDF6",
+    "enacted": "ro653_assembly PDF2–3",
+    "block": "sent018 PDF53–54",
+    "original": "ro449, articles 441–442 (visual review)"
+  },
+  "limitations": [
+    "No original notification of 2018 judgment.",
+    "Retrospective court-described block control, not retroactive application of later LOFL.",
+    "Mapping concerns article identities, not full textual equivalence.",
+    "Reference discrepancies in judicial documents are not certified constitutional errors."
+  ]
+}

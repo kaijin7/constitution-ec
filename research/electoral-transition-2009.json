@@ -1,0 +1,193 @@
+{
+  "cutoff": "2026-12-10",
+  "scope": "constitutional transition and indispensable destination laws",
+  "proclamation": {
+    "date": "2009-07-01",
+    "original_resolution_recovered": false,
+    "official_retrospective": {
+      "url": "https://www.cne.gob.ec/resolucion/",
+      "resolution": "PLE-CNE-4-29-7-2009",
+      "decision": "2009-07-29",
+      "web_publication": "2009-07-30",
+      "point": 1
+    },
+    "judicial": {
+      "source": "tce470_2009",
+      "decision": "2009-10-26",
+      "majority_pages": [
+        1
+      ],
+      "dissent_pages": [
+        4,
+        5
+      ],
+      "scope": "procedural applicability of electoral code; date of general commencement stated"
+    },
+    "additional_case": {
+      "url": "https://apps.tce.gob.ec/jml/bajar/secretaria/EXPEDIENTES/374-09-001.pdf",
+      "decision": "2009-08-26",
+      "pages": [
+        23,
+        24,
+        25
+      ],
+      "scope": "first-instance order applying new procedure and constitutional favorability to alleged prior infraction; no local PDF",
+      "local_sha256": null
+    },
+    "grade": "officially_corroborated_general_commencement"
+  },
+  "code": {
+    "source": "ro578",
+    "pages": [
+      53,
+      54
+    ],
+    "publication": "2009-04-27",
+    "declared_trigger": "official_results_of_both_2009_elections",
+    "general_commencement_corroborated": "2009-07-01",
+    "individual_legal_boundary": null,
+    "first_repeal": "completion_of_transition_electoral_processes",
+    "second_repeal": "commencement_of_code",
+    "repealed_instrument": "RO41-2000-03-22",
+    "scope_reviewed": false
+  },
+  "destinations": [
+    {
+      "edge": "REF-RO449-RT3-6",
+      "source": "lorm2005",
+      "pages": [
+        9
+      ],
+      "article": 27,
+      "kind": "textual_copy",
+      "content": "Municipal councillor counts; categories contain population and provincial-capital/region conditions.",
+      "article_present": true,
+      "exact_historical_version_reviewed": false,
+      "numbers": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        5
+      ]
+    },
+    {
+      "edge": "REF-RO449-RT12",
+      "source": "gasto2000_tce",
+      "pages": [
+        4,
+        5
+      ],
+      "article": 10,
+      "kind": "textual_copy",
+      "content": "Rules for election and campaign spending caps, including rates, floors and percentages.",
+      "article_present": true,
+      "exact_historical_version_reviewed": false
+    }
+  ],
+  "mandate": {
+    "source": "ro449",
+    "pages": [
+      74
+    ],
+    "target": "electoral_law",
+    "anchor": "2008-10-20",
+    "days": 120,
+    "required_action": "approve",
+    "approval_date_reviewed": null,
+    "milestones": {
+      "first_debate": "2009-01-14",
+      "second_debate_dates": [
+        "2009-02-10",
+        "2009-02-11",
+        "2009-02-12"
+      ],
+      "objection_consideration": [
+        "2009-04-07",
+        "2009-04-09"
+      ],
+      "signed": "2009-04-09",
+      "publication": "2009-04-27",
+      "general_commencement": "2009-07-01"
+    },
+    "evidence": {
+      "source": "ro578",
+      "pages": [
+        5,
+        54
+      ]
+    },
+    "computation_reviewed": false
+  },
+  "comparison": {
+    "scope": "quoted textual copies, not full operative ceilings",
+    "origin": {
+      "source": "ro449",
+      "pages": [
+        79
+      ]
+    },
+    "destination": {
+      "source": "gasto2000_tce",
+      "pages": [
+        4,
+        5
+      ]
+    },
+    "pairs": [
+      {
+        "id": "presidential",
+        "old_cents": 30,
+        "transition_cents": 15,
+        "old_num": 1,
+        "rt_literal": "a"
+      },
+      {
+        "id": "andean_parliament",
+        "old_cents": 2,
+        "transition_cents": 5,
+        "old_num": 3,
+        "rt_literal": "b"
+      },
+      {
+        "id": "prefect",
+        "old_cents": 30,
+        "transition_cents": 15,
+        "old_num": 2,
+        "rt_literal": "c"
+      },
+      {
+        "id": "mayor",
+        "old_cents": 30,
+        "transition_cents": 15,
+        "old_num": 5,
+        "rt_literal": "e"
+      },
+      {
+        "id": "parish",
+        "old_cents": 30,
+        "transition_cents": 30,
+        "old_num": 7,
+        "rt_literal": "g"
+      }
+    ],
+    "council": {
+      "old_percent": 30,
+      "transition_percent": 60,
+      "old_mayor_cents": 30,
+      "transition_mayor_cents": 15
+    },
+    "unmodeled": [
+      "floor rules",
+      "population and electoral rolls",
+      "regional adjustment",
+      "second round",
+      "tax treatment",
+      "scope of designation/office",
+      "historical amendments",
+      "rounding and monetary unit rules"
+    ],
+    "legal_applicability": "unknown"
+  }
+}

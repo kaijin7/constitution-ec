@@ -1,0 +1,293 @@
+{
+  "cutoff": "2026-12-10",
+  "coverage_complete": false,
+  "certified_legal_error": false,
+  "comparisons": [
+    {
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "census_source": "inec_guayaquil2001",
+      "census_sha256": "c0a6d22a5cfb79d02abae9112865d0288dfc18a0d02b990a8aaccd59098864bc",
+      "census_page": 1,
+      "census_total": 2039789,
+      "census_periphery": 9139,
+      "planned": [
+        14,
+        1,
+        15
+      ],
+      "allocation_page": 14,
+      "scenarios": [
+        {
+          "scenario": "census_area",
+          "urban": 1985379,
+          "rural": 54410,
+          "quota_urban": [
+            29780685,
+            2039789
+          ],
+          "quota_rural": [
+            816150,
+            2039789
+          ],
+          "independent_allocations": [
+            [
+              15,
+              1
+            ]
+          ],
+          "independent_totals": [
+            16
+          ],
+          "official_in_independent": false,
+          "conserving_alternatives": [
+            [
+              14,
+              1
+            ]
+          ],
+          "official_in_conserving": true,
+          "legal_mapping_reviewed": false
+        },
+        {
+          "scenario": "periphery_reassigned_to_urban",
+          "urban": 1994518,
+          "rural": 45271,
+          "quota_urban": [
+            29917770,
+            2039789
+          ],
+          "quota_rural": [
+            679065,
+            2039789
+          ],
+          "independent_allocations": [
+            [
+              15,
+              1
+            ]
+          ],
+          "independent_totals": [
+            16
+          ],
+          "official_in_independent": false,
+          "conserving_alternatives": [
+            [
+              14,
+              1
+            ]
+          ],
+          "official_in_conserving": true,
+          "legal_mapping_reviewed": false
+        }
+      ],
+      "exact_cne_population_input_recovered": false,
+      "legal_status": "unresolved"
+    },
+    {
+      "province": "El Oro",
+      "canton": "Machala",
+      "census_source": "inec_machala2001",
+      "census_sha256": "13ca912710fee880673be0cd84eee6ccbc12480de0ceac48b4cb35654ad7c44f",
+      "census_page": 1,
+      "census_total": 217696,
+      "census_periphery": 9272,
+      "planned": [
+        12,
+        1,
+        13
+      ],
+      "allocation_page": 14,
+      "scenarios": [
+        {
+          "scenario": "census_area",
+          "urban": 204578,
+          "rural": 13118,
+          "quota_urban": [
+            1329757,
+            108848
+          ],
+          "quota_rural": [
+            85267,
+            108848
+          ],
+          "independent_allocations": [
+            [
+              12,
+              1
+            ]
+          ],
+          "independent_totals": [
+            13
+          ],
+          "official_in_independent": true,
+          "conserving_alternatives": [
+            [
+              12,
+              1
+            ]
+          ],
+          "official_in_conserving": true,
+          "legal_mapping_reviewed": false
+        },
+        {
+          "scenario": "periphery_reassigned_to_urban",
+          "urban": 213850,
+          "rural": 3846,
+          "quota_urban": [
+            1390025,
+            108848
+          ],
+          "quota_rural": [
+            24999,
+            108848
+          ],
+          "independent_allocations": [
+            [
+              13,
+              1
+            ]
+          ],
+          "independent_totals": [
+            14
+          ],
+          "official_in_independent": false,
+          "conserving_alternatives": [
+            [
+              12,
+              1
+            ]
+          ],
+          "official_in_conserving": true,
+          "legal_mapping_reviewed": false
+        }
+      ],
+      "exact_cne_population_input_recovered": false,
+      "legal_status": "unresolved"
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "census_source": "inec_ambato2001",
+      "census_sha256": "f93d15753e2dcf9294af3c6471c9632e1993e194599863b141035a8b9b0e8161",
+      "census_page": 1,
+      "census_total": 287282,
+      "census_periphery": 9831,
+      "planned": [
+        7,
+        6,
+        13
+      ],
+      "allocation_page": 16,
+      "scenarios": [
+        {
+          "scenario": "census_area",
+          "urban": 154095,
+          "rural": 133187,
+          "quota_urban": [
+            2003235,
+            287282
+          ],
+          "quota_rural": [
+            1731431,
+            287282
+          ],
+          "independent_allocations": [
+            [
+              7,
+              6
+            ]
+          ],
+          "independent_totals": [
+            13
+          ],
+          "official_in_independent": true,
+          "conserving_alternatives": [
+            [
+              7,
+              6
+            ]
+          ],
+          "official_in_conserving": true,
+          "legal_mapping_reviewed": false
+        },
+        {
+          "scenario": "periphery_reassigned_to_urban",
+          "urban": 163926,
+          "rural": 123356,
+          "quota_urban": [
+            1065519,
+            143641
+          ],
+          "quota_rural": [
+            801814,
+            143641
+          ],
+          "independent_allocations": [
+            [
+              7,
+              6
+            ]
+          ],
+          "independent_totals": [
+            13
+          ],
+          "official_in_independent": true,
+          "conserving_alternatives": [
+            [
+              7,
+              6
+            ]
+          ],
+          "official_in_conserving": true,
+          "legal_mapping_reviewed": false
+        }
+      ],
+      "exact_cne_population_input_recovered": false,
+      "legal_status": "unresolved"
+    }
+  ],
+  "planned_national": [
+    221,
+    1039,
+    542,
+    1581
+  ],
+  "retrospective_delta": [
+    2,
+    -2,
+    0
+  ],
+  "retrospective_evidence": {
+    "url": "https://www.cne.gob.ec/documents/Estadisticas/Atlas/capitulo%201%20web.pdf",
+    "pdf_page": 10,
+    "printed_page": 34,
+    "urban": 1041,
+    "rural": 540,
+    "parish_vocales": 3980,
+    "local_sha256": null
+  },
+  "contemporaneous_evidence": {
+    "url": "https://www.cne.gob.ec/oficializa/",
+    "date": "2009-07-01",
+    "urban": 1039,
+    "rural": 542,
+    "parish_vocales": 3985,
+    "scope": "contemporaneous bulletin, not a canton-level final allocation list"
+  },
+  "grid": {
+    "population_bound": 100,
+    "scenarios": 118800,
+    "changed_allocations": 12688,
+    "all_feasible": true,
+    "all_closest_rural": true,
+    "all_already_conserving_preserved": true
+  },
+  "limitations": [
+    "Fascicles are census-area data, not the exact tables delivered to CNE",
+    "Periphery reassignment is an alternative scenario, not a reviewed mapping of legal constituencies",
+    "Planned seats are not final elected persons",
+    "No official balancing instruction recovered",
+    "No exact historical version of LORM confirmed"
+  ]
+}

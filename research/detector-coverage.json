@@ -1,0 +1,164 @@
+[
+  {
+    "id": "F01",
+    "module": "ConstitutionEC/References.lean",
+    "evidence": "results/reference-graph-pilot.json",
+    "observation": "256 r?tulos de numeral/literal en RO449 y 3 incisos con grupo revisado; ausencia solo documental por grupo",
+    "gap": "Inventario completo por edición, sufijos y subdivisiones; grafo exhaustivo",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/subdivision-history-2011.json"
+  },
+  {
+    "id": "F02",
+    "module": "ConstitutionEC/BoundaryGate.lean",
+    "evidence": "results/boundary-pilot.json",
+    "observation": "Inicio general del Código de la Democracia corroborado al 01-07-2009; cese individual y alcance retenido desconocidos",
+    "gap": "Fronteras, vigencia y excepciones por versión exacta",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/electoral-transition-2009.json"
+  },
+  {
+    "id": "F03",
+    "module": "ConstitutionEC/BoundaryGate.lean",
+    "evidence": "results/boundary-pilot.json",
+    "observation": "Inicio declarado de art138; aplicación pendiente",
+    "gap": "Incepción y remisión prospectiva revisadas",
+    "grade": "partial",
+    "corpus_complete": false
+  },
+  {
+    "id": "F04",
+    "module": "ConstitutionEC/Calendar.lean",
+    "evidence": "results/date-candidates.json",
+    "observation": "93 candidatos de extracción; validez calendárica acotada",
+    "gap": "Fechas implícitas y cronologías completas",
+    "grade": "partial",
+    "corpus_complete": false
+  },
+  {
+    "id": "F05",
+    "module": "ConstitutionEC/Deadlines.lean",
+    "evidence": "results/case-register.json",
+    "observation": "Escenario de suspensión art138; DT1 electoral con cronología y plazo hipotético, acto de aprobación desconocido",
+    "gap": "Obligaciones comparables y cómputo jurídico",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/electoral-transition-2009.json"
+  },
+  {
+    "id": "F06",
+    "module": "ConstitutionEC/Structure.lean",
+    "evidence": "results/coverage.json",
+    "observation": "474 ra?ces por copia; 664 candidatos reconciliados por copia; 20 listas de numerales y 4 de literales revisadas en original",
+    "gap": "Sufijos, incisos, disposiciones y texto íntegro",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/subdivision-inventory.json"
+  },
+  {
+    "id": "F07",
+    "module": null,
+    "evidence": "results/text-repeat-review.json",
+    "observation": "12 omisiones de r?tulos CNC y 2 del filtro de notas documentadas, no errores jur?dicos",
+    "gap": "Anomalías de redacción y revisión visual exhaustiva",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/subdivision-inventory.json"
+  },
+  {
+    "id": "F08",
+    "module": "ConstitutionEC/Normative.lean",
+    "evidence": null,
+    "observation": "Sin par de obligaciones real normalizado y revisado",
+    "gap": "Extracción semántica de sujeto, acción, contexto y excepciones",
+    "grade": "synthetic",
+    "corpus_complete": false
+  },
+  {
+    "id": "F09",
+    "module": "ConstitutionEC/Normative.lean",
+    "evidence": "results/normative-controls.json",
+    "observation": "Tres controles de competencias",
+    "gap": "Alineación jurídica y alcance territorial integral",
+    "grade": "partial",
+    "corpus_complete": false
+  },
+  {
+    "id": "F10",
+    "module": "ConstitutionEC/Dependencies.lean",
+    "evidence": null,
+    "observation": "Sin grafo de requisitos normativos acreditado",
+    "gap": "Dependencias reales y alternativas a conjunción",
+    "grade": "synthetic",
+    "corpus_complete": false
+  },
+  {
+    "id": "F11",
+    "module": "ConstitutionEC/Priority.lean",
+    "evidence": "results/case-register.json",
+    "observation": "Divergencia art138/LOFL condicional",
+    "gap": "Aplicabilidad, competencia y derechos favorables",
+    "grade": "partial",
+    "corpus_complete": false
+  },
+  {
+    "id": "F12",
+    "module": "ConstitutionEC/Complement.lean",
+    "evidence": "results/mandate-2018.json",
+    "observation": "Instrumentos complementarios LOFL73 y ley electoral de 2009 encontrados; cumplimiento temporal desconocido",
+    "gap": "Mandatos constitucionales y búsqueda exhaustiva de instrumentos",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/electoral-transition-2009.json"
+  },
+  {
+    "id": "F13",
+    "module": "ConstitutionEC/VoteIdentity.lean",
+    "evidence": "results/consultation-scope-2025.json",
+    "observation": "Control de convocatoria, trazas de voto incompletas",
+    "gap": "Trazas completas, rutas 441–444 y reglas aplicables",
+    "grade": "partial",
+    "corpus_complete": false
+  },
+  {
+    "id": "F14",
+    "module": "ConstitutionEC/Precedent.lean",
+    "evidence": "results/case-register.json",
+    "observation": "Control de alcance judicial; disenso no es precedente",
+    "gap": "Pares de holdings vinculantes comparables y evolución",
+    "grade": "partial",
+    "corpus_complete": false
+  },
+  {
+    "id": "F15",
+    "module": "ConstitutionEC/PathImpact.lean",
+    "evidence": "results/reference-graph-pilot.json",
+    "observation": "259 rutas originales cruzadas con ledger; 15 con coincidencia estructural listada, no equivalencia sem?ntica",
+    "gap": "Grafo completo, efectos semánticos y versiones",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/subdivision-history-2011.json"
+  },
+  {
+    "id": "F16",
+    "module": "ConstitutionEC/Votes.lean",
+    "evidence": "results/preventive-procedure-pilot.json",
+    "observation": "Umbrales 2024; coeficientes de gasto y conservación de escaños RT7 en modelos condicionales",
+    "gap": "Denominadores acreditados, otras restricciones cuantitativas",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/apportionment-2009.json"
+  },
+  {
+    "id": "F17",
+    "module": "ConstitutionEC/Preventive.lean",
+    "evidence": "results/preventive-procedure-pilot.json",
+    "observation": "Sensibilidad procedimental y aritmética; prueba general RT7 bajo redondeo independiente, no error legal certificado",
+    "gap": "Motor general de propuestas y análisis diferencial integrado",
+    "grade": "partial",
+    "corpus_complete": false,
+    "additional_evidence": "results/apportionment-2009.json"
+  }
+]

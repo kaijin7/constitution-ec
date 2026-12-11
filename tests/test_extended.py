@@ -72,3 +72,33 @@ class ExtendedTests(unittest.TestCase):
         actual = [(int(y), int(m), int(d), b == "true") for y, m, d, b in
                   re.findall(r"Calendar.Date.mk (\d+) (\d+) (\d+), (true|false)", lean)]
         self.assertEqual(actual, expected)
+
+    def test_scope_guard(self):
+        from scan_extended import constitutional_candidate
+        for tail in (" de Colombia", " Política de 1998", " de 1998",
+                     " de la República de Colombia", " de la República del Ecuador de 1998",
+                     " de la República\n de otro Estado", " Federal", " 1998"):
+            self.assertFalse(constitutional_candidate(tail), tail)
+        for tail in (" de la República, mismo", " de la República\n en el sentido",
+                     " del Ecuador.", " de la República del Ecuador.", " enmendada.",
+                     ", tienen", "\nno se aplica", ""):
+            self.assertTrue(constitutional_candidate(tail), tail)
+        cases = [
+            ("artículo 2 de la Constitución.", True),
+            ("artículo 2 de la Constitución de Colombia.", False),
+            ("artículo 2 de la Constitución Política de 1998.", False),
+            ("artículo 2 de la Constitución de la República de Colombia.", False),
+            ("artículo 2 de la Constitución de la República del Ecuador de 1998.", False),
+            ("artículo 2 de la Constitución de la República del Ecuador.", True),
+            ("artículo 2-A de la Constitución.", False),
+            ("artículo 2 bis de la Constitución.", False),
+            ("artículos 1, 2-A y 3 de la Constitución.", False),
+            ("artículo 2 numeral 1-A de la Constitución.", False),
+            ("artículo 2 de la Ley Orgánica.", False),
+        ]
+        for phrase, wanted in cases:
+            pages=["PREÁMBULO\nArt. 1.- "+phrase+"\nArt. 2.- texto\n"
+                   "DISPOSICIONES TRANSITORIAS\nRÉGIMEN DE TRANSICIÓN\n"
+                   "Art. 1.- texto\nDISPOSICIÓN FINAL"]
+            _,refs=scan("s","h",pages,extract(pages,"h"))
+            self.assertEqual(bool(refs),wanted,phrase)

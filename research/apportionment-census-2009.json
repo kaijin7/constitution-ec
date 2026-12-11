@@ -1,0 +1,78 @@
+{
+  "cutoff": "2026-12-10",
+  "sources": {
+    "allocation": "ro515",
+    "census_date": "2001-11-25",
+    "cne_retrospective": {
+      "url": "https://www.cne.gob.ec/documents/Estadisticas/Atlas/capitulo%201%20web.pdf",
+      "pdf_page": 10,
+      "printed_page": 34,
+      "urban": 1041,
+      "rural": 540,
+      "parish_vocales": 3980,
+      "local_sha256": null
+    },
+    "cne_july": {
+      "url": "https://www.cne.gob.ec/oficializa/",
+      "date": "2009-07-01",
+      "urban": 1039,
+      "rural": 542,
+      "parish_vocales": 3985,
+      "scope": "contemporaneous bulletin, not a canton-level final allocation list"
+    }
+  },
+  "cases": [
+    {
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "census": "inec_guayaquil2001",
+      "urban": 1985379,
+      "rural": 54410,
+      "total": 2039789,
+      "periphery": 9139,
+      "ro515_page": 14,
+      "planned": [
+        14,
+        1,
+        15
+      ]
+    },
+    {
+      "province": "El Oro",
+      "canton": "Machala",
+      "census": "inec_machala2001",
+      "urban": 204578,
+      "rural": 13118,
+      "total": 217696,
+      "periphery": 9272,
+      "ro515_page": 14,
+      "planned": [
+        12,
+        1,
+        13
+      ]
+    },
+    {
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "census": "inec_ambato2001",
+      "urban": 154095,
+      "rural": 133187,
+      "total": 287282,
+      "periphery": 9831,
+      "ro515_page": 16,
+      "planned": [
+        7,
+        6,
+        13
+      ]
+    }
+  ],
+  "limitations": [
+    "Fascicles are census-area data, not the exact tables delivered to CNE",
+    "Periphery reassignment is an alternative scenario, not a reviewed mapping of legal constituencies",
+    "Planned seats are not final elected persons",
+    "No official balancing instruction recovered",
+    "No exact historical version of LORM confirmed"
+  ]
+}

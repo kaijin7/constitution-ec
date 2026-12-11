@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ro578",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTZlODAxMDQtNGU5NS00MDViLThkYzctZTMyNTFlZjk2MjU2LnBkZiJ9",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Registro Oficial",
+    "publicacion": "2009-04-27",
+    "recuperacion": "2026-12-10",
+    "paginas": 59,
+    "sha256": "5e6632a86fa07b541fc6ff40eeb0795e2fb830e2d0b9fe09099dfb5f6658c887",
+    "evidencia": "Facsímil, PDF5/53/54 (impresas 3/51/52), cotejo visual; considerando DT1, derogatorias, disposición final y certificado legislativo.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "lorm2005",
+    "url": "https://mimzach.org.ec/index.php/biblioteca/leyes/leyes-de-administracion-publica/6-ley-organica-de-regimen-municipal/file",
+    "custodio": "Mancomunidad de Integración y Desarrollo de los Municipios de Zamora Chinchipe (biblioteca institucional)",
+    "emisor": "Copia de codificación 16",
+    "publicacion": null,
+    "publicacion_instrumento": "2005-12-05",
+    "recuperacion": "2026-12-10",
+    "paginas": 111,
+    "sha256": "7896e9c5ca31ce965049f07b3d153f9f26a668014cebd470383672c75fb3fb55",
+    "evidencia": "Copia textual no facsímil RO159; PDF9 visual artículo 27, población y concejales.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "gasto2000_tce",
+    "url": "https://apps.tce.gob.ec/jml/bajar/transparencia/LEYORGANICA-DE-CONTROL-DEL-GASTO-ELECTORAL-Y-DE-LA-PROPAGANDA-ELECTORAL.pdf",
+    "custodio": "Tribunal Contencioso Electoral",
+    "emisor": "Copia textual de ley",
+    "publicacion": null,
+    "publicacion_instrumento": "2000-03-22",
+    "recuperacion": "2026-12-10",
+    "paginas": 19,
+    "sha256": "415af8e1afab6762e99c50e6ebff43a02908c73c5af0a990172f73ab9b9c9666",
+    "evidencia": "PDF4/5 visual artículo 10, límites de gasto; no facsímil RO41, no cadena de reformas certificada.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "tce470_2009",
+    "url": "https://apps.tce.gob.ec/jml/bajar/Sentencias/c25873_SENTENCIA-470-09-1.pdf",
+    "custodio": "Tribunal Contencioso Electoral",
+    "emisor": "Tribunal Contencioso Electoral",
+    "decision": "2009-10-26",
+    "publicacion": null,
+    "recuperacion": "2026-12-10",
+    "paginas": 6,
+    "sha256": "9d9456470acf4c042956173d1850f5040755728ba55a4b1e5a781a5364396e63",
+    "evidencia": "PDF1 visual voto de mayoría (procedibilidad, vigencia desde 1-07-2009); PDF4/5 visual voto salvado (misma fecha, competencia). No atribuir razonamiento disidente a mayoría.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir ni reproducir datos personales"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ro515",
+    "url": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWNlYjQxMzEtZGQ4OS00MjA3LTgyMDctYjJlMTE5MTYwZDUyLnBkZiJ9",
+    "custodio": "Corte Constitucional ESACC",
+    "emisor": "Registro Oficial / CNE",
+    "publicacion": "2009-01-27",
+    "recuperacion": "2026-12-10",
+    "paginas": 44,
+    "sha256": "d5b51b394bb9515d2cab60517d4244edc085869c3e772f67beecaaed1ca10c45",
+    "evidencia": "PDF12–17 y 35, impresas10–15 y 33; PLE-CNE-3-17-12-2008, dignidades previstas, tablas cotejadas visualmente.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "inec_guayaquil2001",
+    "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Bibliotecas/Fasciculos_Censales/Fasc_Cantonales/Guayas/Fasciculo_Guayaquil.pdf",
+    "custodio": "INEC",
+    "emisor": "INEC",
+    "publicacion": null,
+    "censo": "2001-11-25",
+    "recuperacion": "2026-12-10",
+    "paginas": 4,
+    "sha256": "c0a6d22a5cfb79d02abae9112865d0288dfc18a0d02b990a8aaccd59098864bc",
+    "evidencia": "PDF1: cifras por área y periferia, cotejo visual y extracción textual. No es cuadro específico entregado al CNE en 2008.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "inec_machala2001",
+    "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Bibliotecas/Fasciculos_Censales/Fasc_Cantonales/El_Oro/Fasciculo_Machala.pdf",
+    "custodio": "INEC",
+    "emisor": "INEC",
+    "publicacion": null,
+    "censo": "2001-11-25",
+    "recuperacion": "2026-12-10",
+    "paginas": 4,
+    "sha256": "13ca912710fee880673be0cd84eee6ccbc12480de0ceac48b4cb35654ad7c44f",
+    "evidencia": "PDF1: cifras por área y periferia, cotejo visual y extracción textual. No es cuadro específico entregado al CNE en 2008.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "inec_ambato2001",
+    "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Bibliotecas/Fasciculos_Censales/Fasc_Cantonales/Tungurahua/Fasciculo_Ambato.pdf",
+    "custodio": "INEC",
+    "emisor": "INEC",
+    "publicacion": null,
+    "censo": "2001-11-25",
+    "recuperacion": "2026-12-10",
+    "paginas": 4,
+    "sha256": "f93d15753e2dcf9294af3c6471c9632e1993e194599863b141035a8b9b0e8161",
+    "evidencia": "PDF1: cifras por área y periferia, cotejo visual y extracción textual. No es cuadro específico entregado al CNE en 2008.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  }
+]

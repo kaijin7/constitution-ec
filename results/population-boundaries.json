@@ -1,0 +1,227 @@
+{
+  "scope": "limited literal model; not legal interpretation",
+  "source": {
+    "id": "ro578",
+    "sha256": "5e6632a86fa07b541fc6ff40eeb0795e2fb830e2d0b9fe09099dfb5f6658c887",
+    "pages": [
+      25,
+      26
+    ]
+  },
+  "corroboration": [
+    {
+      "url": "https://votoenelexterior.cne.gob.ec/wp-content/uploads/2026/01/CODIGO-DE-LA-DEMOCRACIA.pdf",
+      "pdf_pages": [
+        57,
+        58
+      ],
+      "type": "Lexis consolidation hosted by CNE, visual review",
+      "local_sha256": null
+    },
+    {
+      "source": "codigo_democracia_tce",
+      "pdf_page": 53,
+      "type": "local textual extraction"
+    }
+  ],
+  "partition": {
+    "156": [
+      {
+        "start": 0,
+        "end": 49999,
+        "literal_outputs": [
+          5
+        ],
+        "status": "unique"
+      },
+      {
+        "start": 50000,
+        "end": 50001,
+        "literal_outputs": [],
+        "status": "unlisted"
+      },
+      {
+        "start": 50002,
+        "end": 100001,
+        "literal_outputs": [
+          7
+        ],
+        "status": "unique"
+      },
+      {
+        "start": 100002,
+        "end": 200001,
+        "literal_outputs": [
+          9,
+          7
+        ],
+        "status": "overlap"
+      },
+      {
+        "start": 200002,
+        "end": 300001,
+        "literal_outputs": [
+          11,
+          9,
+          7
+        ],
+        "status": "overlap"
+      },
+      {
+        "start": 300002,
+        "end": 400001,
+        "literal_outputs": [
+          13,
+          11,
+          9,
+          7
+        ],
+        "status": "overlap"
+      },
+      {
+        "start": 400002,
+        "end": null,
+        "literal_outputs": [
+          15,
+          13,
+          11,
+          9,
+          7
+        ],
+        "status": "overlap"
+      }
+    ],
+    "152": [
+      {
+        "start": 0,
+        "end": 999999,
+        "literal_outputs": [
+          15
+        ],
+        "status": "unique"
+      },
+      {
+        "start": 1000000,
+        "end": 1000000,
+        "literal_outputs": [],
+        "status": "unlisted"
+      },
+      {
+        "start": 1000001,
+        "end": 2000000,
+        "literal_outputs": [
+          19
+        ],
+        "status": "unique"
+      },
+      {
+        "start": 2000001,
+        "end": 3000000,
+        "literal_outputs": [
+          19,
+          21
+        ],
+        "status": "overlap"
+      },
+      {
+        "start": 3000001,
+        "end": null,
+        "literal_outputs": [
+          19,
+          21,
+          25
+        ],
+        "status": "overlap"
+      }
+    ],
+    "150_152_split": [
+      {
+        "start": 0,
+        "end": 7,
+        "literal_outputs": [],
+        "status": "unlisted"
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "literal_outputs": [
+          2
+        ],
+        "status": "unique"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "literal_outputs": [],
+        "status": "unlisted"
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "literal_outputs": [
+          3
+        ],
+        "status": "unique"
+      },
+      {
+        "start": 19,
+        "end": null,
+        "literal_outputs": [
+          4
+        ],
+        "status": "unique"
+      }
+    ],
+    "158": [
+      {
+        "start": 0,
+        "end": 50000,
+        "literal_outputs": [
+          5
+        ],
+        "status": "unique"
+      },
+      {
+        "start": 50001,
+        "end": null,
+        "literal_outputs": [
+          7
+        ],
+        "status": "unique"
+      }
+    ]
+  },
+  "borbon": {
+    "date": "2026-10-02",
+    "url": "https://www.cne.gob.ec/wp-content/uploads/2026/10/ACTA-RESOLUTIVA-No.-082-PLE-CNE-2026-signed.pdf",
+    "pdf_pages": [
+      17,
+      18
+    ],
+    "population": 34160,
+    "urban": 9079,
+    "rural": 25081,
+    "total_seats": 5,
+    "allocation": [
+      1,
+      4
+    ],
+    "stage": "planned",
+    "population_basis": "2022 census reconstructed with 2026 administrative division; electoral circumscription figures reported by CNE",
+    "local_sha256": null,
+    "visual_review": true,
+    "literal_total_candidates": [
+      5
+    ],
+    "model_allocations": [
+      [
+        1,
+        4
+      ]
+    ],
+    "matches_all_tie_policies": true
+  },
+  "interpretation_reviewed": false,
+  "legal_coverage_complete": false,
+  "certified_legal_error": false
+}

@@ -1,0 +1,69 @@
+{
+  "cutoff": "2026-12-10",
+  "scope": "V1 only, engineering maturity estimate; not measured legal coverage, not time forecast",
+  "phases": [
+    {
+      "phase": "0",
+      "label": "Scientific review",
+      "weight": 10,
+      "estimated_maturity": 75
+    },
+    {
+      "phase": "1",
+      "label": "Corpus and historical versions",
+      "weight": 25,
+      "estimated_maturity": 35
+    },
+    {
+      "phase": "2",
+      "label": "Formal core",
+      "weight": 15,
+      "estimated_maturity": 80
+    },
+    {
+      "phase": "3",
+      "label": "Replication detectors",
+      "weight": 10,
+      "estimated_maturity": 50
+    },
+    {
+      "phase": "4",
+      "label": "Constitutional extension",
+      "weight": 15,
+      "estimated_maturity": 45
+    },
+    {
+      "phase": "5",
+      "label": "Adversarial validation",
+      "weight": 15,
+      "estimated_maturity": 35
+    },
+    {
+      "phase": "6",
+      "label": "Final research and deliverables",
+      "weight": 10,
+      "estimated_maturity": 10
+    }
+  ],
+  "weighted_score": 46.25,
+  "rounded_estimate": 45,
+  "judgment_range": [
+    40,
+    50
+  ],
+  "acceptance_complete": false,
+  "limitations": [
+    "Subjective engineering scoring, not empirical interval",
+    "Weights selected for planning, not prescribed in BASE.md",
+    "No denominator for full semantic or temporal coverage",
+    "No independent legal review or completed bilingual paper",
+    "V2/V3 excluded until V1 acceptance"
+  ],
+  "verified_previous_checkpoint": {
+    "theorems": 268,
+    "tests": 109,
+    "pdfs": 40,
+    "detector_families_with_bounded_mechanism": 17,
+    "independent_legal_reviews": 0
+  }
+}

@@ -10,3 +10,5 @@ data/raw/
 data/normalized/
 .env
 *.log
+/GPT_RDC_HANDOFF.md
+/research/local-release-audit.md

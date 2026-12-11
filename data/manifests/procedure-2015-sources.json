@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gc009_2014",
+    "url": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-28/DICTAMEN%20ENMIENDAS%20001-14-DRC-CC.pdf",
+    "paginas": 60,
+    "sha256": "53b2cf97df1a59d653c6e737549879e64764ed4cda442efbf7f0e52053fec0ff",
+    "publicacion": "2014-11-10",
+    "evidencia": "Gaceta Constitucional 009; dictamen 001-14-DRC-CC, PDF13 y 59 cotejados visualmente.",
+    "custodio": "Asamblea Nacional",
+    "recuperacion": "2026-12-10",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "ro651_auto",
+    "url": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-29/Votaciones%20Comisiones/Enmienda/AutoVerific-CC.pdf",
+    "paginas": 32,
+    "sha256": "fc4da76a66be7064126309520a67eb3db9d2033345fb930aa3f9318b316371f2",
+    "publicacion": "2015-12-17",
+    "evidencia": "Suplemento RO651; auto de verificación, PDF6, 10, 29 y 30 cotejados visualmente.",
+    "custodio": "Asamblea Nacional",
+    "recuperacion": "2026-12-10",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "vote360_2015",
+    "url": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-29/Votaciones%20Comisiones/Enmienda/Votaci%C3%B3n%20en%20el%20Pleno%20de%20la%20Aprobaci%C3%B3n%20de%20la%20Solicitud%20de%20Enmienda%20Constitucional%20%2803-12-2015%29.pdf",
+    "paginas": 8,
+    "sha256": "11700e6adc59c0f725f67fd8932d87715d5fc902a4b421d373dc17058adb984f",
+    "publicacion": "2015-12-03",
+    "evidencia": "Sesión 360, PDF1 resumen y PDF8 total de presentes; extracción textual.",
+    "custodio": "Asamblea Nacional",
+    "recuperacion": "2026-12-10",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  },
+  {
+    "id": "reconsider360_2015",
+    "url": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-29/Votaciones%20Comisiones/Enmienda/Votaci%C3%B3n%20en%20el%20Pleno%20de%20la%20reconsideraci%C3%B3n%20de%20la%20votaci%C3%B3n%20de%20aprobaci%C3%B3n%20de%20la%20Solicitud%20de%20Enmienda%20Constitucional%20%2803-12-2015%29.pdf",
+    "paginas": 7,
+    "sha256": "acd7563106041dec4b0cefbc07196db6c4018a36f3155bcced31477a4181db23",
+    "publicacion": "2015-12-03",
+    "evidencia": "Sesión 360, PDF1 resumen y PDF7 total de presentes; extracción textual.",
+    "custodio": "Asamblea Nacional",
+    "recuperacion": "2026-12-10",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  }
+]

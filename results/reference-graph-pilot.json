@@ -1,0 +1,467 @@
+{
+  "coverage_complete": false,
+  "edges": [
+    {
+      "id": "REF-RO449-RT3-6",
+      "origin": "EC.CRE.2008.RT.ART.3.NUM.6",
+      "origin_publication": "ro449",
+      "target": {
+        "kind": "external",
+        "title": "Ley Orgánica de Régimen Municipal",
+        "article": 27,
+        "instrument_hint": "RO159-2005-12-05",
+        "version_reviewed": false
+      },
+      "relation": "explicit_named_law",
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            77
+          ],
+          "role": "visual_reference"
+        }
+      ],
+      "candidates": [
+        {
+          "source": "cnc",
+          "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+          "page": 76,
+          "line": 68,
+          "column": 1,
+          "coordinate_type": "geometric",
+          "span_sha256": "633e457d02b7d973d75069f7d8726761fc7827b881842bc404556377da45d002"
+        },
+        {
+          "source": "presidencia",
+          "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+          "page": 161,
+          "line": 11,
+          "column": 20,
+          "coordinate_type": "physical",
+          "span_sha256": "633e457d02b7d973d75069f7d8726761fc7827b881842bc404556377da45d002"
+        },
+        {
+          "source": "defensoria",
+          "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+          "page": 154,
+          "line": 10,
+          "column": 20,
+          "coordinate_type": "physical",
+          "span_sha256": "633e457d02b7d973d75069f7d8726761fc7827b881842bc404556377da45d002"
+        }
+      ],
+      "target_document_status": "article_present_in_textual_copy",
+      "later_repeal": {
+        "source": {
+          "source": "ro303",
+          "sha256": "1a93f1c8a9f69e6b8ffb039cb4adfd0f379216e127dc611e911735d58b52b3c7",
+          "pages": [
+            112,
+            113
+          ],
+          "role": "visual_repeal_and_final_clause"
+        },
+        "publication": "2010-10-19",
+        "declared_effect": "on_publication",
+        "legal_cessation": null,
+        "transitional_scope": "unresolved",
+        "target_version_reviewed": false
+      },
+      "target_evidence": {
+        "source": "lorm2005",
+        "pages": [
+          9
+        ],
+        "sha256": "7896e9c5ca31ce965049f07b3d153f9f26a668014cebd470383672c75fb3fb55",
+        "role": "reviewed_destination_textual_copy"
+      },
+      "reference_identity_reviewed": true,
+      "legal_applicability": "unknown",
+      "f01": "unknown",
+      "f02": "unknown",
+      "f03": "unknown",
+      "certified_legal_error": false
+    },
+    {
+      "id": "REF-RO449-RT12",
+      "origin": "EC.CRE.2008.RT.ART.12",
+      "origin_publication": "ro449",
+      "target": {
+        "kind": "external",
+        "title": "Ley Orgánica del Control del Gasto Electoral y de la Propaganda Electoral",
+        "article": 10,
+        "instrument_hint": "RO41-2000-03-22",
+        "version_reviewed": false
+      },
+      "relation": "explicit_named_law",
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            79
+          ],
+          "role": "visual_reference"
+        }
+      ],
+      "candidates": [
+        {
+          "source": "cnc",
+          "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+          "page": 78,
+          "line": 6,
+          "column": 32,
+          "coordinate_type": "geometric",
+          "span_sha256": "99caaeda17d418aa69a2353e9d1f6b4c0f83286cf300f1768497c319ff66ad0a"
+        },
+        {
+          "source": "presidencia",
+          "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+          "page": 164,
+          "line": 12,
+          "column": 1,
+          "coordinate_type": "physical",
+          "span_sha256": "f2aad7cd825c6bbe19196d6d5d8b380f052c97cf251c456fe202ee51035171d3"
+        },
+        {
+          "source": "defensoria",
+          "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+          "page": 157,
+          "line": 10,
+          "column": 1,
+          "coordinate_type": "physical",
+          "span_sha256": "f2aad7cd825c6bbe19196d6d5d8b380f052c97cf251c456fe202ee51035171d3"
+        }
+      ],
+      "target_document_status": "article_present_in_textual_copy",
+      "later_repeal": {
+        "source": {
+          "source": "ro578",
+          "sha256": "5e6632a86fa07b541fc6ff40eeb0795e2fb830e2d0b9fe09099dfb5f6658c887",
+          "pages": [
+            53,
+            54
+          ],
+          "role": "original_repeal_and_final_clause"
+        },
+        "publication": "2009-04-27",
+        "declared_effect": "after_official_election_results",
+        "legal_cessation": null,
+        "transitional_scope": "electoral_laws_retained_until_process_completion",
+        "target_version_reviewed": false,
+        "general_commencement_corroborated": "2009-07-01",
+        "general_commencement_evidence": [
+          {
+            "source": "ro578",
+            "pages": [
+              53,
+              54
+            ],
+            "sha256": "5e6632a86fa07b541fc6ff40eeb0795e2fb830e2d0b9fe09099dfb5f6658c887",
+            "role": "original_final_and_repeal_clauses"
+          },
+          {
+            "source": "tce470_2009",
+            "pages": [
+              1
+            ],
+            "sha256": "9d9456470acf4c042956173d1850f5040755728ba55a4b1e5a781a5364396e63",
+            "role": "majority_reasoning_general_start"
+          },
+          {
+            "source": "tce470_2009",
+            "pages": [
+              4,
+              5
+            ],
+            "sha256": "9d9456470acf4c042956173d1850f5040755728ba55a4b1e5a781a5364396e63",
+            "role": "separate_dissent_reasoning_general_start"
+          }
+        ],
+        "retained_scope_end": null,
+        "official_retrospective": {
+          "url": "https://www.cne.gob.ec/resolucion/",
+          "resolution": "PLE-CNE-4-29-7-2009",
+          "decision": "2009-07-29",
+          "web_publication": "2009-07-30",
+          "point": 1
+        }
+      },
+      "target_evidence": {
+        "source": "gasto2000_tce",
+        "pages": [
+          4,
+          5
+        ],
+        "sha256": "415af8e1afab6762e99c50e6ebff43a02908c73c5af0a990172f73ab9b9c9666",
+        "role": "reviewed_destination_textual_copy"
+      },
+      "reference_identity_reviewed": true,
+      "legal_applicability": "unknown",
+      "f01": "unknown",
+      "f02": "unknown",
+      "f03": "unknown",
+      "certified_legal_error": false
+    },
+    {
+      "id": "REF-RO490-RT20",
+      "origin": "EC.CRE.2008.RT.ART.20",
+      "origin_publication": "ro490",
+      "target": {
+        "kind": "constitutional",
+        "uid": "EC.CRE.2008.ART.179",
+        "version_reviewed": false
+      },
+      "relation": "explicit_constitutional",
+      "evidence": [
+        {
+          "source": "ro490",
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec",
+          "pages": [
+            3
+          ],
+          "role": "visual_reference_and_replacement"
+        }
+      ],
+      "candidates": [
+        {
+          "source": "presidencia",
+          "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+          "page": 166,
+          "line": 16,
+          "column": 7,
+          "coordinate_type": "physical",
+          "span_sha256": "3dbcc7f0a44424b6aeef6bff3772a06d0d878e139e90d070ec478b3b98ffd881"
+        },
+        {
+          "source": "defensoria",
+          "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+          "page": 159,
+          "line": 7,
+          "column": 19,
+          "coordinate_type": "physical",
+          "span_sha256": "3dbcc7f0a44424b6aeef6bff3772a06d0d878e139e90d070ec478b3b98ffd881"
+        }
+      ],
+      "target_document_status": "text_present_in_instrument",
+      "later_repeal": null,
+      "reference_identity_reviewed": true,
+      "legal_applicability": "unknown",
+      "f01": "documentary_target_present",
+      "f02": "unknown",
+      "f03": "unknown",
+      "certified_legal_error": false
+    },
+    {
+      "id": "REF-RO490-179-PAR2",
+      "origin": "EC.CRE.2008.ART.179.PAR.2",
+      "origin_publication": "ro490",
+      "target": {
+        "kind": "constitutional",
+        "uid": "EC.CRE.2008.ART.179.PAR.1",
+        "version_reviewed": false
+      },
+      "relation": "relative_previous_paragraph",
+      "evidence": [
+        {
+          "source": "ro490",
+          "sha256": "ce0038b4a93c375f9d767c0e97c83d3c18f957a4c8f5156a39415cd228b22fec",
+          "pages": [
+            3
+          ],
+          "role": "visual_adjacent_paragraphs"
+        }
+      ],
+      "candidates": [
+        {
+          "source": "presidencia",
+          "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+          "page": 70,
+          "line": 14,
+          "column": 33,
+          "coordinate_type": "physical",
+          "span_sha256": "d887b843fa00354a55ea16e5e10d3643464ca37e79d8c23d0a7c474e3c88e9e1"
+        },
+        {
+          "source": "defensoria",
+          "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+          "page": 66,
+          "line": 27,
+          "column": 33,
+          "coordinate_type": "physical",
+          "span_sha256": "d887b843fa00354a55ea16e5e10d3643464ca37e79d8c23d0a7c474e3c88e9e1"
+        }
+      ],
+      "target_document_status": "text_present_in_instrument",
+      "later_repeal": null,
+      "reference_identity_reviewed": true,
+      "legal_applicability": "unknown",
+      "f01": "documentary_target_present",
+      "f02": "unknown",
+      "f03": "unknown",
+      "certified_legal_error": false
+    }
+  ],
+  "instrument_edges": [
+    {
+      "id": "REF-RO449-RT8-LOE",
+      "origin": "EC.CRE.2008.RT.ART.8",
+      "origin_publication": "ro449",
+      "target": {
+        "kind": "external_instrument",
+        "title": "Ley Orgánica de Elecciones",
+        "instrument_hint": "RO117-2000-07-11",
+        "article": null,
+        "version_reviewed": false
+      },
+      "relation": "registration_deadlines",
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            78
+          ],
+          "role": "visual_instrument_reference"
+        }
+      ],
+      "target_evidence": {
+        "source": "loe2000_tce",
+        "sha256": "731272eb633437d6e6e3a1cea851023fbe937fcc8f0879cc75d0c9e9697c9eea",
+        "pages": [
+          1
+        ],
+        "role": "textual_codification_copy"
+      },
+      "candidates": [
+        {
+          "source": "cnc",
+          "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+          "page": 77,
+          "line": 67,
+          "column": 31,
+          "coordinate_type": "geometric",
+          "span_sha256": "03dafeb475ebc88f4afbdb4f3dd2a597fd21b1df7d8b60d5f62d821e65789ed7"
+        },
+        {
+          "source": "presidencia",
+          "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+          "page": 163,
+          "line": 16,
+          "column": 64,
+          "coordinate_type": "physical",
+          "span_sha256": "03dafeb475ebc88f4afbdb4f3dd2a597fd21b1df7d8b60d5f62d821e65789ed7"
+        },
+        {
+          "source": "defensoria",
+          "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+          "page": 156,
+          "line": 17,
+          "column": 64,
+          "coordinate_type": "physical",
+          "span_sha256": "03dafeb475ebc88f4afbdb4f3dd2a597fd21b1df7d8b60d5f62d821e65789ed7"
+        }
+      ],
+      "topical_leads": [
+        {
+          "articles": [
+            40,
+            41,
+            42
+          ],
+          "evidence": {
+            "source": "loe2000_tce",
+            "sha256": "731272eb633437d6e6e3a1cea851023fbe937fcc8f0879cc75d0c9e9697c9eea",
+            "pages": [
+              8,
+              9
+            ],
+            "role": "topical_leads_not_explicit_targets"
+          }
+        }
+      ],
+      "condition": "transition_registration_process",
+      "reference_identity_reviewed": true,
+      "exact_target_article": null,
+      "legal_applicability": "unknown",
+      "f01": "unknown",
+      "f02": "unknown",
+      "f03": "unknown",
+      "certified_legal_error": false
+    },
+    {
+      "id": "REF-RO449-RT15-LOE",
+      "origin": "EC.CRE.2008.RT.ART.15",
+      "origin_publication": "ro449",
+      "target": {
+        "kind": "external_instrument",
+        "title": "Ley Orgánica de Elecciones",
+        "instrument_hint": "RO117-2000-07-11",
+        "article": null,
+        "version_reviewed": false
+      },
+      "relation": "conditional_application",
+      "evidence": [
+        {
+          "source": "ro449",
+          "sha256": "93a23b0ce6478432484a9e0f5d56effdd1153bf0f807fbaf6d0cb3e6d6822ebe",
+          "pages": [
+            79
+          ],
+          "role": "visual_instrument_reference"
+        }
+      ],
+      "target_evidence": {
+        "source": "loe2000_tce",
+        "sha256": "731272eb633437d6e6e3a1cea851023fbe937fcc8f0879cc75d0c9e9697c9eea",
+        "pages": [
+          1
+        ],
+        "role": "textual_codification_copy"
+      },
+      "candidates": [
+        {
+          "source": "cnc",
+          "sha256": "817fe3275cd82cf3448d568bb644570c312ff65dd537294859e86dc3a1d06b6c",
+          "page": 78,
+          "line": 45,
+          "column": 18,
+          "coordinate_type": "geometric",
+          "span_sha256": "03dafeb475ebc88f4afbdb4f3dd2a597fd21b1df7d8b60d5f62d821e65789ed7"
+        },
+        {
+          "source": "presidencia",
+          "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790",
+          "page": 165,
+          "line": 7,
+          "column": 34,
+          "coordinate_type": "physical",
+          "span_sha256": "03dafeb475ebc88f4afbdb4f3dd2a597fd21b1df7d8b60d5f62d821e65789ed7"
+        },
+        {
+          "source": "defensoria",
+          "sha256": "9eb4df16b945ce127e89285261ae6d4db75221e60630e46d68923d4cc27f0a96",
+          "page": 157,
+          "line": 35,
+          "column": 34,
+          "coordinate_type": "physical",
+          "span_sha256": "03dafeb475ebc88f4afbdb4f3dd2a597fd21b1df7d8b60d5f62d821e65789ed7"
+        }
+      ],
+      "topical_leads": [],
+      "condition": "not_opposed_and_contributes_to_electoral_process",
+      "reference_identity_reviewed": true,
+      "exact_target_article": null,
+      "legal_applicability": "unknown",
+      "f01": "unknown",
+      "f02": "unknown",
+      "f03": "unknown",
+      "certified_legal_error": false
+    }
+  ],
+  "unresolved_candidates_retained": true,
+  "legal_status": "unresolved",
+  "local_target_versions_reviewed": 0
+}

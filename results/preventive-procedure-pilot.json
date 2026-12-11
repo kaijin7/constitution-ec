@@ -1,0 +1,255 @@
+{
+  "cutoff": "2026-12-10",
+  "legal_status": "UNRESOLVED",
+  "certified_legal_error": false,
+  "sources": [
+    {
+      "id": "acta930",
+      "pages": [
+        38,
+        40,
+        43,
+        44,
+        88,
+        89,
+        90,
+        91
+      ],
+      "sha256": "a49c3d5de679a3877d47988c1fb1e32c8474b2f0960f8bcd71dd0f0f2dab4710"
+    },
+    {
+      "id": "acta931",
+      "pages": [
+        58,
+        59,
+        60
+      ],
+      "sha256": "bebfc29a4d6014fd28448fb20f1d19a0104010062e552c194a9685315f130e5a"
+    },
+    {
+      "id": "ro584",
+      "pages": [
+        2
+      ],
+      "sha256": "624cb3dfc5bfbf284269f724efc166c98bf2f362a2ed109f88c0bc26063d16c5"
+    },
+    {
+      "id": "ro568",
+      "pages": [
+        4,
+        5
+      ],
+      "sha256": "153e8144604534ad32d7536336bc5e6022502ff6bf73731ea4580f8f14d93075"
+    },
+    {
+      "id": "dictamen4-20",
+      "pages": [
+        2,
+        5
+      ],
+      "sha256": "9fc65b86d25a44f12949ef219e401bbcfb76b55dacdd2fd258b278670af92505"
+    },
+    {
+      "id": "presidencia",
+      "pages": [
+        152,
+        153
+      ],
+      "sha256": "5826091eb136ee93028d829cdc8b180270e99f1172106034cb4ca58c9ce46790"
+    },
+    {
+      "id": "lofl2025",
+      "pages": [
+        4,
+        49
+      ],
+      "sha256": "81e03ae6fa63c08e009cb0b82d54d9db6fbbf7fe7bbb2f9a88e4f7a2d2152829"
+    }
+  ],
+  "amendment": {
+    "case": "EC-CRE-REFORM-OBS-0001",
+    "tally": {
+      "yes": 94,
+      "no": 36,
+      "blank": 0,
+      "abstention": 0,
+      "registered": 130
+    },
+    "final_motion_groups": [
+      [
+        1
+      ]
+    ],
+    "local_identity_map": {
+      "1": "EC.CRE.2008.ART.138"
+    },
+    "reconsideration": {
+      "yes": 31,
+      "no": 94,
+      "blank": 0,
+      "abstention": 1,
+      "registered": 126,
+      "approved": false
+    },
+    "grouping_conditional": "passed",
+    "grouping_legal_gate": "unknown",
+    "qualification": "unknown",
+    "membership_reviewed": null,
+    "branches": [
+      {
+        "members": 137,
+        "rule": "two_thirds",
+        "minimum": 92,
+        "result": "passed"
+      },
+      {
+        "members": 138,
+        "rule": "two_thirds",
+        "minimum": 92,
+        "result": "passed"
+      }
+    ],
+    "listed_branch_sensitivity": "all_pass",
+    "universe_complete": false,
+    "robust_legal_sensitivity": "unresolved",
+    "actual_vote_gate": "unknown",
+    "timing": {
+      "window": [
+        366,
+        395
+      ],
+      "scenarios": [
+        {
+          "suspension_applies": false,
+          "elapsed": 576,
+          "result": "failed"
+        },
+        {
+          "suspension_applies": true,
+          "elapsed": 392,
+          "result": "passed"
+        }
+      ],
+      "listed_branch_sensitivity": "mixed",
+      "legal_gate": "unknown"
+    },
+    "combined_legal_gate": "unknown"
+  },
+  "ratification": {
+    "case": "EC-CRE-QUANT-CAND-0001",
+    "tally": {
+      "yes": 76,
+      "no": 29,
+      "blank": 0,
+      "abstention": 16,
+      "registered": 121
+    },
+    "scope": "ordinary_statutory_bill_not_constitutional_amendment",
+    "allanamiento": {
+      "articles": [
+        3,
+        4,
+        6,
+        7,
+        11,
+        12
+      ],
+      "yes": 114,
+      "no": 0,
+      "blank": 0,
+      "abstention": 0,
+      "registered": 114
+    },
+    "ratified_targets": [
+      "ART.2",
+      "ART.5",
+      "REFORMATORY.2"
+    ],
+    "reconsideration": {
+      "yes": 4,
+      "no": 103,
+      "blank": 0,
+      "abstention": 11,
+      "registered": 118,
+      "approved": false
+    },
+    "constitutional_grouping": "not_evaluated_out_of_scope",
+    "membership_reviewed": null,
+    "branches": [
+      {
+        "members": 137,
+        "rule": "two_thirds",
+        "minimum": 92,
+        "result": "failed"
+      },
+      {
+        "members": 137,
+        "rule": "strict_majority",
+        "minimum": 69,
+        "result": "passed"
+      },
+      {
+        "members": 137,
+        "rule": "rounded_half_plus_one",
+        "minimum": 70,
+        "result": "passed"
+      },
+      {
+        "members": 138,
+        "rule": "two_thirds",
+        "minimum": 92,
+        "result": "failed"
+      },
+      {
+        "members": 138,
+        "rule": "strict_majority",
+        "minimum": 70,
+        "result": "passed"
+      },
+      {
+        "members": 138,
+        "rule": "rounded_half_plus_one",
+        "minimum": 70,
+        "result": "passed"
+      }
+    ],
+    "listed_branch_sensitivity": "mixed",
+    "universe_complete": false,
+    "robust_legal_sensitivity": "unresolved",
+    "actual_vote_gate": "unknown",
+    "threshold_changes": [
+      {
+        "members": 137,
+        "change": "newly_accepted",
+        "changed_range": [
+          70,
+          91
+        ],
+        "changed_count": 22,
+        "old_reachable": true,
+        "new_reachable": true,
+        "legal_status": "unresolved"
+      },
+      {
+        "members": 138,
+        "change": "newly_accepted",
+        "changed_range": [
+          70,
+          91
+        ],
+        "changed_count": 22,
+        "old_reachable": true,
+        "new_reachable": true,
+        "legal_status": "unresolved"
+      }
+    ],
+    "dates": {
+      "received": "2024-05-15",
+      "amendment": "2024-05-30",
+      "voted": "2024-06-04",
+      "calendar_elapsed": 20,
+      "applicability": "unknown"
+    },
+    "combined_legal_gate": "unknown"
+  }
+}

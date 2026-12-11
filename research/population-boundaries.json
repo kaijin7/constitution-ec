@@ -1,0 +1,40 @@
+{
+  "cutoff": "2026-12-10",
+  "scope": "2009 original; corroboration observed, not full legislative chain",
+  "corroboration": [
+    {
+      "url": "https://votoenelexterior.cne.gob.ec/wp-content/uploads/2026/01/CODIGO-DE-LA-DEMOCRACIA.pdf",
+      "pdf_pages": [
+        57,
+        58
+      ],
+      "type": "Lexis consolidation hosted by CNE, visual review",
+      "local_sha256": null
+    },
+    {
+      "source": "codigo_democracia_tce",
+      "pdf_page": 53,
+      "type": "local textual extraction"
+    }
+  ],
+  "borbon": {
+    "date": "2026-10-02",
+    "url": "https://www.cne.gob.ec/wp-content/uploads/2026/10/ACTA-RESOLUTIVA-No.-082-PLE-CNE-2026-signed.pdf",
+    "pdf_pages": [
+      17,
+      18
+    ],
+    "population": 34160,
+    "urban": 9079,
+    "rural": 25081,
+    "total_seats": 5,
+    "allocation": [
+      1,
+      4
+    ],
+    "stage": "planned",
+    "population_basis": "2022 census reconstructed with 2026 administrative division; electoral circumscription figures reported by CNE",
+    "local_sha256": null,
+    "visual_review": true
+  }
+}

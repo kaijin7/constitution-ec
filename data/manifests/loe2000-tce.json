@@ -1,0 +1,16 @@
+[
+  {
+    "id": "loe2000_tce",
+    "url": "https://apps.tce.gob.ec/jml/bajar/transparencia/LEY-DE-ELECCIONES.pdf",
+    "custodio": "Tribunal Contencioso Electoral",
+    "emisor": "Copia textual de codificación Ley Orgánica de Elecciones",
+    "publicacion": null,
+    "publicacion_instrumento": "2000-07-11",
+    "recuperacion": "2026-12-10",
+    "paginas": 37,
+    "sha256": "731272eb633437d6e6e3a1cea851023fbe937fcc8f0879cc75d0c9e9697c9eea",
+    "evidencia": "PDF1/9/10 cotejo visual, p8 extracción; art40–42 registro electoral. Copia textual con encabezado RO117, no facsímil de original ni cadena de reformas.",
+    "firmas": "no verificadas",
+    "uso": "consulta local sin redistribuir"
+  }
+]

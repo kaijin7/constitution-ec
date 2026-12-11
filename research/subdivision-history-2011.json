@@ -1,0 +1,253 @@
+{
+  "cutoff": "2026-12-10",
+  "source": "ro490",
+  "groups": [
+    {
+      "source": "ro449",
+      "root": "EC.CRE.2008.ART.179",
+      "parent": [],
+      "kind": "PAR",
+      "complete": true,
+      "groups": [
+        {
+          "page": 38,
+          "ordinals": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ro490",
+      "root": "EC.CRE.2008.ART.179",
+      "parent": [],
+      "kind": "PAR",
+      "complete": true,
+      "groups": [
+        {
+          "page": 3,
+          "ordinals": [
+            1,
+            2
+          ]
+        },
+        {
+          "page": 4,
+          "ordinals": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ro490",
+      "root": "EC.CRE.2008.ART.179",
+      "parent": [],
+      "kind": "NUM",
+      "complete": true,
+      "groups": [
+        {
+          "page": 3,
+          "ordinals": []
+        },
+        {
+          "page": 4,
+          "ordinals": []
+        }
+      ]
+    },
+    {
+      "source": "ro490",
+      "root": "EC.CRE.2008.ART.181",
+      "parent": [],
+      "kind": "NUM",
+      "complete": true,
+      "groups": [
+        {
+          "page": 4,
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ro449",
+      "root": "EC.CRE.2008.ART.77",
+      "parent": [
+        [
+          "NUM",
+          9
+        ]
+      ],
+      "kind": "PAR",
+      "complete": true,
+      "groups": [
+        {
+          "page": 23,
+          "ordinals": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "source": "ro490",
+      "root": "EC.CRE.2008.ART.77",
+      "parent": [],
+      "kind": "NUM",
+      "complete": false,
+      "groups": [
+        {
+          "page": 2,
+          "ordinals": [
+            1,
+            9,
+            11
+          ]
+        }
+      ],
+      "note": "Amendment targets expressly named, not full article reproduced."
+    },
+    {
+      "source": "ro490",
+      "root": "EC.CRE.2008.ART.77",
+      "parent": [
+        [
+          "NUM",
+          9
+        ]
+      ],
+      "kind": "PAR",
+      "complete": false,
+      "groups": [
+        {
+          "page": 2,
+          "ordinals": [
+            2
+          ]
+        }
+      ],
+      "note": "Insertion after first paragraph expressly directed, not complete article rendering."
+    }
+  ],
+  "comparisons": [
+    {
+      "root": "EC.CRE.2008.ART.179",
+      "parent": [],
+      "kind": "PAR",
+      "event": "2011-Q5",
+      "operation": "replace"
+    },
+    {
+      "root": "EC.CRE.2008.ART.181",
+      "parent": [],
+      "kind": "NUM",
+      "event": "2011-Q5",
+      "operation": "replace"
+    },
+    {
+      "root": "EC.CRE.2008.ART.77",
+      "parent": [
+        [
+          "NUM",
+          9
+        ]
+      ],
+      "kind": "PAR",
+      "event": "2011-Q1",
+      "operation": "insert_after_first_paragraph"
+    },
+    {
+      "root": "EC.CRE.2008.ART.77",
+      "parent": [],
+      "kind": "NUM",
+      "event": "2011-Q2",
+      "operation": "replace"
+    }
+  ],
+  "controls": {
+    "art181": {
+      "original": {
+        "source": "ro449",
+        "pages": [
+          38,
+          39
+        ],
+        "members": 9,
+        "ordinary": 5,
+        "disciplinary": 7
+      },
+      "amended": {
+        "source": "ro490",
+        "pages": [
+          3,
+          4
+        ],
+        "members": 5,
+        "rule": "simple_majority",
+        "denominator": null
+      }
+    },
+    "art180": {
+      "original": {
+        "source": "ro449",
+        "page": 38,
+        "after_numeral": 3
+      },
+      "amended": {
+        "source": "ro490",
+        "page": 4,
+        "action": "remove_last_paragraph",
+        "ordinal": null
+      }
+    },
+    "vote_tables": {
+      "source": "ro490",
+      "pages": [
+        2,
+        3,
+        7
+      ],
+      "counts": [
+        [
+          4357105,
+          3356545,
+          462867,
+          457859
+        ],
+        [
+          4167893,
+          3525832,
+          449296,
+          491355
+        ],
+        [
+          4074307,
+          3616589,
+          451226,
+          492254
+        ],
+        [
+          3984723,
+          3674727,
+          478597,
+          496329
+        ],
+        [
+          4029458,
+          3622646,
+          505490,
+          476782
+        ]
+      ]
+    }
+  }
+}

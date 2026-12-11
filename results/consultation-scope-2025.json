@@ -1,0 +1,96 @@
+{
+  "case": "EC-CRE-REFORM-2025-B",
+  "sources": [
+    {
+      "source": "dictamen6_24_rc25",
+      "pages": [
+        1,
+        2
+      ],
+      "sha256": "7ccff0209daf043e8610c683d1491e1e287e085318a8554c6d27bdb54436930c"
+    },
+    {
+      "source": "assembly110115",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "sha256": "afc999576de1b1b895d9d9817a23b1f06f79f6ab8196db46b6f94cbe0fa3209a"
+    },
+    {
+      "source": "dictamen6_24_rc25",
+      "pages": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "sha256": "7ccff0209daf043e8610c683d1491e1e287e085318a8554c6d27bdb54436930c"
+    }
+  ],
+  "external_sources": [
+    {
+      "call_date": "2025-09-21",
+      "resolution": "PLE-CNE-4-21-9-2025",
+      "targets": [
+        110
+      ],
+      "pages": [
+        8,
+        9
+      ],
+      "url": "https://www.cne.gob.ec/wp-content/uploads/2025/09/RESOLUCION-PLE-CNE-4-21-9-2025-DEFINITIVA-signed.pdf",
+      "local_sha256": null,
+      "visual_web_review": true
+    },
+    {
+      "vote_date": "2025-11-16",
+      "proclaimed": "2025-12-01",
+      "resolution": "PLE-CNE-3-1-12-2025",
+      "question": "B",
+      "yes": 4392748,
+      "no": 6142188,
+      "pages": [
+        8
+      ],
+      "url": "https://www.cne.gob.ec/wp-content/uploads/2025/12/RESOLUCION-PLE-CNE-3-1-12-2025-signed.pdf",
+      "local_sha256": null,
+      "visual_web_review": true
+    }
+  ],
+  "original_targets": [
+    110,
+    115
+  ],
+  "authorized_targets": [
+    110
+  ],
+  "ballot_targets": [
+    110
+  ],
+  "excluded_targets": [
+    115
+  ],
+  "retrospective_extra": [
+    115
+  ],
+  "retrospective_scope": "failed",
+  "actual_scope": "passed",
+  "vote_grouping": "unknown",
+  "outcome": "rejected",
+  "eligibility": [
+    {
+      "target": 110,
+      "eligible": false
+    },
+    {
+      "target": 115,
+      "eligible": false
+    }
+  ],
+  "synthetic_yes_excluded": false,
+  "legal_status": "UNRESOLVED",
+  "coverage_complete": false,
+  "certified_legal_error": false
+}

@@ -12,6 +12,11 @@ import json
 from pathlib import Path
 import re
 
+if __package__:
+    from . import proposal_history
+else:
+    import proposal_history
+
 OUT=Path("results/history-ledger.json")
 CUT="2026-12-10"
 ROOT = re.compile(r"EC\.(?:CRE\.2008\.(?:RT\.)?ART|CRE\.2008-10-20\.RO449\.(?:DT|DG|DF)|ENM\.2015-12-21\.RO653\.(?:ART|DT|DG|DF)|Q2\.2018-02-15\.RO181\.DG|A\.2024-05-09\.RO554\.(?:DG|DT|DF)|CJ\.2025\.006\.ART)\.[1-9][0-9]*(?:\.(?:PAR|NUM|LIT)\.[1-9][0-9]*)*\Z")
@@ -137,7 +142,10 @@ def generate():
              basis="visual_judgment")
     if len({r["id"] for r in rows})!=len(rows):
         raise ValueError("Duplicate operation identity")
-    return {"cutoff":CUT,"coverage_complete":False,"legal_status":"unresolved","operations":rows}
+    traces=proposal_history.generate(load("research/reform-110-115.json"),
+        load("results/consultation-scope-2025.json"),src,CUT)
+    return {"cutoff":CUT,"coverage_complete":False,"legal_status":"unresolved","operations":rows,
+            "proposal_traces":traces}
 
 
 def related(a,b):
@@ -174,6 +182,7 @@ def query(ledger,target,as_of=CUT,at=CUT):
     return {"target":target,"as_of":as_of,"at":at,"observations":observations,
             "approved_or_enacted_operations":[r["id"] for r in observations
                 if r["relation"]=="direct_target" and r["status"] in ("approved","enacted")],
+            "proposal_history":proposal_history.query(ledger["proposal_traces"],target,at,as_of,related),
             "legal_version":None,"legal_selection":"unknown","coverage_complete":False}
 
 if __name__=="__main__":

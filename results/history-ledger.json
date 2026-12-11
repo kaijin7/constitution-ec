@@ -2475,5 +2475,239 @@
         }
       ]
     }
+  ],
+  "proposal_traces": [
+    {
+      "proposal": "EC-CRE-REFORM-2025-B",
+      "target": "EC.CRE.2008.ART.110",
+      "events": [
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.110:requested",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.110",
+          "stage": "requested",
+          "date": "2024-09-20",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "dictamen6_24_rc24",
+              "pages": [
+                1,
+                2,
+                3
+              ],
+              "sha256": "833ed18bbf8db466f76a748945e4ccf1a130043c69199e000f74a0d1f20f467c",
+              "role": "court_account_of_request"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.110:route_qualified",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.110",
+          "stage": "route_qualified",
+          "date": "2024-10-28",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "dictamen6_24_rc24",
+              "pages": [
+                14
+              ],
+              "sha256": "833ed18bbf8db466f76a748945e4ccf1a130043c69199e000f74a0d1f20f467c",
+              "role": "operative_route_decision"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.110:assembly_approved",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.110",
+          "stage": "assembly_approved",
+          "date": "2025-08-07",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "assembly110115",
+              "pages": [
+                6,
+                7
+              ],
+              "sha256": "afc999576de1b1b895d9d9817a23b1f06f79f6ab8196db46b6f94cbe0fa3209a",
+              "role": "approved_project_text"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.110:authorized",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.110",
+          "stage": "authorized",
+          "date": "2025-09-11",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "dictamen6_24_rc25",
+              "pages": [
+                14,
+                15,
+                16
+              ],
+              "sha256": "7ccff0209daf043e8610c683d1491e1e287e085318a8554c6d27bdb54436930c",
+              "role": "conditional_scope_authorization"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.110:called",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.110",
+          "stage": "called",
+          "date": "2025-09-21",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "url": "https://www.cne.gob.ec/wp-content/uploads/2025/09/RESOLUCION-PLE-CNE-4-21-9-2025-DEFINITIVA-signed.pdf",
+              "pages": [
+                8,
+                9
+              ],
+              "sha256": null,
+              "role": "call",
+              "evidence": "prior_web_visual_review"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.110:held",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.110",
+          "stage": "held",
+          "date": "2025-11-16",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "url": "https://www.cne.gob.ec/wp-content/uploads/2025/12/RESOLUCION-PLE-CNE-3-1-12-2025-signed.pdf",
+              "pages": [
+                8
+              ],
+              "sha256": null,
+              "role": "reported_poll_date",
+              "evidence": "prior_web_visual_review"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.110:rejected",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.110",
+          "stage": "rejected",
+          "date": "2025-12-01",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "url": "https://www.cne.gob.ec/wp-content/uploads/2025/12/RESOLUCION-PLE-CNE-3-1-12-2025-signed.pdf",
+              "pages": [
+                8
+              ],
+              "sha256": null,
+              "role": "proclaimed_result",
+              "evidence": "prior_web_visual_review"
+            }
+          ]
+        }
+      ],
+      "final_observed_stage": "rejected",
+      "eligible_for_incorporation": false,
+      "legal_version": null,
+      "coverage_complete": false
+    },
+    {
+      "proposal": "EC-CRE-REFORM-2025-B",
+      "target": "EC.CRE.2008.ART.115",
+      "events": [
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.115:requested",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.115",
+          "stage": "requested",
+          "date": "2024-09-20",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "dictamen6_24_rc24",
+              "pages": [
+                1,
+                2,
+                3
+              ],
+              "sha256": "833ed18bbf8db466f76a748945e4ccf1a130043c69199e000f74a0d1f20f467c",
+              "role": "court_account_of_request"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.115:route_qualified",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.115",
+          "stage": "route_qualified",
+          "date": "2024-10-28",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "dictamen6_24_rc24",
+              "pages": [
+                14
+              ],
+              "sha256": "833ed18bbf8db466f76a748945e4ccf1a130043c69199e000f74a0d1f20f467c",
+              "role": "operative_route_decision"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.115:assembly_approved",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.115",
+          "stage": "assembly_approved",
+          "date": "2025-08-07",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "assembly110115",
+              "pages": [
+                6,
+                7
+              ],
+              "sha256": "afc999576de1b1b895d9d9817a23b1f06f79f6ab8196db46b6f94cbe0fa3209a",
+              "role": "approved_project_text"
+            }
+          ]
+        },
+        {
+          "id": "EC-CRE-REFORM-2025-B:EC.CRE.2008.ART.115:excluded",
+          "proposal": "EC-CRE-REFORM-2025-B",
+          "target": "EC.CRE.2008.ART.115",
+          "stage": "excluded",
+          "date": "2025-09-11",
+          "knowledge": "2026-12-10",
+          "evidence": [
+            {
+              "source": "dictamen6_24_rc25",
+              "pages": [
+                13,
+                14,
+                16
+              ],
+              "sha256": "7ccff0209daf043e8610c683d1491e1e287e085318a8554c6d27bdb54436930c",
+              "role": "scope_exclusion"
+            }
+          ]
+        }
+      ],
+      "final_observed_stage": "excluded",
+      "eligible_for_incorporation": false,
+      "legal_version": null,
+      "coverage_complete": false
+    }
   ]
 }

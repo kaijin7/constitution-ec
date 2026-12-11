@@ -32,3 +32,14 @@ import ConstitutionEC.PathImpact
 import ConstitutionEC.VersionSelection
 import ConstitutionEC.BoundaryGate
 import ConstitutionEC.Mandate2018
+import ConstitutionEC.VoteIdentity
+import ConstitutionEC.PreventiveProcedure
+import ConstitutionEC.ConsultationScope
+import ConstitutionEC.ProposalHistory
+import ConstitutionEC.ElectoralTransition
+import ConstitutionEC.Apportionment2009
+import ConstitutionEC.ApportionmentConservation
+import ConstitutionEC.PopulationBoundaries
+import ConstitutionEC.ReviewedGroup
+import ConstitutionEC.CompetenceHistory
+import ConstitutionEC.ProcedureEvidence2015
